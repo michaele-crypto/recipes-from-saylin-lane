@@ -450,10 +450,14 @@ const BASIC_LINKS = [
   [/[Cc]aramelized onions?|caramelize it as described in (Basic Preparations)/, 'caramelized-onions'],
   [/[Ss]ushi [Rr]ice/, 'sushi-rice'], [/[Pp]ickled [Rr]ed [Oo]nions?/, 'pickled-red-onions'], [/[Tt]oasted [Pp]anko/, 'toasted-panko'],
   [/[Ll]ace [Ee]ggs?/, 'lace-eggs'], [/[Ss]oft-? ?(and|or) [Hh]ard-[Bb]oiled [Ee]ggs?|[Hh]ard-[Bb]oiled [Ee]ggs?|[Ss]oft-[Bb]oiled [Ee]ggs?/, 'soft-and-hard-boiled-eggs'],
+  [/[Bb]oiled eggs/, 'soft-and-hard-boiled-eggs'],
   [/Basic Preparations/, ''] ];
+// phrases that point at a particular recipe only on a particular page
+const PHRASES = {'Summer Lunch': [['the farro bowls','Farro Bowl with Summer Tomatoes and Tuna']], 'Winter Lunch': [['the farro bowls','Farro Bowl with Roasted Cauliflower and Chickpeas']]};
 function linkify(text, self, selfAnchor){
   let s=text; const out=[]; const tok=(html)=>{ out.push(html); return `\u0000${out.length-1}\u0000`; };
   BOOK.filter(r=>r!==self && r.title.length>6).forEach(r=>{ if(s.includes(r.title)) s=s.split(r.title).join(tok(`<a class="xl" href="#recipe/${r.i}">${r.title}</a>`)); });
+  (self && PHRASES[self.title] || []).forEach(([phrase,title])=>{ const r=byTitle(title); if(r && s.includes(phrase)) s=s.replace(phrase, tok(`<a class="xl" href="#recipe/${r.i}">${phrase}</a>`)); });
   BASIC_LINKS.forEach(([re,anchor])=>{ if(selfAnchor && (anchor===selfAnchor || !anchor)) return; const m=s.match(re); if(!m) return; const word=m[1]||m[0]; s=s.replace(word, tok(`<a class="xl" href="#basics${anchor?'/'+anchor:''}">${word}</a>`)); });
   return s.replace(/\u0000(\d+)\u0000/g,(_,n)=>out[+n]);
 }
