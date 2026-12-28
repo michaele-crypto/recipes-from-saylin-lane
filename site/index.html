@@ -118,6 +118,8 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .ix:hover,.ix.hit{background:var(--blue);color:#fff}
 .ixg{font-size:12px;padding:16px 0 4px;color:#6b6b68}
 .ixg:first-child{padding-top:0}
+.ix .n,.ix .c,.ix .d2{display:none}
+.see{opacity:.55;font-size:12px}
 /* ---------- wide screens ---------- */
 @media (min-width:760px){
   html,body{background:var(--paper)}
@@ -138,11 +140,17 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   .big{font-size:28px}
   .sticky{margin:0 -48px;padding:32px 48px 12px}
   /* recipes index */
-  #s-index .rule[style*="96px"]{grid-template-columns:260px 1fr!important;gap:48px!important}
-  #s-index .rule p.m{max-width:220px!important;font-size:14px;line-height:1.5}
-  .ix{grid-template-columns:1fr 140px;font-size:19px;padding:10px 8px 10px 0}
-  .ix .d{font-size:13px}
-  .ixg{font-size:13px;padding:28px 0 6px}
+  #s-index .rule[style*="96px"]{grid-template-columns:1fr!important;gap:0!important}
+  #s-index .rule p.m{max-width:460px!important;font-size:15px;line-height:1.5;margin-bottom:40px!important}
+  .ix{grid-template-columns:96px 1fr 220px 120px;gap:16px;font-size:20px;padding:11px 8px 11px 0}
+  .ix .n,.ix .c,.ix .d2{display:block}
+  .ix .d{display:none}
+  .ix .n{font-size:13px;font-variant-numeric:tabular-nums;padding-left:8px}
+  .ix .c,.ix .d2{font-size:13px}
+  .ix .d2{text-align:right}
+  .ixg{display:grid;grid-template-columns:96px 1fr;gap:16px;font-size:13px;padding:36px 0 6px}
+  .ixg .n{padding-left:8px}
+  .ix .n,.ixg .n{line-height:1.25}
   .tabs,.tabs button{font-size:14px}
   /* what shall we eat */
   #s-tonight .chips button{font-size:16px}
@@ -173,16 +181,15 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   #s-larder p.p,#s-basics p.p{max-width:420px!important;font-size:16px}
   /* menu */
   #menu{max-width:none;padding:32px 48px 64px}
-  .mcols{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:64px;align-items:start}
-  .mcols>div{margin-top:0!important}
-  .mrow{font-size:40px;padding:16px 8px 16px 0}
-  .mrow.s{font-size:22px;padding:10px 8px 10px 0}
+  .mcols>div:first-child{margin-top:64px!important}
+  .mcols>div:last-child{margin-top:48px!important}
+  .mrow{font-size:40px;padding:12px 8px 12px 0}
+  .mrow.s{font-size:20px;padding:8px 8px 8px 0}
   .mrow .d{font-size:13px}
   .foot{margin-top:96px}
 }
 @media (min-width:1100px){
-  .ix{grid-template-columns:1fr 160px;font-size:21px}
-  .mrow{font-size:52px}
+  .ix{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -209,7 +216,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
   <div class="g4" style="margin-top:56px;align-items:end"><span class="big" style="grid-column:1 / span 3">Recipes from Saylin Lane</span><span class="big r">Vol. 2</span></div>
   <div class="rule" style="margin-top:10px;display:grid;grid-template-columns:96px 1fr;gap:8px">
-    <p class="m" style="margin:0;max-width:96px;opacity:.8">What we cook at home, written down for Io. The first book was Recipes from the Commune. Fifty-seven recipes, the larder and the basic preparations.</p>
+    <p class="m" style="margin:0;max-width:96px;opacity:.8">What we cook at home, written down for Io and Echo. The first volume, Recipes from the Commune, collected recipes from the Berkshires. This one is about the simpler things we make now.</p>
     <div>
       <div class="tabs" id="index-tabs"><button class="on" data-sort="chapter">By chapter</button><button data-sort="az">A–Z</button><button data-sort="time">By time</button></div>
       <div id="index-list" style="margin-top:14px"></div>
@@ -334,13 +341,13 @@ function renderIndex(first){
   const wrap = document.createElement('div'); if(first) wrap.className='rise';
   const add=(r,key,alsoFrom)=>{
     const el=document.createElement('button'); el.className='ix flip'; el.dataset.k=key;
-    el.innerHTML=`<span>${r.title}${alsoFrom?` <span style="opacity:.55;font-size:12px">· see ${r.chapter}</span>`:''}</span><span class="d">${sort==='time'?r.meta.total.replace(' min',''):r.num}</span>`;
+    el.innerHTML=`<span class="n">${r.num}</span><span class="t">${r.title}${alsoFrom?` <span class="see">· see ${r.chapter}</span>`:''}</span><span class="c">${sort==='chapter'&&!alsoFrom?'':r.chapter}</span><span class="d2">${r.meta.total||''}</span><span class="d">${sort==='time'?r.meta.total.replace(' min',''):r.num}</span>`;
     el.onclick=()=>{ el.classList.add('hit'); from='index'; setTimeout(()=>{ location.hash='recipe/'+r.i; el.classList.remove('hit'); },160); };
     wrap.appendChild(el);
   };
   if(sort==='chapter'){
     CH.forEach(c=>{
-      const g=document.createElement('div'); g.className='ixg'; g.textContent=c[1]+' '+c[0]; wrap.appendChild(g);
+      const g=document.createElement('div'); g.className='ixg'; g.innerHTML=`<span class="n">${c[1]}</span> <span>${c[0]}</span>`; wrap.appendChild(g);
       BOOK.filter(r=>r.chapter===c[0]).forEach(r=>add(r,'r'+r.i));
       (ALSO[c[0]]||[]).map(byTitle).filter(r=>r&&r.chapter!==c[0]).forEach(r=>add(r,'a'+r.i,true));
     });
@@ -400,7 +407,7 @@ function renderTonight(){
 }
 
 // ---------- photos ----------
-const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"Everyday Beans":["everyday-beans","pot-of-beans"],"Chili":["chili"],"Zucchini Soup":["zucchini-soup"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"White Beans on Toast with Tomatoes and Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
+const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"Everyday Beans":["pot-of-beans"],"Chili":["chili"],"Zucchini Soup":["zucchini-soup"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"White Beans on Toast with Tomatoes and Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
 const BASIC_PHOTOS = {"Lace Eggs":"lace-egg"};
 const fig = (name,alt) => { const f=document.createElement('figure'); f.className='ph'; const im=new Image(); im.src=`photos/${name}.jpg`; im.alt=alt; im.loading='lazy'; const done=()=>im.classList.add('in'); if(im.complete) done(); else im.onload=done; f.appendChild(im); return f; };
 
