@@ -330,7 +330,7 @@ function renderTonight(){
 }
 
 // ---------- photos ----------
-const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"A Pot of Beans":["pot-of-beans"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"Beans on Toast with Garlic, Tomatoes and Fresh Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
+const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"Everyday Beans":["everyday-beans","pot-of-beans"],"Chili":["chili"],"Zucchini Soup":["zucchini-soup"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"White Beans on Toast with Tomatoes and Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
 const BASIC_PHOTOS = {"Lace Eggs":"lace-egg"};
 const fig = (name,alt) => { const f=document.createElement('figure'); f.className='ph'; const im=new Image(); im.src=`photos/${name}.jpg`; im.alt=alt; im.loading='lazy'; const done=()=>im.classList.add('in'); if(im.complete) done(); else im.onload=done; f.appendChild(im); return f; };
 
