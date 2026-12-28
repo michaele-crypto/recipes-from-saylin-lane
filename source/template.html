@@ -107,6 +107,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .foot{margin-top:64px}
 .foot .cl.on{color:var(--blue);text-decoration-color:var(--blue);font-weight:600}
 .ll{margin-top:10px;font-size:15px;line-height:1.7}
+.ll .core{font-weight:600}
 .lk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ink);transition:background .12s,color .12s}
 .lk .d{font-size:12px}
 .lk:hover,.lk:active{background:var(--blue);color:#fff}
@@ -261,7 +262,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 <section class="screen" id="s-larder">
   <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
   <div class="rule" style="margin-top:72px"><h1>The Larder</h1></div>
-  <p class="p" style="margin-top:20px;max-width:300px">What to keep so that most of the book is possible on an ordinary evening.</p>
+  <p class="p" style="margin-top:20px;max-width:300px">What to keep so that most of the book is possible on an ordinary evening. The items in bold are the ones to always have.</p>
   <div id="larder-list"></div>
 <footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
@@ -466,11 +467,12 @@ R.filter(r=>r.chapter==='Basics').forEach(r=>{
 });
 
 // ---------- larder ----------
+const CORE = new Set(['Salt','Extra-virgin olive oil','Black pepper','Garlic','Yellow onions','Lemons','Unsalted butter','Better Than Bouillon Vegetarian No Chicken Base','Sushi rice','Dried beans','Eggs','Chile flakes','Plain European-style yogurt','Pomì diced tomatoes','Canned chickpeas']);
 const ll=document.getElementById('larder-list');
 DATA.larder.forEach((g,i)=>{
   const lg=document.createElement('div'); lg.className='lg'; ll.appendChild(lg);
   const b=document.createElement('div'); b.className='bar'; b.textContent=g.group; b.style.marginTop='28px'; lg.appendChild(b);
-  const ul=document.createElement('div'); ul.className='ll'; g.items.forEach(x=>{ const li=document.createElement('div'); li.textContent=x; ul.appendChild(li); }); lg.appendChild(ul);
+  const ul=document.createElement('div'); ul.className='ll'; g.items.forEach(x=>{ const li=document.createElement('div'); li.textContent=x; if(CORE.has(x)) li.className='core'; ul.appendChild(li); }); lg.appendChild(ul);
   if(g.note){ const p=document.createElement('p'); p.className='note'; p.textContent=g.note; lg.appendChild(p); }
 });
 document.querySelectorAll('#time-tabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t===tmax));
