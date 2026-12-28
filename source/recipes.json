@@ -200,11 +200,19 @@
       },
       {
        "k": "li",
-       "t": "Garlic, an onion and a bay leaf"
+       "t": "Garlic"
       },
       {
        "k": "li",
-       "t": "Salt and water"
+       "t": "1 onion"
+      },
+      {
+       "k": "li",
+       "t": "1 bay leaf"
+      },
+      {
+       "k": "li",
+       "t": "Salt"
       },
       {
        "k": "step",
@@ -868,6 +876,10 @@
     },
     {
      "h": "Ingredients",
+     "items": []
+    },
+    {
+     "h": "For the pot",
      "items": [
       {
        "k": "li",
@@ -875,19 +887,36 @@
       },
       {
        "k": "li",
-       "t": "Garlic, an onion and a bay leaf"
+       "t": "Garlic"
       },
       {
        "k": "li",
-       "t": "Salt and water"
+       "t": "1 onion"
       },
       {
        "k": "li",
-       "t": "An extra onion, for caramelizing"
+       "t": "1 bay leaf"
       },
       {
        "k": "li",
-       "t": "Olive oil and lemon juice"
+       "t": "Salt"
+      }
+     ]
+    },
+    {
+     "h": "For serving",
+     "items": [
+      {
+       "k": "li",
+       "t": "1 extra onion, for caramelizing"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Lemon juice"
       },
       {
        "k": "li",
@@ -978,11 +1007,15 @@
       },
       {
        "k": "li",
-       "t": "1 dried chile and a bay leaf"
+       "t": "1 dried chile"
       },
       {
        "k": "li",
-       "t": "Salt and water"
+       "t": "1 bay leaf"
+      },
+      {
+       "k": "li",
+       "t": "Salt"
       }
      ]
     },

@@ -180,7 +180,10 @@
   ],
   "portion": "single",
   "timing_note": "With cooked rice",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "rice"
+  ]
  },
  {
   "title": "Breakfast Tartines",
@@ -207,7 +210,10 @@
   ],
   "portion": "single",
   "timing_note": "Depending on topping",
-  "estimated": true
+  "estimated": true,
+  "needs": [
+   "bread"
+  ]
  },
  {
   "title": "Egg Bowl",
@@ -279,7 +285,10 @@
   ],
   "portion": "single",
   "timing_note": "With prepared additions",
-  "estimated": true
+  "estimated": true,
+  "needs": [
+   "bread"
+  ]
  },
  {
   "title": "Summer Tomatoes",
@@ -350,7 +359,10 @@
   ],
   "portion": "batch",
   "timing_note": "With cooked rice; 15–25 min if onions also ready",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "rice"
+  ]
  },
  {
   "title": "Winter Lunch",
@@ -378,7 +390,10 @@
   ],
   "portion": "single",
   "timing_note": "",
-  "estimated": true
+  "estimated": true,
+  "needs": [
+   "bread"
+  ]
  },
  {
   "title": "Everyday Beans",
@@ -454,7 +469,11 @@
   ],
   "portion": "single",
   "timing_note": "With cooked rice and beans",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "rice",
+   "beans"
+  ]
  },
  {
   "title": "White Beans on Toast with Tomatoes and Herbs",
@@ -479,7 +498,10 @@
   ],
   "portion": "single",
   "timing_note": "With cooked beans",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "beans"
+  ]
  },
  {
   "title": "Berlin Style Red Lentil Soup",
@@ -554,7 +576,10 @@
   ],
   "portion": "batch",
   "timing_note": "With cooked beans",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "beans"
+  ]
  },
  {
   "title": "Dilly Bean Stew with Cabbage and Frizzled Onions",
@@ -1069,7 +1094,18 @@
   ],
   "portion": "single",
   "timing_note": "10 min with cooked farro",
-  "estimated": true
+  "estimated": true,
+  "quick": {
+   "cooked": "farro",
+   "minutes": 10
+  },
+  "needs": [
+   "farro",
+   "tomatoes",
+   "olives",
+   "basil",
+   "tuna"
+  ]
  },
  {
   "title": "Farro with Fennel and Lemon",
@@ -1590,7 +1626,11 @@
   ],
   "portion": "single",
   "timing_note": "With cooked rice and beans",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "rice",
+   "beans"
+  ]
  },
  {
   "title": "Beans on Toast, Several Ways",
@@ -1613,6 +1653,9 @@
   ],
   "portion": "single",
   "timing_note": "With cooked beans",
-  "estimated": true
+  "estimated": true,
+  "cooked": [
+   "beans"
+  ]
  }
 ]
