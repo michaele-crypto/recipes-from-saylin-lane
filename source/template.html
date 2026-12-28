@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#e6e6e3">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Saylin Lane">
+<title>Recipes from Saylin Lane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{--g:#e6e6e3;--paper:#f7f4ef;--ink:#111;--blue:#1053cb;--rule:rgba(17,17,17,.25);--t:500ms;--e:ease}
+*{box-sizing:border-box}
+html,body{margin:0;background:#cfcfcb;color:var(--ink);font-family:'Hanken Grotesk',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+#app{max-width:430px;margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--paper);position:relative}
+.screen{display:none;min-height:100vh;min-height:100dvh;padding:calc(20px + env(safe-area-inset-top)) 16px 48px;box-sizing:border-box}
+.screen.on{display:block;animation:screenIn var(--t) var(--e) both}
+@keyframes screenIn{from{opacity:0}to{opacity:1}}
+.screen.back.on{animation-name:screenBack}
+@keyframes screenBack{from{opacity:0}to{opacity:1}}
+.m{font-size:12px;line-height:1.3}
+a{color:var(--ink);text-decoration:none}
+.nav{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;min-height:20px}
+.nav a,.nav span{font-size:12px;line-height:1.3}
+.nav .on{font-weight:600}
+.nav .hm{font-weight:600}
+.nav3{display:grid;grid-template-columns:1fr auto 1fr;align-items:start}
+.nav3 #crumb{text-align:center}
+.nav3 .hb{justify-self:end}
+.mark{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--blue);font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1;margin-top:1px}
+.mark i{display:block;width:14px;height:14px;background:var(--blue)}
+.mark:hover,.mark:active{color:var(--ink)}.mark:hover i,.mark:active i{background:var(--ink)}
+.mark:hover,.mark:active{background:var(--ink)}
+.nav .r{justify-self:end}
+.rule{border-top:1px solid var(--ink);padding-top:8px}
+h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
+.bar{background:var(--ink);color:var(--paper);font-size:13px;font-weight:600;padding:6px 8px;margin-top:32px;display:flex;justify-content:space-between;align-items:center}
+.row{display:grid;grid-template-columns:36px 1fr 72px;gap:8px;align-items:baseline;padding:9px 8px 9px 0;border-bottom:1px solid var(--rule);width:100%;background:none;border-top:0;border-left:0;border-right:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.row .n{font-size:13px;font-weight:600;padding-left:8px}
+.row .t{font-size:15px;line-height:1.2}
+.row .d{font-size:12px;text-align:right}
+.tabs{display:flex;gap:14px;flex-wrap:wrap;font-size:12px}
+.tabs button{background:none;border:0;padding:0 0 2px;font:inherit;font-size:12px;color:#6b6b68;cursor:pointer;transition:color .15s}
+.tabs button.on{color:var(--blue);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px}
+.chips button{background:none;border:0;padding:4px 0;font:inherit;font-size:14px;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.chips button.on{color:var(--blue);font-weight:600;text-decoration-color:var(--blue)}
+.e{display:grid;grid-template-columns:1fr 72px;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);width:100%;background:none;border-top:0;border-left:0;border-right:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.e .et{font-size:24px;line-height:1.02;letter-spacing:-.03em;font-weight:500;display:block}
+.e .ec{font-size:12px;margin-top:6px;display:block}
+.e .ed{font-size:12px;text-align:right;line-height:1.3;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.e .th{width:72px;height:72px;object-fit:cover;display:block}
+.ph{margin:24px 0 0;width:100%}
+.ph{background:#d9d3c8}
+.ph img{display:block;width:100%;aspect-ratio:4 / 3;object-fit:cover;opacity:0;transition:opacity .5s ease}
+.ph img.in{opacity:1}
+.e .th{opacity:0;transition:opacity .5s ease;background:#d9d3c8}
+.e .th.in{opacity:1}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.g4 .r{justify-self:end;text-align:right}
+.ing{display:grid;grid-template-columns:36px 1fr;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.3}
+.ing .n{font-size:13px;font-weight:600;padding-left:8px}
+.st{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.st .n{font-size:13px;font-weight:600;padding-left:8px;padding-top:4px}
+.st p{margin:0;font-size:16px;line-height:1.45}
+.p{font-size:15px;line-height:1.45;margin:10px 0 0}
+.sub{font-size:13px;font-weight:600;margin:22px 0 0;padding-bottom:4px;border-bottom:1px solid var(--ink)}
+.sticky{position:sticky;top:0;background:var(--paper);z-index:2;margin:0 -16px;padding:calc(20px + env(safe-area-inset-top)) 16px 10px;transition:box-shadow var(--t)}
+.sticky.lift{box-shadow:0 1px 0 var(--ink)}
+/* staggered rise */
+.rise>*{animation:fadeIn .5s ease both}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.draw{position:relative;border-bottom-color:transparent!important}
+.draw::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--rule);transform-origin:left;transform:scaleX(0);animation:drawIn .5s ease forwards;animation-delay:var(--d,0s)}
+@keyframes drawIn{to{transform:scaleX(1)}}
+#menu .mrow{position:relative;border-bottom-color:transparent}
+#menu .mrow::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:rgba(17,17,17,.3);transform-origin:left;transform:scaleX(0);transition:transform .5s ease;transition-delay:var(--d,0s)}
+#menu.open .mrow::after{transform:scaleX(1)}
+#menu .mrow.on{background:var(--blue);color:#fff}
+.flip{transition:transform .38s var(--e),opacity .25s}
+.gone{opacity:0;transform:scale(.98)}
+.cover{display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100dvh - 68px - env(safe-area-inset-top))}
+.cover h1{font-size:64px;line-height:.92;letter-spacing:-.045em;font-weight:700;text-transform:uppercase;color:var(--blue)}
+.cl{text-decoration:underline;text-decoration-color:var(--ink);text-underline-offset:3px}
+.cl:hover,.cl:active{color:var(--blue);text-decoration-color:var(--blue)}
+.home{display:flex;justify-content:space-between;align-items:baseline;padding:14px 4px 14px 0;border-bottom:1px solid rgba(17,17,17,.3);font-size:22px;letter-spacing:-.02em;font-weight:500;color:var(--ink);transition:background .12s,color .12s}
+.home .hd{font-size:12px;letter-spacing:0;font-weight:400}
+.home:hover,.home:active{background:var(--blue);color:#fff}
+.hb{background:none;border:0;padding:0;width:44px;height:28px;margin:-8px -8px 0 0;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:8px;cursor:pointer}
+.hb i{display:block;width:28px;height:1px;background:currentColor;transition:transform .25s var(--e)}
+.hb.x i:first-child{transform:translateY(4.5px) rotate(45deg)}
+.hb.x i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.hb:hover i,.hb:active i{background:var(--blue)}
+.menu-btn{background:none;border:0;padding:0;font:inherit;font-size:12px;font-weight:600;color:inherit;cursor:pointer}
+#menu{position:fixed;inset:0;max-width:430px;margin:0 auto;box-sizing:border-box;background:var(--g);color:var(--ink);visibility:hidden;opacity:0;padding:calc(20px + env(safe-area-inset-top)) 16px 48px;overflow-y:auto;transition:opacity var(--t) ease,visibility 0s linear var(--t);z-index:5}
+#menu.open{opacity:1;visibility:visible;transition:opacity var(--t) ease}
+#menu a{color:inherit}
+.mrow{display:flex;justify-content:space-between;align-items:baseline;padding:12px 4px 12px 0;border-bottom:1px solid rgba(17,17,17,.3);font-size:26px;letter-spacing:-.03em;font-weight:500;transition:background .12s,color .12s}
+.mrow .d{font-size:12px;letter-spacing:0;font-weight:400}
+.mrow.s{font-size:15px;letter-spacing:0;font-weight:400;padding:8px 4px 8px 0}
+.mrow:hover,.mrow:active{background:var(--blue);color:#fff}
+.foot{margin-top:64px}
+.foot .cl.on{color:var(--blue);text-decoration-color:var(--blue);font-weight:600}
+.ll{margin-top:10px;font-size:15px;line-height:1.7}
+.lk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ink);transition:background .12s,color .12s}
+.lk .d{font-size:12px}
+.lk:hover,.lk:active{background:var(--blue);color:#fff}
+.note{margin:14px 0 0;max-width:300px;font-size:13px;line-height:1.5;color:#6b6b68}
+.btn{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline}
+.big{font-size:22px;line-height:1;letter-spacing:-.03em;font-weight:600}
+.ix{display:grid;grid-template-columns:1fr 44px;gap:8px;align-items:baseline;padding:7px 4px 7px 0;border-bottom:1px solid rgba(17,17,17,.3);width:100%;background:none;border-top:0;border-left:0;border-right:0;text-align:left;font:inherit;font-size:15px;line-height:1.25;color:var(--ink);cursor:pointer;transition:background .12s,color .12s}
+.ix .d{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.ix:hover,.ix.hit{background:var(--blue);color:#fff}
+.ixg{font-size:12px;padding:16px 0 4px;color:#6b6b68}
+.ixg:first-child{padding-top:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+
+<section class="screen" id="s-cover" style="background:var(--g)">
+  <div class="cover">
+    <div></div>
+    <div>
+      <h1>Recipes<br>from<br>Saylin<br>Lane</h1>
+      <div class="rule g4" style="margin-top:10px">
+        <a href="#tonight" class="m cl">What shall<br>we eat?</a>
+        <a href="#index" class="m cl">Recipes</a>
+        <a href="#larder" class="m cl">The larder</a>
+        <a href="#basics" class="m cl r">Basics</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen warm" id="s-index">
+  <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
+  <div class="g4" style="margin-top:56px;align-items:end"><span class="big" style="grid-column:1 / span 3">Recipes from Saylin Lane</span><span class="big r">Vol. 2</span></div>
+  <div class="rule" style="margin-top:10px;display:grid;grid-template-columns:96px 1fr;gap:8px">
+    <p class="m" style="margin:0;max-width:96px;opacity:.8">What we cook at home, written down for Io. The first book was Recipes from the Commune. Fifty-seven recipes, the larder and the basic preparations.</p>
+    <div>
+      <div class="tabs" id="index-tabs"><button class="on" data-sort="chapter">By chapter</button><button data-sort="az">A–Z</button><button data-sort="time">By time</button></div>
+      <div id="index-list" style="margin-top:14px"></div>
+    </div>
+  </div>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+</section>
+
+<section class="screen" id="s-tonight">
+  <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
+  <div class="rule" style="margin-top:72px"><h1>What shall<br>we eat?</h1></div>
+  <div class="rule g4" style="margin-top:36px"><span class="m">I have</span><div class="chips" style="grid-column:2 / span 3" id="chips"></div></div>
+  <div class="g4" style="margin-top:14px"><span class="m">Cooked</span><div class="chips" style="grid-column:2 / span 3" id="cooked"><button data-c="rice">rice</button><button data-c="beans">beans</button><button data-c="farro">farro</button></div></div>
+  <div class="tabs" style="margin-top:36px" id="time-tabs"><button data-t="30" class="on">Under 30 min</button><button data-t="45">Under 45</button><button data-t="60">Under an hour</button><button data-t="999">Any time</button></div>
+  <div class="tabs" style="margin-top:10px" id="who-tabs"><button data-w="any" class="on">Anyone</button><button data-w="single">For one</button><button data-w="batch">For the week</button></div>
+  <div class="rule" style="margin-top:8px;padding-top:0" id="tonight-list"></div>
+  <p class="m" id="tonight-note" style="margin-top:20px;max-width:280px"></p>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+</section>
+
+<section class="screen" id="s-recipe">
+  <div class="sticky" id="r-sticky">
+    <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
+  </div>
+  <div class="m" style="margin-top:56px;display:flex;justify-content:space-between"><span id="r-chapter"></span><span id="r-page"></span></div>
+  <div class="rule" style="margin-top:6px"><h1 id="r-title" style="font-size:40px;line-height:.98"></h1></div>
+  <div class="rule g4" style="margin-top:20px" id="r-meta"></div>
+  <p class="m" id="r-note" style="margin:8px 0 0"></p>
+  <div id="r-body"></div>
+  <div class="rule g4" style="margin-top:32px" id="r-see" hidden><span class="m">See also</span><span id="r-see-links" style="grid-column:2 / span 3;display:flex;flex-direction:column;gap:4px"></span></div>
+  <div class="rule g4" style="margin-top:12px"><span class="m">Next</span><a href="#" class="m" id="r-next" style="grid-column:2 / span 3;text-decoration:underline"></a></div>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+</section>
+
+<section class="screen" id="s-basics">
+  <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
+  <div class="rule" style="margin-top:72px"><h1>Basic<br>Preparations</h1></div>
+  <p class="p" style="margin-top:20px;max-width:300px">Small things the recipes assume you can do. Each takes a few minutes and keeps.</p>
+  <div id="basics-list"></div>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+</section>
+
+<section class="screen" id="s-larder">
+  <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
+  <div class="rule" style="margin-top:72px"><h1>The Larder</h1></div>
+  <p class="p" style="margin-top:20px;max-width:300px">What to keep so that most of the book is possible on an ordinary evening.</p>
+  <div id="larder-list"></div>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+</section>
+
+<section id="menu" aria-hidden="true">
+  <div class="nav"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><button class="hb x" aria-label="Close"><i></i><i></i></button></div>
+  <div style="margin-top:56px;border-top:1px solid currentColor">
+    <a href="#tonight" class="mrow"><span>What shall we eat?</span></a>
+    <a href="#index" class="mrow"><span>Recipes</span></a>
+    <a href="#larder" class="mrow"><span>The larder</span></a>
+    <a href="#basics" class="mrow"><span>Basics</span></a>
+  </div>
+  <div class="m" style="margin-top:36px;color:#6b6b68">Chapters</div>
+  <div id="menu-chapters" style="margin-top:6px;border-top:1px solid currentColor"></div>
+</section>
+</div>
+<script>
+const DATA = __DATA__;
+const SEARCH = __SEARCH__;
+const BASICS = ["Basic Preparations","Pickled Red Onions"];
+const CH = DATA.chapters.map((c,i)=>[c,i+1]);
+const MOVE = {"Tomato-Poached Fish With Chile Oil and Herbs":"Fish","Basic Preparations":"Basics","Pickled Red Onions":"Basics"};
+const chNum = name => (CH.find(c=>c[0]===name)||[0,0])[1];
+const R = DATA.recipes.map((r,i)=>({...r,i,chapter:MOVE[r.title]||r.chapter,hi:(()=>{const m=(r.meta.total||'').match(/\d+/g);return m?+m[m.length-1]:999})()}));
+R.forEach(r=>{ const sib=R.filter(x=>x.chapter===r.chapter); r.num = r.chapter==='Basics' ? 'B.'+(sib.indexOf(r)+1) : chNum(r.chapter)+'.'+(sib.indexOf(r)+1); });
+const BOOK = R.filter(r=>r.chapter!=='Basics');
+const nt = s => s.replace(/[’‘]/g,"'").toLowerCase();
+const byTitle = t => R.find(r=>nt(r.title)===nt(t)) || R.find(r=>nt(t).includes(nt(r.title))||nt(r.title).includes(nt(t.split(' (')[0])));
+const ALIAS = {"Roasted Cauliflower and Chickpeas":"Farro Bowl with Roasted Cauliflower and Chickpeas","Summer Tomatoes and Tuna":"Farro Bowl with Summer Tomatoes and Tuna","Farro Bowls":"Farro Bowl with Roasted Cauliflower and Chickpeas","Alternative: Kale and Roasted Delicata Squash Salad with Sage":"Kale and Roasted Delicata Squash Salad","Simple Savory Tarts: Beet and Whipped Feta":"Simple Savory Tarts","Simple Savory Tarts: Roasted Carrots":"Simple Savory Tarts","Chickpeas with Yogurt and Cucumber":"Summer Lunch","Summer Tomatoes":"Summer Lunch"};
+const recipeFor = s => byTitle(ALIAS[s.title]||s.title) || R.find(r=>r.title==='Basic Preparations');
+const norm = s => s.replace(/s$/,'').replace('potatoe','potato').replace('red onion','onion');
+
+// ---------- menu ----------
+const menuEl=document.getElementById('menu');
+function openMenu(){ menuEl.classList.add('open'); menuEl.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+function closeMenu(){ menuEl.classList.remove('open'); menuEl.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+document.querySelectorAll('.screen .hb').forEach(b=>b.addEventListener('click',openMenu));
+menuEl.querySelector('.hb').addEventListener('click',closeMenu);
+menuEl.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+menuEl.querySelectorAll('.mrow').forEach((a,i)=>a.style.setProperty('--d',(i*40)+'ms'));
+addEventListener('keydown',e=>{ if(e.key==='Escape') closeMenu(); });
+const CRUMB={tonight:'What shall we eat?',index:'Recipes',larder:'The larder',basics:'Basics',recipe:''};
+let from='index';
+// ---------- routing ----------
+let current = null, cur = 'cover';
+function show(id, back){
+  const next = document.getElementById('s-'+id);
+  if(current===next) return;
+  if(current){ current.classList.remove('on'); }
+  next.classList.toggle('back', !!back); window.scrollTo(0,0); document.documentElement.scrollTop=0; document.body.scrollTop=0; try{ document.getElementById('app').scrollIntoView({block:'start'}); }catch(e){}
+  next.classList.add('on');
+  current = next; cur = id;
+  document.querySelectorAll('#crumb').forEach(c=>{ if(id!=='recipe'){ c.textContent=CRUMB[id]||''; c.removeAttribute('href'); c.style.textDecoration='none'; } });
+  document.querySelectorAll('#menu .mrow:not(.s)').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(id==='recipe'?'index':id)));
+  closeMenu();
+  document.querySelectorAll('.foot a[data-n]').forEach(a=>a.classList.toggle('on',a.dataset.n===(id==='recipe'?'index':id)));
+}
+function route(){
+  const h = location.hash.slice(1) || 'cover';
+  if(h.startsWith('recipe/')){ openRecipe(+h.split('/')[1]); show('recipe'); }
+  else show(h, h==='cover');
+}
+addEventListener('hashchange', route);
+
+// ---------- index ----------
+const indexList = document.getElementById('index-list');
+let sort='chapter';
+const ALSO = {};
+function renderIndex(first){
+  const old = new Map([...indexList.querySelectorAll('.ix')].map(el=>[el.dataset.k, el.getBoundingClientRect().top]));
+  indexList.innerHTML='';
+  const wrap = document.createElement('div'); if(first) wrap.className='rise';
+  const add=(r,key,alsoFrom)=>{
+    const el=document.createElement('button'); el.className='ix flip'; el.dataset.k=key;
+    el.innerHTML=`<span>${r.title}${alsoFrom?` <span style="opacity:.55;font-size:12px">· see ${r.chapter}</span>`:''}</span><span class="d">${sort==='time'?r.meta.total.replace(' min',''):r.num}</span>`;
+    el.onclick=()=>{ el.classList.add('hit'); from='index'; setTimeout(()=>{ location.hash='recipe/'+r.i; el.classList.remove('hit'); },160); };
+    wrap.appendChild(el);
+  };
+  if(sort==='chapter'){
+    CH.forEach(c=>{
+      const g=document.createElement('div'); g.className='ixg'; g.textContent=c[1]+' '+c[0]; wrap.appendChild(g);
+      BOOK.filter(r=>r.chapter===c[0]).forEach(r=>add(r,'r'+r.i));
+      (ALSO[c[0]]||[]).map(byTitle).filter(r=>r&&r.chapter!==c[0]).forEach(r=>add(r,'a'+r.i,true));
+    });
+  } else {
+    const rows=BOOK.slice(); if(sort==='az') rows.sort((a,b)=>a.title.localeCompare(b.title)); else rows.sort((a,b)=>a.hi-b.hi);
+    rows.forEach(r=>add(r,'r'+r.i));
+  }
+  indexList.appendChild(wrap);
+  if(old.size){
+    wrap.querySelectorAll('.ix').forEach(el=>{ const o=old.get(el.dataset.k); if(o==null) return; const d=o-el.getBoundingClientRect().top; if(!d) return; el.style.transition='none'; el.style.transform=`translateY(${d}px)`; requestAnimationFrame(()=>{ el.style.transition=''; el.style.transform=''; }); });
+  }
+  if(first){ wrap.querySelectorAll('.ix').forEach((el,i)=>{ el.classList.add('draw'); el.style.setProperty('--d',Math.min(i*30,900)+'ms'); }); setTimeout(()=>{ wrap.classList.remove('rise'); wrap.querySelectorAll('.ix').forEach(el=>{ el.classList.remove('draw'); el.style.removeProperty('--d'); }); },1800); }
+}
+document.getElementById('index-tabs').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; sort=b.dataset.sort; [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b)); renderIndex(false); };
+
+// ---------- tonight ----------
+const PANTRY = ['chickpeas','eggs','rice','cabbage','yogurt','tomatoes','garlic','onion','potatoes','beans','pasta','lentils','kale','farro','tuna','cauliflower','green beans','arugula','beets','mushrooms','bread','feta','parmesan','lemon','olives','capers','anchovies','tofu','salmon','fish'];
+let saved={}; try{ saved=JSON.parse(localStorage.getItem('saylin')||'{}'); }catch(e){}
+const have = new Set(saved.have||['chickpeas','eggs','rice','cabbage','yogurt']); const cooked=new Set(saved.cooked||['rice']); let tmax=saved.tmax||30, who=saved.who||'any'; let showAll=false;
+function remember(){ try{ localStorage.setItem('saylin',JSON.stringify({have:[...have],cooked:[...cooked],tmax,who})); }catch(e){} }
+const chips=document.getElementById('chips');
+function renderChips(){
+  chips.innerHTML='';
+  const list = showAll ? PANTRY : PANTRY.filter(p=>have.has(p));
+  list.forEach(p=>{ const b=document.createElement('button'); b.textContent=p; b.classList.toggle('on',have.has(p)); b.onclick=()=>{ have.has(p)?have.delete(p):have.add(p); remember(); renderChips(); renderTonight(); }; chips.appendChild(b); });
+  const more=document.createElement('button'); more.textContent = showAll ? 'Done' : '+ Add'; more.style.color='#6b6b68'; more.style.textDecoration='none'; more.onclick=()=>{ showAll=!showAll; renderChips(); }; chips.appendChild(more);
+}
+renderChips();
+document.getElementById('cooked').querySelectorAll('button').forEach(b=>{ b.classList.toggle('on',cooked.has(b.dataset.c)); b.onclick=()=>{ cooked.has(b.dataset.c)?cooked.delete(b.dataset.c):cooked.add(b.dataset.c); b.classList.toggle('on'); remember(); renderTonight(); }; });
+document.getElementById('time-tabs').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; tmax=+b.dataset.t; [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b)); remember(); renderTonight(); };
+document.getElementById('who-tabs').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; who=b.dataset.w; [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b)); remember(); renderTonight(); };
+const tlist=document.getElementById('tonight-list'), tnote=document.getElementById('tonight-note');
+function minutes(s){ const m=(s.total_minutes||'').match(/\d+/g); let hi=m?+m[m.length-1]:999; const n=(s.timing_note||'').toLowerCase(); if(/cooked rice|rice ready/.test(n)&&!cooked.has('rice')) hi+=30; if(/cooked beans|beans ready/.test(n)&&!cooked.has('beans')) hi+=90; if(/cooked farro/.test(n)&&!cooked.has('farro')) hi+=30; return hi; }
+function matches(s){ const ki=s.key_ingredients.map(norm); return [...have].some(h=>ki.some(k=>k.includes(norm(h))||norm(h).includes(k))); }
+function renderTonight(){
+  const old=new Map([...tlist.children].map(el=>[el.dataset.k, el]));
+  const list=SEARCH.filter(s=>!s.meal_type.includes('component')).map(s=>({s,min:minutes(s)}))
+    .filter(x=>x.min<=tmax && matches(x.s) && (who==='any' || (who==='single'? x.s.portion!=='batch' : x.s.portion==='batch')))
+    .sort((a,b)=>a.min-b.min);
+  const keep=new Set(list.map(x=>x.s.title));
+  // fade out removed rows, then rebuild
+  let delay=0;
+  old.forEach((el,k)=>{ if(!keep.has(k)){ el.classList.add('gone'); delay=220; } });
+  setTimeout(()=>{
+    tlist.innerHTML='';
+    list.forEach(({s,min},idx)=>{
+      const r=recipeFor(s); const el=document.createElement('button'); el.className='e flip'; el.dataset.k=s.title;
+      const needs = min>(+((s.total_minutes||'').match(/\d+/g)||[0]).pop()) ? ' · needs cooked rice' : '';
+      const th=(r&&PHOTOS[r.title])?`<img class="th" src="photos/${PHOTOS[r.title][0]}.jpg" alt="" loading="lazy">`:'';
+      el.innerHTML=`<span><span class="et">${s.title}</span><span class="ec">${s.category}${needs}</span></span><span class="ed">${th}${s.total_minutes} min<br>${r?r.num:''}</span>`;
+      el.onclick=()=>{ from='tonight'; location.hash='recipe/'+r.i; };
+      if(!old.has(s.title)){ el.style.animation=`fadeIn .5s ease ${idx*40}ms both`; }
+      tlist.appendChild(el); const thumb=el.querySelector('.th'); if(thumb){ const d=()=>thumb.classList.add('in'); if(thumb.complete&&thumb.naturalWidth) d(); else thumb.onload=d; }
+    });
+    tnote.textContent = list.length ? `${list.length} of 58 dishes fit what you have and ${tmax===999?'any time':tmax+' minutes'}.` : 'Nothing fits yet. Add an ingredient or allow more time.';
+  },delay);
+}
+
+// ---------- photos ----------
+const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"A Pot of Beans":["pot-of-beans"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"Beans on Toast with Garlic, Tomatoes and Fresh Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
+const BASIC_PHOTOS = {"Lace Eggs":"lace-egg"};
+const fig = (name,alt) => { const f=document.createElement('figure'); f.className='ph'; const im=new Image(); im.src=`photos/${name}.jpg`; im.alt=alt; im.loading='lazy'; const done=()=>im.classList.add('in'); if(im.complete) done(); else im.onload=done; f.appendChild(im); return f; };
+
+// ---------- recipe ----------
+function openRecipe(i){
+  const r=R[i]; if(!r) return;
+  document.getElementById('r-title').textContent=r.title;
+  document.getElementById('r-chapter').textContent=r.chapter;
+  const cr=document.querySelector('#s-recipe #crumb'); cr.textContent = from==='tonight' ? '← What shall we eat?' : '← '+r.chapter;
+  cr.href = from==='tonight' ? '#tonight' : '#index'; cr.style.textDecoration='none';
+  cr.onclick = from==='tonight' ? null : (e)=>{ e.preventDefault(); sort='chapter'; location.hash='index'; setTimeout(()=>{ const g=[...indexList.querySelectorAll('.ixg')].find(x=>x.textContent===chNum(r.chapter)+' '+r.chapter); if(g) window.scrollTo({top:g.getBoundingClientRect().top+window.scrollY-16}); },60); };
+  document.getElementById('r-page').textContent=r.num;
+  const m=r.meta; const meta=document.getElementById('r-meta');
+  meta.innerHTML = m.total ? `<span class="m">Prep<br><b>${m.prep}</b></span><span class="m">Cook<br><b>${m.cook}</b></span><span class="m">Total<br><b>${m.total}</b></span><span class="m r">${r.serves?r.serves.split(' ')[0]+'<br><b>'+r.serves.split(' ').slice(1).join(' ')+'</b>':''}</span>` : '';
+  meta.style.display = m.total?'':'none';
+  document.getElementById('r-note').textContent = m.note||'';
+  const body=document.getElementById('r-body'); body.innerHTML=''; body.className='rise';
+  const ph=PHOTOS[r.title]||[]; if(ph[0]) body.appendChild(fig(ph[0], r.title));
+  let stepN=0, ingN=0, curH='', inIng=false;
+  r.blocks.forEach(b=>{
+    if(b.h){ curH=b.h; inIng = b.h==='Ingredients' || (inIng && /^For /.test(b.h)); const isBar=/^(Ingredients|Steps)$/.test(b.h); const h=document.createElement('div'); h.className=isBar?'bar':'sub'; h.textContent=b.h; body.appendChild(h); if(b.h==='Ingredients') ingN=0; if(b.h==='Steps') stepN=0; }
+    if(b.links){ b.links.map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='lk'; a.href='#recipe/'+x.i; a.innerHTML=`<span>${x.title}</span><span class="d">${x.num}</span>`; a.onclick=()=>{ from='index'; }; body.appendChild(a); }); }
+    (b.items||[]).forEach(it=>{
+      if(it.k==='li'){ ingN++; const d=document.createElement('div'); d.className='ing'; d.innerHTML=`<span class="n">${inIng?String(ingN).padStart(2,'0'):'·'}</span><span>${it.t}</span>`; body.appendChild(d); }
+      else if(it.k==='step'){ stepN++; const d=document.createElement('div'); d.className='st'; d.innerHTML=`<span class="n">${stepN}</span><p>${it.t}</p>`; body.appendChild(d); }
+      else { const p=document.createElement('p'); p.className='p'; p.innerHTML=it.t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>'); body.appendChild(p); }
+    });
+  });
+  ph.slice(1).forEach(p=>body.appendChild(fig(p, r.title)));
+  const see=document.getElementById('r-see'), sl=document.getElementById('r-see-links'); sl.innerHTML='';
+  (r.see||[]).map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='m'; a.style.textDecoration='underline'; a.href='#recipe/'+x.i; a.textContent=x.num+' '+x.title; sl.appendChild(a); });
+  see.style.display=(r.see&&r.see.length)?'':'none';
+  const nx=BOOK[(BOOK.indexOf(r)+1)%BOOK.length]||R[0]; const a=document.getElementById('r-next'); a.textContent=nx.num+' '+nx.title; a.href='#recipe/'+nx.i;
+  setTimeout(()=>body.classList.remove('rise'),900);
+}
+addEventListener('scroll',()=>document.getElementById('r-sticky').classList.toggle('lift',window.scrollY>40),{passive:true});
+
+// ---------- basics ----------
+const bl=document.getElementById('basics-list');
+R.filter(r=>r.chapter==='Basics').forEach(r=>{
+  const blocks = r.title==='Basic Preparations' ? r.blocks.filter(b=>b.h) : [{h:r.title,items:[{k:'p',t:'Prep: '+r.meta.prep+' · Cook: '+r.meta.cook+' · Total: '+r.meta.total+(r.meta.note?' · '+r.meta.note:'')},...r.blocks.flatMap(b=>b.items)]}];
+  blocks.forEach(b=>{
+    const h=document.createElement('div'); h.className='bar'; h.textContent=b.h; bl.appendChild(h);
+    if(BASIC_PHOTOS[b.h]) bl.appendChild(fig(BASIC_PHOTOS[b.h], b.h));
+    b.items.forEach(it=>{ const p=document.createElement('p'); const isMeta=/^Prep:/.test(it.t); p.className=isMeta?'m':'p'; p.style.marginTop=isMeta?'8px':'10px'; p.textContent=it.t.replace(/Prep: /,'Prep ').replace(/ · Cook: /,' · Cook ').replace(/ · Total: /,' · Total '); bl.appendChild(p); });
+  });
+});
+
+// ---------- larder ----------
+const ll=document.getElementById('larder-list');
+DATA.larder.forEach((g,i)=>{
+  const b=document.createElement('div'); b.className='bar'; b.textContent=g.group; b.style.marginTop=i?'28px':'28px'; ll.appendChild(b);
+  const ul=document.createElement('div'); ul.className='ll'; g.items.forEach(x=>{ const li=document.createElement('div'); li.textContent=x; ul.appendChild(li); }); ll.appendChild(ul);
+  if(g.note){ const p=document.createElement('p'); p.className='note'; p.textContent=g.note; ll.appendChild(p); }
+});
+document.querySelectorAll('#time-tabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t===tmax));
+document.querySelectorAll('#who-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.w===who));
+menuEl.querySelectorAll('.mrow').forEach((a,i)=>a.style.setProperty('--d',(i*40)+'ms'));
+const mc=document.getElementById('menu-chapters');
+CH.forEach(c=>{ const a=document.createElement('a'); a.className='mrow s'; a.href='#index'; a.onclick=()=>{ sort='chapter'; closeMenu(); setTimeout(()=>{ const g=[...indexList.querySelectorAll('.ixg')].find(x=>x.textContent===c[1]+' '+c[0]); if(g) window.scrollTo({top:g.getBoundingClientRect().top+window.scrollY-16,behavior:'smooth'}); },520); }; a.innerHTML=`<span>${c[0]}</span><span class="d">${c[1]}</span>`; mc.appendChild(a); });
+menuEl.querySelectorAll('.mrow').forEach((a,i)=>a.style.setProperty('--d',(i*40)+'ms'));
+renderIndex(true); renderTonight();
+if(!location.hash.startsWith('#recipe/')) history.replaceState(null,'',location.pathname+location.search);
+route();
+
+if('serviceWorker' in navigator){ addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); }); }
+</script>
+</body>
+</html>
