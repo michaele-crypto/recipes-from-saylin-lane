@@ -73,7 +73,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .sticky{position:sticky;top:0;background:var(--paper);z-index:2;margin:0 -16px;padding:calc(20px + env(safe-area-inset-top)) 16px 10px;transition:box-shadow var(--t)}
 .sticky.lift{box-shadow:0 1px 0 var(--ink)}
 /* staggered rise */
-.rise>*{animation:fadeIn .5s ease both}
+.rise>*,.rise>.rc>*{animation:fadeIn .5s ease both}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .draw{position:relative;border-bottom-color:transparent!important}
 .draw::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--rule);transform-origin:left;transform:scaleX(0);animation:drawIn .5s ease forwards;animation-delay:var(--d,0s)}
@@ -118,6 +118,72 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .ix:hover,.ix.hit{background:var(--blue);color:#fff}
 .ixg{font-size:12px;padding:16px 0 4px;color:#6b6b68}
 .ixg:first-child{padding-top:0}
+/* ---------- wide screens ---------- */
+@media (min-width:760px){
+  html,body{background:var(--paper)}
+  #app{max-width:none}
+  .screen{padding:32px 48px 64px}
+  .wrap{max-width:1280px;margin:0 auto}
+  .nav a,.nav span,.m,.nav3 #crumb{font-size:13px}
+  .mark{font-size:12px}.mark i{width:16px;height:16px}
+  #s-cover{padding:32px 48px 40px}
+  .cover{min-height:calc(100vh - 72px)}
+  .cover h1{font-size:clamp(96px,13vw,190px);line-height:.88;letter-spacing:-.05em;max-width:80vw}
+  .cover .g4,.foot.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cover .cl,.foot .cl{font-size:14px}
+  .cover .cl br,.foot .cl br{display:none}
+  .cover .g4{margin-top:24px!important;padding-top:12px}
+  h1{font-size:72px;letter-spacing:-.045em}
+  #r-title{font-size:72px!important;line-height:.95!important;max-width:14ch}
+  .big{font-size:28px}
+  .sticky{margin:0 -48px;padding:32px 48px 12px}
+  /* recipes index */
+  #s-index .rule[style*="96px"]{grid-template-columns:260px 1fr!important;gap:48px!important}
+  #s-index .rule p.m{max-width:220px!important;font-size:14px;line-height:1.5}
+  .ix{grid-template-columns:1fr 140px;font-size:19px;padding:10px 8px 10px 0}
+  .ix .d{font-size:13px}
+  .ixg{font-size:13px;padding:28px 0 6px}
+  .tabs,.tabs button{font-size:14px}
+  /* what shall we eat */
+  #s-tonight .chips button{font-size:16px}
+  .fl{grid-template-columns:120px repeat(3,1fr)!important}
+  #tonight-list{max-width:960px}
+  .e{grid-template-columns:1fr 120px;padding:24px 0}
+  .e .et{font-size:30px}
+  .e .th{width:120px;height:120px}
+  #tonight-note{max-width:420px!important}
+  /* recipe */
+  #r-body{display:grid;grid-template-columns:5fr 7fr;column-gap:64px;align-items:start}
+  #r-body .rc{min-width:0}
+  #r-body .rc1:only-child{grid-column:1 / -1;max-width:720px}
+  #r-body .rc2 .bar:first-child{margin-top:32px}
+  .ing{font-size:15px}
+  .st p{font-size:18px;line-height:1.5}
+  .st{padding:16px 0}
+  .ph img{aspect-ratio:4 / 3}
+  #r-meta.g4{max-width:640px}
+  #r-see,#r-next-row{max-width:640px}
+  /* larder, basics */
+  #larder-list{display:grid;grid-template-columns:repeat(3,1fr);column-gap:48px;align-items:start}
+  #basics-list{display:grid;grid-template-columns:repeat(2,1fr);column-gap:64px;align-items:start}
+  .lg .bar{margin-top:28px}
+  .ll{font-size:16px}
+  .p{font-size:16px}
+  .note{max-width:none}
+  #s-larder p.p,#s-basics p.p{max-width:420px!important;font-size:16px}
+  /* menu */
+  #menu{max-width:none;padding:32px 48px 64px}
+  .mcols{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:64px;align-items:start}
+  .mcols>div{margin-top:0!important}
+  .mrow{font-size:40px;padding:16px 8px 16px 0}
+  .mrow.s{font-size:22px;padding:10px 8px 10px 0}
+  .mrow .d{font-size:13px}
+  .foot{margin-top:96px}
+}
+@media (min-width:1100px){
+  .ix{grid-template-columns:1fr 160px;font-size:21px}
+  .mrow{font-size:52px}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -130,7 +196,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
     <div>
       <h1>Recipes<br>from<br>Saylin<br>Lane</h1>
       <div class="rule g4" style="margin-top:10px">
-        <a href="#tonight" class="m cl">What shall<br>we eat?</a>
+        <a href="#tonight" class="m cl">What shall<br> we eat?</a>
         <a href="#index" class="m cl">Recipes</a>
         <a href="#larder" class="m cl">The larder</a>
         <a href="#basics" class="m cl r">Basics</a>
@@ -149,19 +215,19 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
       <div id="index-list" style="margin-top:14px"></div>
     </div>
   </div>
-<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
 
 <section class="screen" id="s-tonight">
   <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
-  <div class="rule" style="margin-top:72px"><h1>What shall<br>we eat?</h1></div>
-  <div class="rule g4" style="margin-top:36px"><span class="m">I have</span><div class="chips" style="grid-column:2 / span 3" id="chips"></div></div>
-  <div class="g4" style="margin-top:14px"><span class="m">Cooked</span><div class="chips" style="grid-column:2 / span 3" id="cooked"><button data-c="rice">rice</button><button data-c="beans">beans</button><button data-c="farro">farro</button></div></div>
+  <div class="rule" style="margin-top:72px"><h1>What shall<br> we eat?</h1></div>
+  <div class="rule g4 fl" style="margin-top:36px"><span class="m">I have</span><div class="chips" style="grid-column:2 / span 3" id="chips"></div></div>
+  <div class="g4 fl" style="margin-top:14px"><span class="m">Cooked</span><div class="chips" style="grid-column:2 / span 3" id="cooked"><button data-c="rice">rice</button><button data-c="beans">beans</button><button data-c="farro">farro</button></div></div>
   <div class="tabs" style="margin-top:36px" id="time-tabs"><button data-t="30" class="on">Under 30 min</button><button data-t="45">Under 45</button><button data-t="60">Under an hour</button><button data-t="999">Any time</button></div>
   <div class="tabs" style="margin-top:10px" id="who-tabs"><button data-w="any" class="on">Anyone</button><button data-w="single">For one</button><button data-w="batch">For the week</button></div>
   <div class="rule" style="margin-top:8px;padding-top:0" id="tonight-list"></div>
   <p class="m" id="tonight-note" style="margin-top:20px;max-width:280px"></p>
-<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
 
 <section class="screen" id="s-recipe">
@@ -174,8 +240,8 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <p class="m" id="r-note" style="margin:8px 0 0"></p>
   <div id="r-body"></div>
   <div class="rule g4" style="margin-top:32px" id="r-see" hidden><span class="m">See also</span><span id="r-see-links" style="grid-column:2 / span 3;display:flex;flex-direction:column;gap:4px"></span></div>
-  <div class="rule g4" style="margin-top:12px"><span class="m">Next</span><a href="#" class="m" id="r-next" style="grid-column:2 / span 3;text-decoration:underline"></a></div>
-<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+  <div class="rule g4" style="margin-top:12px" id="r-next-row"><span class="m">Next</span><a href="#" class="m" id="r-next" style="grid-column:2 / span 3;text-decoration:underline"></a></div>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
 
 <section class="screen" id="s-basics">
@@ -183,7 +249,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <div class="rule" style="margin-top:72px"><h1>Basic<br>Preparations</h1></div>
   <p class="p" style="margin-top:20px;max-width:300px">Small things the recipes assume you can do. Each takes a few minutes and keeps.</p>
   <div id="basics-list"></div>
-<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
 
 <section class="screen" id="s-larder">
@@ -191,19 +257,23 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <div class="rule" style="margin-top:72px"><h1>The Larder</h1></div>
   <p class="p" style="margin-top:20px;max-width:300px">What to keep so that most of the book is possible on an ordinary evening.</p>
   <div id="larder-list"></div>
-<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br>we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
+<footer class="foot rule g4"><a href="#tonight" class="m cl" data-n="tonight">What shall<br> we eat?</a><a href="#index" class="m cl" data-n="index">Recipes</a><a href="#larder" class="m cl" data-n="larder">The larder</a><a href="#basics" class="m cl r" data-n="basics">Basics</a></footer>
 </section>
 
 <section id="menu" aria-hidden="true">
   <div class="nav"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><button class="hb x" aria-label="Close"><i></i><i></i></button></div>
+  <div class="mcols">
   <div style="margin-top:56px;border-top:1px solid currentColor">
     <a href="#tonight" class="mrow"><span>What shall we eat?</span></a>
     <a href="#index" class="mrow"><span>Recipes</span></a>
     <a href="#larder" class="mrow"><span>The larder</span></a>
     <a href="#basics" class="mrow"><span>Basics</span></a>
   </div>
-  <div class="m" style="margin-top:36px;color:#6b6b68">Chapters</div>
+  <div style="margin-top:36px">
+  <div class="m" style="color:#6b6b68">Chapters</div>
   <div id="menu-chapters" style="margin-top:6px;border-top:1px solid currentColor"></div>
+  </div>
+  </div>
 </section>
 </div>
 <script>
@@ -347,10 +417,12 @@ function openRecipe(i){
   meta.innerHTML = m.total ? `<span class="m">Prep<br><b>${m.prep}</b></span><span class="m">Cook<br><b>${m.cook}</b></span><span class="m">Total<br><b>${m.total}</b></span><span class="m r">${r.serves?r.serves.split(' ')[0]+'<br><b>'+r.serves.split(' ').slice(1).join(' ')+'</b>':''}</span>` : '';
   meta.style.display = m.total?'':'none';
   document.getElementById('r-note').textContent = m.note||'';
-  const body=document.getElementById('r-body'); body.innerHTML=''; body.className='rise';
+  const rb=document.getElementById('r-body'); rb.innerHTML=''; rb.className='rise';
+  const c1=document.createElement('div'); c1.className='rc rc1'; const c2=document.createElement('div'); c2.className='rc rc2'; rb.appendChild(c1); rb.appendChild(c2); let body=c1;
   const ph=PHOTOS[r.title]||[]; if(ph[0]) body.appendChild(fig(ph[0], r.title));
   let stepN=0, ingN=0, curH='', inIng=false;
   r.blocks.forEach(b=>{
+    if(body===c1 && (b.h==='Steps' || (b.items||[]).some(x=>x.k==='step'))) body=c2;
     if(b.h){ curH=b.h; inIng = b.h==='Ingredients' || (inIng && /^For /.test(b.h)); const isBar=/^(Ingredients|Steps)$/.test(b.h); const h=document.createElement('div'); h.className=isBar?'bar':'sub'; h.textContent=b.h; body.appendChild(h); if(b.h==='Ingredients') ingN=0; if(b.h==='Steps') stepN=0; }
     if(b.links){ b.links.map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='lk'; a.href='#recipe/'+x.i; a.innerHTML=`<span>${x.title}</span><span class="d">${x.num}</span>`; a.onclick=()=>{ from='index'; }; body.appendChild(a); }); }
     (b.items||[]).forEach(it=>{
@@ -359,12 +431,13 @@ function openRecipe(i){
       else { const p=document.createElement('p'); p.className='p'; p.innerHTML=it.t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>'); body.appendChild(p); }
     });
   });
-  ph.slice(1).forEach(p=>body.appendChild(fig(p, r.title)));
+  ph.slice(1).forEach(p=>c1.appendChild(fig(p, r.title)));
+  if(!c2.childNodes.length) c2.remove();
   const see=document.getElementById('r-see'), sl=document.getElementById('r-see-links'); sl.innerHTML='';
   (r.see||[]).map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='m'; a.style.textDecoration='underline'; a.href='#recipe/'+x.i; a.textContent=x.num+' '+x.title; sl.appendChild(a); });
   see.style.display=(r.see&&r.see.length)?'':'none';
   const nx=BOOK[(BOOK.indexOf(r)+1)%BOOK.length]||R[0]; const a=document.getElementById('r-next'); a.textContent=nx.num+' '+nx.title; a.href='#recipe/'+nx.i;
-  setTimeout(()=>body.classList.remove('rise'),900);
+  setTimeout(()=>rb.classList.remove('rise'),900);
 }
 addEventListener('scroll',()=>document.getElementById('r-sticky').classList.toggle('lift',window.scrollY>40),{passive:true});
 
@@ -373,18 +446,20 @@ const bl=document.getElementById('basics-list');
 R.filter(r=>r.chapter==='Basics').forEach(r=>{
   const blocks = r.title==='Basic Preparations' ? r.blocks.filter(b=>b.h) : [{h:r.title,items:[{k:'p',t:'Prep: '+r.meta.prep+' · Cook: '+r.meta.cook+' · Total: '+r.meta.total+(r.meta.note?' · '+r.meta.note:'')},...r.blocks.flatMap(b=>b.items)]}];
   blocks.forEach(b=>{
-    const h=document.createElement('div'); h.className='bar'; h.textContent=b.h; bl.appendChild(h);
-    if(BASIC_PHOTOS[b.h]) bl.appendChild(fig(BASIC_PHOTOS[b.h], b.h));
-    b.items.forEach(it=>{ const p=document.createElement('p'); const isMeta=/^Prep:/.test(it.t); p.className=isMeta?'m':'p'; p.style.marginTop=isMeta?'8px':'10px'; p.textContent=it.t.replace(/Prep: /,'Prep ').replace(/ · Cook: /,' · Cook ').replace(/ · Total: /,' · Total '); bl.appendChild(p); });
+    const lg=document.createElement('div'); lg.className='lg'; bl.appendChild(lg);
+    const h=document.createElement('div'); h.className='bar'; h.textContent=b.h; lg.appendChild(h);
+    if(BASIC_PHOTOS[b.h]) lg.appendChild(fig(BASIC_PHOTOS[b.h], b.h));
+    b.items.forEach(it=>{ const p=document.createElement('p'); const isMeta=/^Prep:/.test(it.t); p.className=isMeta?'m':'p'; p.style.marginTop=isMeta?'8px':'10px'; p.textContent=it.t.replace(/Prep: /,'Prep ').replace(/ · Cook: /,' · Cook ').replace(/ · Total: /,' · Total '); lg.appendChild(p); });
   });
 });
 
 // ---------- larder ----------
 const ll=document.getElementById('larder-list');
 DATA.larder.forEach((g,i)=>{
-  const b=document.createElement('div'); b.className='bar'; b.textContent=g.group; b.style.marginTop=i?'28px':'28px'; ll.appendChild(b);
-  const ul=document.createElement('div'); ul.className='ll'; g.items.forEach(x=>{ const li=document.createElement('div'); li.textContent=x; ul.appendChild(li); }); ll.appendChild(ul);
-  if(g.note){ const p=document.createElement('p'); p.className='note'; p.textContent=g.note; ll.appendChild(p); }
+  const lg=document.createElement('div'); lg.className='lg'; ll.appendChild(lg);
+  const b=document.createElement('div'); b.className='bar'; b.textContent=g.group; b.style.marginTop='28px'; lg.appendChild(b);
+  const ul=document.createElement('div'); ul.className='ll'; g.items.forEach(x=>{ const li=document.createElement('div'); li.textContent=x; ul.appendChild(li); }); lg.appendChild(ul);
+  if(g.note){ const p=document.createElement('p'); p.className='note'; p.textContent=g.note; lg.appendChild(p); }
 });
 document.querySelectorAll('#time-tabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t===tmax));
 document.querySelectorAll('#who-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.w===who));
