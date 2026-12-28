@@ -443,7 +443,7 @@ function renderTonight(){
 }
 
 // ---------- photos ----------
-const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"Everyday Beans":["pot-of-beans"],"Chili":["chili"],"Zucchini Soup":["zucchini-soup"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"White Beans on Toast with Tomatoes and Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
+const PHOTOS = {"Simple Savory Tarts":["beet-tart"],"Beets with Garlicky Yogurt and Dill":["beets-yogurt"],"Everyday Beans":["everyday-beans"],"A Brothy Pot of Beans":["pot-of-beans"],"Chili":["chili"],"Zucchini Soup":["zucchini-soup"],"Lentil Stew":["lentil-stew"],"Breakfast Rice Bowl":["breakfast-rice-bowl"],"Rice, Tomato and Egg":["rice-tomato-egg"],"White Beans on Toast with Tomatoes and Herbs":["beans-on-toast"],"Winter Lunch":["winter-lunch"],"Summer Lunch":["summer-lunch","tomato-salad"]};
 const BASIC_PHOTOS = {"Lace Eggs":"lace-egg"};
 const fig = (name,alt) => { const f=document.createElement('figure'); f.className='ph'; const im=new Image(); im.src=`photos/${name}.jpg`; im.alt=alt; im.loading='lazy'; const done=()=>im.classList.add('in'); if(im.complete) done(); else im.onload=done; f.appendChild(im); return f; };
 
@@ -452,6 +452,7 @@ const BASIC_LINKS = [
   [/[Cc]aramelized onions?|caramelize it as described in (Basic Preparations)/, 'caramelized-onions'],
   [/[Ss]ushi [Rr]ice/, 'sushi-rice'], [/[Pp]ickled [Rr]ed [Oo]nions?/, 'pickled-red-onions'], [/[Tt]oasted [Pp]anko/, 'toasted-panko'],
   [/[Ll]ace [Ee]ggs?/, 'lace-eggs'], [/[Ss]oft-? ?(and|or) [Hh]ard-[Bb]oiled [Ee]ggs?|[Hh]ard-[Bb]oiled [Ee]ggs?|[Ss]oft-[Bb]oiled [Ee]ggs?/, 'soft-and-hard-boiled-eggs'],
+  [/[Aa] [Pp]ot of [Bb]eans/, 'a-pot-of-beans'],
   [/[Bb]oiled eggs/, 'soft-and-hard-boiled-eggs'],
   [/Basic Preparations/, ''] ];
 // phrases that point at a particular recipe only on a particular page
@@ -506,6 +507,7 @@ const bl=document.getElementById('basics-list');
 R.filter(r=>r.chapter==='Basics').forEach(r=>{
   const blocks = r.title==='Basic Preparations' ? r.blocks.filter(b=>b.h) : [{h:r.title,items:[{k:'p',t:'Prep: '+r.meta.prep+' · Cook: '+r.meta.cook+' · Total: '+r.meta.total+(r.meta.note?' · '+r.meta.note:'')},...r.blocks.flatMap(b=>b.items)]}];
   blocks.forEach(b=>{
+    if(b.links){ const lg=bl.lastElementChild; const h=document.createElement('div'); h.className='sub'; h.textContent=b.h; lg.appendChild(h); b.links.map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='lk'; a.href='#recipe/'+x.i; a.innerHTML=`<span>${x.title}</span><span class="d">${x.num}</span>`; a.onclick=()=>{ from='index'; leaveByLink(); }; lg.appendChild(a); }); return; }
     const lg=document.createElement('div'); lg.className='lg'; bl.appendChild(lg);
     const h=document.createElement('div'); h.className='bar anchor'; h.id='b-'+slug(b.h); h.textContent=b.h; lg.appendChild(h);
     const tc=document.createElement('a'); tc.className='lk'; tc.href='#basics/'+slug(b.h); tc.innerHTML=`<span>${b.h}</span>`; document.getElementById('basics-toc').appendChild(tc);

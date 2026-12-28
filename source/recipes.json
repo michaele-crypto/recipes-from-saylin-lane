@@ -180,6 +180,58 @@
      ]
     },
     {
+     "h": "A Pot of Beans",
+     "items": [
+      {
+       "k": "p",
+       "t": "Prep: 10–15 min · Cook: 60–180+ min · Total: 70–195+ min"
+      },
+      {
+       "k": "p",
+       "t": "I love to have a pot of beans. There is so much you can do with them. You can make this with many kinds of white or brown beans. Pinto and cranberry beans make a particularly rich broth."
+      },
+      {
+       "k": "p",
+       "t": "I prefer beans from Rancho Gordo or other small-scale purveyors. They tend to be fresher, more flavorful and quicker to cook. I don't presoak my beans. I simply start early and allow plenty of time."
+      },
+      {
+       "k": "li",
+       "t": "1 bag (1 lb) dried beans, white or brown"
+      },
+      {
+       "k": "li",
+       "t": "Garlic, an onion and a bay leaf"
+      },
+      {
+       "k": "li",
+       "t": "Salt and water"
+      },
+      {
+       "k": "step",
+       "t": "Put the beans in a pot with garlic, onion and a bay leaf. Cover generously with water and salt well. Bring to a rapid boil for 10–15 minutes, then reduce to a gentle simmer and cover. Start checking after an hour; cook until completely tender and creamy inside (1–3 hours or longer)."
+      },
+      {
+       "k": "p",
+       "t": "If the beans need more liquid as they simmer, add more water."
+      },
+      {
+       "k": "p",
+       "t": "For the week. Keep the remaining beans in their liquor. Refrigerate promptly in shallow containers and use within 3–4 days. Freeze any you want for later in the week."
+      }
+     ]
+    },
+    {
+     "h": "Things you can do with these beans",
+     "links": [
+      "Everyday Beans",
+      "Beans and Rice",
+      "Beans on Toast, Several Ways",
+      "White Beans on Toast with Tomatoes and Herbs",
+      "Bean Burrito",
+      "Tuscan Bean and Kale Soup"
+     ]
+    },
+    {
      "h": "Caramelized Onions",
      "items": [
       {
@@ -819,20 +871,32 @@
      "items": [
       {
        "k": "li",
-       "t": "For either pot. 1 bag (1 lb) dried beans, white or brown, garlic, onion, a bay leaf, salt and water."
+       "t": "1 bag (1 lb) dried beans, white or brown"
       },
       {
        "k": "li",
-       "t": "To dress the everyday beans. An extra onion for caramelizing, olive oil, lemon juice and a little bean liquor. Parsley or cilantro if you like."
+       "t": "Garlic, an onion and a bay leaf"
       },
       {
        "k": "li",
-       "t": "For the more flavorful pot. Use 1 whole head of garlic and 1 whole onion for the aromatics. Add 1 lemon, olive oil and dried chile."
+       "t": "Salt and water"
+      },
+      {
+       "k": "li",
+       "t": "An extra onion, for caramelizing"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil and lemon juice"
+      },
+      {
+       "k": "li",
+       "t": "Parsley or cilantro, if you like"
       }
      ]
     },
     {
-     "h": "Everyday Beans",
+     "h": "Steps",
      "items": [
       {
        "k": "step",
@@ -845,11 +909,85 @@
       {
        "k": "step",
        "t": "Spoon out as many beans as you want to eat. Toss with the caramelized onion, lemon juice, olive oil and a little bean liquor. Taste for salt. Add parsley or cilantro if you like."
+      },
+      {
+       "k": "p",
+       "t": "If the beans need more liquid as they simmer, add more water."
+      },
+      {
+       "k": "p",
+       "t": "For the week. Keep the remaining beans in their liquor. Refrigerate promptly in shallow containers and use within 3–4 days. Freeze any you want for later in the week."
+      },
+      {
+       "k": "p",
+       "t": "The plain pot, and the other things to do with it, are under A Pot of Beans in Basics."
+      }
+     ]
+    }
+   ],
+   "see": [
+    "A Brothy Pot of Beans"
+   ]
+  },
+  {
+   "title": "A Brothy Pot of Beans",
+   "page": 13,
+   "chapter": "Beans",
+   "meta": {
+    "prep": "10–15 min",
+    "cook": "60–180+ min",
+    "total": "70–195+ min",
+    "note": ""
+   },
+   "serves": "",
+   "see": [
+    "Everyday Beans"
+   ],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "The same pot, cooked with charred aromatics and a lemon so that the broth is a dish in itself. Serve the beans in their liquor."
       }
      ]
     },
     {
-     "h": "A more flavorful pot",
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "1 bag (1 lb) dried beans, white or brown"
+      },
+      {
+       "k": "li",
+       "t": "1 whole head of garlic"
+      },
+      {
+       "k": "li",
+       "t": "1 whole onion"
+      },
+      {
+       "k": "li",
+       "t": "1 lemon"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "1 dried chile and a bay leaf"
+      },
+      {
+       "k": "li",
+       "t": "Salt and water"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
      "items": [
       {
        "k": "step",
@@ -865,26 +1003,15 @@
       },
       {
        "k": "p",
-       "t": "For either method. If the beans need more liquid as they simmer, add more water."
+       "t": "If the beans need more liquid as they simmer, add more water."
       },
       {
        "k": "p",
        "t": "For the week. Keep the remaining beans in their liquor. Refrigerate promptly in shallow containers and use within 3–4 days. Freeze any you want for later in the week."
       }
      ]
-    },
-    {
-     "h": "Things you can do with these beans",
-     "links": [
-      "Beans and Rice",
-      "Beans on Toast, Several Ways",
-      "White Beans on Toast with Tomatoes and Herbs",
-      "Bean Burrito",
-      "Tuscan Bean and Kale Soup"
-     ]
     }
-   ],
-   "see": []
+   ]
   },
   {
    "title": "Beans and Rice",
@@ -907,7 +1034,7 @@
      "items": [
       {
        "k": "li",
-       "t": "Everyday Beans, with a little of their liquor"
+       "t": "A pot of beans, with a little of their liquor"
       },
       {
        "k": "li",
@@ -937,9 +1064,7 @@
      ]
     }
    ],
-   "see": [
-    "Everyday Beans"
-   ]
+   "see": []
   },
   {
    "title": "Beans on Toast, Several Ways",
@@ -974,7 +1099,7 @@
       },
       {
        "k": "li",
-       "t": "Everyday Beans, with a little of their liquor"
+       "t": "A pot of beans, with a little of their liquor"
       },
       {
        "k": "li",
@@ -1127,7 +1252,7 @@
       },
       {
        "k": "li",
-       "t": "Everyday Beans"
+       "t": "Beans from a pot of beans"
       },
       {
        "k": "li",
@@ -1169,9 +1294,7 @@
      ]
     }
    ],
-   "see": [
-    "Everyday Beans"
-   ]
+   "see": []
   },
   {
    "title": "Berlin Style Red Lentil Soup",
@@ -1400,7 +1523,7 @@
       },
       {
        "k": "li",
-       "t": "3 cups cooked Everyday Beans, with all their bean liquor."
+       "t": "3 cups cooked beans from a pot of beans, with all their bean liquor."
       },
       {
        "k": "li",
@@ -1446,9 +1569,7 @@
      ]
     }
    ],
-   "see": [
-    "Everyday Beans"
-   ]
+   "see": []
   },
   {
    "title": "Dilly Bean Stew with Cabbage and Frizzled Onions",

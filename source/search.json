@@ -1,1 +1,1618 @@
-[{"title": "Soft- and Hard-Boiled Eggs", "category": "Basic Preparations", "key_ingredients": ["eggs"], "prep_minutes": "2", "cook_minutes": "8–15", "total_minutes": "10–17", "mood": ["simple"], "meal_type": ["component"], "portion": "single", "timing_note": "Includes bringing water to a boil", "estimated": true}, {"title": "Lace Eggs", "category": "Basic Preparations", "key_ingredients": ["eggs"], "prep_minutes": "2", "cook_minutes": "3–5", "total_minutes": "5–7", "mood": ["simple"], "meal_type": ["component"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Sushi Rice", "category": "Basic Preparations", "key_ingredients": ["rice"], "prep_minutes": "5–10", "cook_minutes": "20–30", "total_minutes": "25–40", "mood": ["simple"], "meal_type": ["component"], "portion": "batch", "timing_note": "Follow package; cooker times vary", "estimated": true}, {"title": "Caramelized Onions", "category": "Basic Preparations", "key_ingredients": ["onions"], "prep_minutes": "10", "cook_minutes": "30–45", "total_minutes": "40–55", "mood": ["savory"], "meal_type": ["component"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Toasted Panko", "category": "Basic Preparations", "key_ingredients": ["panko"], "prep_minutes": "2", "cook_minutes": "3–5", "total_minutes": "5–7", "mood": ["simple"], "meal_type": ["component"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Pickled Red Onions", "category": "Basic Preparations", "key_ingredients": ["red onions", "vinegar"], "prep_minutes": "15", "cook_minutes": "10", "total_minutes": "25", "mood": ["fresh"], "meal_type": ["component"], "portion": "batch", "timing_note": "Plus cooling", "estimated": true}, {"title": "Spanish Tortilla", "category": "Breakfasts", "key_ingredients": ["potatoes", "onion", "eggs"], "prep_minutes": "20", "cook_minutes": "30–40", "total_minutes": "50–60", "mood": ["comforting", "hearty"], "meal_type": ["breakfast"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Huevos Rancheros & Breakfast Tacos", "category": "Breakfasts", "key_ingredients": ["eggs", "blue or white corn tortillas", "persimmon", "pickled onions", "cilantro"], "prep_minutes": "10", "cook_minutes": "5–10", "total_minutes": "15–20", "mood": ["fresh"], "meal_type": ["breakfast"], "portion": "single", "timing_note": "With pickled onions ready", "estimated": true}, {"title": "Breakfast Rice Bowl", "category": "Breakfasts", "key_ingredients": ["rice", "eggs", "dill", "feta", "radishes"], "prep_minutes": "5–10", "cook_minutes": "5–10", "total_minutes": "10–20", "mood": ["fresh"], "meal_type": ["breakfast"], "portion": "single", "timing_note": "With cooked rice", "estimated": true}, {"title": "Breakfast Tartines", "category": "Breakfasts", "key_ingredients": ["rye bread", "cheddar", "ricotta", "persimmon", "cucumber", "basil", "tomatoes", "eggs"], "prep_minutes": "5–10", "cook_minutes": "0–5", "total_minutes": "5–15", "mood": ["fresh", "simple"], "meal_type": ["breakfast"], "portion": "single", "timing_note": "Depending on topping", "estimated": true}, {"title": "Egg Bowl", "category": "Breakfasts", "key_ingredients": ["bread", "eggs", "butter"], "prep_minutes": "5", "cook_minutes": "10–15", "total_minutes": "15–20", "mood": ["comforting"], "meal_type": ["breakfast"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Breakfast Trifle", "category": "Breakfasts", "key_ingredients": ["bread", "eggs", "milk", "fruit", "yogurt"], "prep_minutes": "10–15", "cook_minutes": "10–15", "total_minutes": "20–30", "mood": ["comforting"], "meal_type": ["breakfast"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Summer Lunch", "category": "Lunches", "key_ingredients": ["bread", "olives", "tomatoes", "chickpeas", "yogurt", "cucumber", "cheese", "hummus"], "prep_minutes": "15–25", "cook_minutes": "0", "total_minutes": "15–25", "mood": ["fresh", "light"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "With prepared additions", "estimated": true}, {"title": "Summer Tomatoes", "category": "Lunches", "key_ingredients": ["tomatoes", "basil"], "prep_minutes": "5–10", "cook_minutes": "0", "total_minutes": "5–10", "mood": ["fresh"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Chickpeas with Yogurt and Cucumber", "category": "Lunches", "key_ingredients": ["chickpeas", "yogurt", "cucumber", "garlic"], "prep_minutes": "10", "cook_minutes": "0", "total_minutes": "10", "mood": ["fresh"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Rice with Pine Nuts, Olives and Fresh Herbs", "category": "Rice & Bowls", "key_ingredients": ["rice", "onions", "tomatoes", "raisins", "pine nuts", "olives", "cilantro"], "prep_minutes": "15", "cook_minutes": "40–55", "total_minutes": "55–70", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "With cooked rice; 15–25 min if onions also ready", "estimated": true}, {"title": "Winter Lunch", "category": "Lunches", "key_ingredients": ["bread", "olives", "kale", "arugula", "cheese", "hummus", "smoked trout", "eggs"], "prep_minutes": "15–20", "cook_minutes": "10–15", "total_minutes": "20–30", "mood": ["fresh", "light"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Everyday Beans", "category": "Beans", "key_ingredients": ["dried beans", "onion", "garlic", "bay leaf"], "prep_minutes": "10–15", "cook_minutes": "60–180+", "total_minutes": "70–195+", "mood": ["comforting", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Unsoaked; cook until tender", "estimated": true}, {"title": "Bean Burrito", "category": "Beans", "key_ingredients": ["tortilla", "beans", "rice", "cheddar", "cabbage", "avocado", "yogurt", "cilantro"], "prep_minutes": "10", "cook_minutes": "5–10", "total_minutes": "15–20", "mood": ["hearty"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "With cooked rice and beans", "estimated": true}, {"title": "White Beans on Toast with Tomatoes and Herbs", "category": "Beans", "key_ingredients": ["white beans", "garlic", "tomatoes", "bread", "fresh herbs"], "prep_minutes": "5–10", "cook_minutes": "10–15", "total_minutes": "15–25", "mood": ["savory", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "With cooked beans", "estimated": true}, {"title": "Berlin Style Red Lentil Soup", "category": "Soups & Stews", "key_ingredients": ["red lentils"], "prep_minutes": "15", "cook_minutes": "55–75", "total_minutes": "70–90", "mood": ["warming", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Lentil Stew", "category": "Soups & Stews", "key_ingredients": ["lentils", "onion", "carrots", "celery", "tomatoes", "garlic"], "prep_minutes": "15–20", "cook_minutes": "40–55", "total_minutes": "55–75", "mood": ["warming", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Tuscan Bean and Kale Soup", "category": "Soups & Stews", "key_ingredients": ["beans", "kale", "cabbage", "onion", "celery", "carrots", "tomatoes", "parmesan"], "prep_minutes": "25", "cook_minutes": "45–55", "total_minutes": "70–80", "mood": ["warming", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "With cooked beans", "estimated": true}, {"title": "Dilly Bean Stew with Cabbage and Frizzled Onions", "category": "Soups & Stews", "key_ingredients": ["beans", "cabbage", "onion", "dill"], "prep_minutes": "15–20", "cook_minutes": "35–45", "total_minutes": "50–65", "mood": ["warming", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Tomato-Poached Fish With Chile Oil and Herbs", "category": "Soups & Stews", "key_ingredients": ["fish", "tomatoes", "garlic", "shallot", "herbs"], "prep_minutes": "15", "cook_minutes": "15–25", "total_minutes": "30–40", "mood": ["fresh", "light"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Louise’s Pea Soup", "category": "Soups & Stews", "key_ingredients": ["peas", "potatoes", "onion", "leek", "tarragon"], "prep_minutes": "15–20", "cook_minutes": "25–40", "total_minutes": "40–60", "mood": ["comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Chili", "category": "Soups & Stews", "key_ingredients": ["beans", "potatoes", "tomatoes", "onion", "garlic", "zaatar"], "prep_minutes": "20", "cook_minutes": "75–120", "total_minutes": "85–130", "mood": ["warming", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Some prep overlaps bean cooking; longer if needed", "estimated": true}, {"title": "Zucchini Soup", "category": "Soups & Stews", "key_ingredients": ["zucchini", "onion", "garlic", "basil", "potato"], "prep_minutes": "15", "cook_minutes": "35–50", "total_minutes": "50–65", "mood": ["light", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Harira", "category": "Soups & Stews", "key_ingredients": ["chickpeas", "lentils", "tomatoes", "onion", "garlic", "lemon", "sherry", "saffron"], "prep_minutes": "20", "cook_minutes": "100–240+", "total_minutes": "120–260+", "mood": ["warming", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Unsoaked dried chickpeas; with cooked chickpeas total 65–80 min", "estimated": true, "alternative_total_minutes": "65–80", "alternative_ingredients": ["canned or cooked chickpeas"]}, {"title": "Daal", "category": "Daal & Curries", "key_ingredients": ["red lentils", "onion", "turmeric"], "prep_minutes": "10–15", "cook_minutes": "25–35", "total_minutes": "35–50", "mood": ["warming", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Quick Cabbage Curry", "category": "Daal & Curries", "key_ingredients": ["cabbage", "onion", "garlic", "curry powder", "serrano"], "prep_minutes": "10–15", "cook_minutes": "20–30", "total_minutes": "30–45", "mood": ["warming"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Quick Chickpea and Tomato Curry", "category": "Daal & Curries", "key_ingredients": ["chickpeas", "tomatoes", "onion", "garlic", "ginger", "curry powder", "serrano"], "prep_minutes": "10–15", "cook_minutes": "25–35", "total_minutes": "35–50", "mood": ["warming", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Tuna & Arugula Pasta", "category": "Pasta & Risotto", "key_ingredients": ["pasta", "tuna", "arugula", "lemon", "anchovies", "capers"], "prep_minutes": "10", "cook_minutes": "10–15", "total_minutes": "20–25", "mood": ["fresh", "simple"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Brothy Pasta with Chickpeas", "category": "Pasta & Risotto", "key_ingredients": ["chickpeas", "pasta", "garlic", "parmesan"], "prep_minutes": "10", "cook_minutes": "30–40", "total_minutes": "40–50", "mood": ["comforting", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "With cooked chickpeas", "estimated": true}, {"title": "Risotto", "category": "Pasta & Risotto", "key_ingredients": ["rice", "onion", "carrots", "celery", "garlic", "wine", "parmesan"], "prep_minutes": "15–20", "cook_minutes": "25–35", "total_minutes": "40–55", "mood": ["comforting"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Rice, Tomato and Egg", "category": "Rice & Bowls", "key_ingredients": ["rice", "tomatoes", "eggs", "soy sauce", "oyster sauce"], "prep_minutes": "10–15", "cook_minutes": "30–35", "total_minutes": "40–50", "mood": ["comforting"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Miso Salmon Bowl", "category": "Rice & Bowls", "key_ingredients": ["salmon", "rice", "miso", "honey", "ginger", "grapefruit", "scallions"], "prep_minutes": "15", "cook_minutes": "30–35", "total_minutes": "40–50", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "easily scaled", "timing_note": "", "estimated": true, "servings": 2}, {"title": "Tofu and Broccoli Bowls", "category": "Rice & Bowls", "key_ingredients": ["tofu", "broccoli", "rice", "garlic", "ginger", "liquid aminos"], "prep_minutes": "15–20", "cook_minutes": "25–35", "total_minutes": "40–55", "mood": ["hearty"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Roasted Cauliflower and Chickpeas with Rice", "category": "Rice & Bowls", "key_ingredients": ["cauliflower", "chickpeas", "rice", "parsley", "lemon", "mustard"], "prep_minutes": "10–15", "cook_minutes": "25–30", "total_minutes": "35–45", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "Rice can cook alongside", "estimated": true}, {"title": "Warm Chickpea Bowls With Lemony Yogurt", "category": "Rice & Bowls", "key_ingredients": ["cauliflower", "chickpeas", "yogurt", "fennel", "lemon", "parsley"], "prep_minutes": "15–20", "cook_minutes": "18–22", "total_minutes": "35–45", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Farro Bowls", "category": "Rice & Bowls", "key_ingredients": ["farro", "cauliflower", "chickpeas", "feta", "olives", "tomatoes", "tuna", "basil"], "prep_minutes": "10–15", "cook_minutes": "25–40", "total_minutes": "35–55", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "10–15 min with prepared components", "estimated": true}, {"title": "Roasted Cauliflower and Chickpeas", "category": "Rice & Bowls", "key_ingredients": ["farro", "cauliflower", "chickpeas", "feta", "olives", "parsley", "lemon"], "prep_minutes": "10", "cook_minutes": "25–40", "total_minutes": "35–50", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "10 min with prepared components", "estimated": true}, {"title": "Summer Tomatoes and Tuna", "category": "Rice & Bowls", "key_ingredients": ["farro", "tomatoes", "olives", "basil", "tuna", "chickpeas"], "prep_minutes": "10", "cook_minutes": "25–35", "total_minutes": "35–45", "mood": ["fresh"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "10 min with cooked farro", "estimated": true}, {"title": "Farro with Fennel and Lemon", "category": "Rice & Bowls", "key_ingredients": ["farro", "fennel", "garlic", "lemon", "basil"], "prep_minutes": "15", "cook_minutes": "25–40", "total_minutes": "35–50", "mood": ["fresh"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Grains cook alongside vegetables", "estimated": true}, {"title": "Charlie Bird Farro Salad", "category": "Rice & Bowls", "key_ingredients": ["farro", "apple cider", "parmesan", "pistachios", "arugula", "herbs", "tomatoes", "radishes"], "prep_minutes": "20", "cook_minutes": "30", "total_minutes": "40–50", "mood": ["fresh", "hearty"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "", "estimated": true}, {"title": "Roasted Mushrooms", "category": "Vegetables & Salads", "key_ingredients": ["mushrooms"], "prep_minutes": "10–15", "cook_minutes": "15–25", "total_minutes": "25–40", "mood": ["savory"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Roasted Mushrooms & Pasta", "category": "Vegetables & Salads", "key_ingredients": ["mushrooms", "pasta", "cream", "garlic", "lemon", "arugula"], "prep_minutes": "10–15", "cook_minutes": "20–30", "total_minutes": "30–45", "mood": ["comforting"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Roasted Delicata Squash", "category": "Vegetables & Salads", "key_ingredients": ["delicata squash", "maple syrup"], "prep_minutes": "10", "cook_minutes": "20–30", "total_minutes": "30–40", "mood": ["warming"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Kale and Roasted Delicata Squash Salad", "category": "Vegetables & Salads", "key_ingredients": ["delicata squash", "kale", "lemon"], "prep_minutes": "15", "cook_minutes": "20–30", "total_minutes": "35–45", "mood": ["fresh"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Alternative: Kale and Roasted Delicata Squash Salad with Sage", "category": "Vegetables & Salads", "key_ingredients": ["delicata squash", "kale", "butter", "maple syrup", "garlic", "sage", "panko", "lemon"], "prep_minutes": "20", "cook_minutes": "25–35", "total_minutes": "45–55", "mood": ["warming", "fresh"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Potato & Kale Salad", "category": "Vegetables & Salads", "key_ingredients": ["potatoes", "kale", "red onion", "capers", "olives"], "prep_minutes": "15–20", "cook_minutes": "20–65", "total_minutes": "35–85", "mood": ["hearty", "fresh"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Boiled potatoes are quicker", "estimated": true}, {"title": "Salty Briny Pasta (Puttanesca)", "category": "Pasta & Risotto", "key_ingredients": ["pasta", "anchovies", "garlic", "capers", "olives", "tomatoes", "parsley", "parmesan"], "prep_minutes": "5–10", "cook_minutes": "20", "total_minutes": "25–30", "mood": ["savory", "briny"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Pantry Pasta", "category": "Pasta & Risotto", "key_ingredients": ["pasta", "garlic", "olive oil", "chile flakes", "parsley"], "prep_minutes": "5", "cook_minutes": "15", "total_minutes": "20", "mood": ["simple", "savory"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Arrabbiata (Spicy Tomato Sauce)", "category": "Pasta & Risotto", "key_ingredients": ["pasta", "garlic", "chile flakes", "tomatoes"], "prep_minutes": "5", "cook_minutes": "20", "total_minutes": "25", "mood": ["spicy", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Poor Man's Potatoes", "category": "Vegetables & Salads", "key_ingredients": ["potatoes", "onion", "garlic", "green bell pepper"], "prep_minutes": "10–15", "cook_minutes": "40–55", "total_minutes": "45–60", "mood": ["comforting", "savory"], "meal_type": ["lunch", "dinner"], "portion": "easily scaled", "timing_note": "", "estimated": true}, {"title": "Simple Savory Tarts: Beet and Whipped Feta", "category": "Vegetables & Salads", "key_ingredients": ["puff pastry", "beets", "Greek yogurt", "feta", "garlic", "fresh herbs"], "prep_minutes": "15–20", "cook_minutes": "35–45", "total_minutes": "45–60", "mood": ["savory", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "With thawed pastry", "estimated": true}, {"title": "Simple Savory Tarts: Roasted Carrots", "category": "Vegetables & Salads", "key_ingredients": ["puff pastry", "carrots", "Greek yogurt", "feta", "garlic", "fresh herbs"], "prep_minutes": "15–20", "cook_minutes": "35–45", "total_minutes": "50–65", "mood": ["savory", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "batch", "timing_note": "Roast carrots while pastry bakes; with thawed pastry", "estimated": true}, {"title": "A Very Simple White Fish", "category": "Fish", "key_ingredients": ["white fish", "garlic", "capers", "parsley", "lemon", "flour"], "prep_minutes": "5–10", "cook_minutes": "5–10", "total_minutes": "10–20", "mood": ["light", "fresh"], "meal_type": ["lunch", "dinner"], "portion": "easily scaled", "timing_note": "", "estimated": true}, {"title": "Green Beans with Almonds", "category": "Vegetables & Salads", "key_ingredients": ["green beans", "garlic", "almonds"], "prep_minutes": "5–10", "cook_minutes": "10–15", "total_minutes": "15–25", "mood": ["fresh", "savory"], "meal_type": ["lunch", "dinner", "side"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Blistered Green Beans with Tahini", "category": "Vegetables & Salads", "key_ingredients": ["green beans", "tahini", "rice wine vinegar", "honey"], "prep_minutes": "5–10", "cook_minutes": "10–15", "total_minutes": "15–25", "mood": ["fresh", "savory"], "meal_type": ["lunch", "dinner", "side"], "portion": "single", "timing_note": "", "estimated": true}, {"title": "Simple Arugula Salad", "category": "Vegetables & Salads", "key_ingredients": ["arugula", "lemon", "olive oil"], "prep_minutes": "5", "cook_minutes": "0", "total_minutes": "5", "mood": ["fresh", "light", "simple"], "meal_type": ["lunch", "dinner", "side"], "portion": "single", "timing_note": "Dress just before serving", "estimated": true}, {"title": "Beets with Garlicky Yogurt and Dill", "category": "Vegetables & Salads", "key_ingredients": ["beets", "yogurt", "garlic", "dill"], "prep_minutes": "10–15", "cook_minutes": "30–45", "total_minutes": "40–60", "mood": ["fresh", "savory"], "meal_type": ["lunch", "dinner", "side"], "portion": "scaled", "timing_note": "", "estimated": true}, {"title": "Tofu Katsu Bowl", "category": "Rice & Bowls", "key_ingredients": ["tofu", "mushrooms", "quinoa", "cauliflower", "tahini", "panko", "eggs"], "prep_minutes": "20–25", "cook_minutes": "20–25", "total_minutes": "40–50", "mood": ["hearty", "savory"], "meal_type": ["lunch", "dinner"], "portion": "scaled", "timing_note": "", "estimated": true, "servings": 2}, {"title": "Beans and Rice", "category": "Beans", "key_ingredients": ["beans", "rice"], "prep_minutes": "2", "cook_minutes": "5", "total_minutes": "5–10", "mood": ["simple", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "With cooked rice and beans", "estimated": true}, {"title": "Beans on Toast, Several Ways", "category": "Beans", "key_ingredients": ["beans", "bread", "garlic"], "prep_minutes": "5", "cook_minutes": "5–10", "total_minutes": "10–15", "mood": ["simple", "comforting"], "meal_type": ["lunch", "dinner"], "portion": "single", "timing_note": "With cooked beans", "estimated": true}]
+[
+ {
+  "title": "Soft- and Hard-Boiled Eggs",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "eggs"
+  ],
+  "prep_minutes": "2",
+  "cook_minutes": "8–15",
+  "total_minutes": "10–17",
+  "mood": [
+   "simple"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "single",
+  "timing_note": "Includes bringing water to a boil",
+  "estimated": true
+ },
+ {
+  "title": "Lace Eggs",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "eggs"
+  ],
+  "prep_minutes": "2",
+  "cook_minutes": "3–5",
+  "total_minutes": "5–7",
+  "mood": [
+   "simple"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Sushi Rice",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "rice"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "20–30",
+  "total_minutes": "25–40",
+  "mood": [
+   "simple"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "batch",
+  "timing_note": "Follow package; cooker times vary",
+  "estimated": true
+ },
+ {
+  "title": "Caramelized Onions",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "onions"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "30–45",
+  "total_minutes": "40–55",
+  "mood": [
+   "savory"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Toasted Panko",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "panko"
+  ],
+  "prep_minutes": "2",
+  "cook_minutes": "3–5",
+  "total_minutes": "5–7",
+  "mood": [
+   "simple"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Pickled Red Onions",
+  "category": "Basic Preparations",
+  "key_ingredients": [
+   "red onions",
+   "vinegar"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "10",
+  "total_minutes": "25",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "component"
+  ],
+  "portion": "batch",
+  "timing_note": "Plus cooling",
+  "estimated": true
+ },
+ {
+  "title": "Spanish Tortilla",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "potatoes",
+   "onion",
+   "eggs"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "30–40",
+  "total_minutes": "50–60",
+  "mood": [
+   "comforting",
+   "hearty"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Huevos Rancheros & Breakfast Tacos",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "eggs",
+   "blue or white corn tortillas",
+   "persimmon",
+   "pickled onions",
+   "cilantro"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "5–10",
+  "total_minutes": "15–20",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "single",
+  "timing_note": "With pickled onions ready",
+  "estimated": true
+ },
+ {
+  "title": "Breakfast Rice Bowl",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "rice",
+   "eggs",
+   "dill",
+   "feta",
+   "radishes"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "5–10",
+  "total_minutes": "10–20",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "single",
+  "timing_note": "With cooked rice",
+  "estimated": true
+ },
+ {
+  "title": "Breakfast Tartines",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "rye bread",
+   "cheddar",
+   "ricotta",
+   "persimmon",
+   "cucumber",
+   "basil",
+   "tomatoes",
+   "eggs"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "0–5",
+  "total_minutes": "5–15",
+  "mood": [
+   "fresh",
+   "simple"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "single",
+  "timing_note": "Depending on topping",
+  "estimated": true
+ },
+ {
+  "title": "Egg Bowl",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "bread",
+   "eggs",
+   "butter"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "10–15",
+  "total_minutes": "15–20",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Breakfast Trifle",
+  "category": "Breakfasts",
+  "key_ingredients": [
+   "bread",
+   "eggs",
+   "milk",
+   "fruit",
+   "yogurt"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "10–15",
+  "total_minutes": "20–30",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "breakfast"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Summer Lunch",
+  "category": "Lunches",
+  "key_ingredients": [
+   "bread",
+   "olives",
+   "tomatoes",
+   "chickpeas",
+   "yogurt",
+   "cucumber",
+   "cheese",
+   "hummus"
+  ],
+  "prep_minutes": "15–25",
+  "cook_minutes": "0",
+  "total_minutes": "15–25",
+  "mood": [
+   "fresh",
+   "light"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "With prepared additions",
+  "estimated": true
+ },
+ {
+  "title": "Summer Tomatoes",
+  "category": "Lunches",
+  "key_ingredients": [
+   "tomatoes",
+   "basil"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "0",
+  "total_minutes": "5–10",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Chickpeas with Yogurt and Cucumber",
+  "category": "Lunches",
+  "key_ingredients": [
+   "chickpeas",
+   "yogurt",
+   "cucumber",
+   "garlic"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "0",
+  "total_minutes": "10",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Rice with Pine Nuts, Olives and Fresh Herbs",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "rice",
+   "onions",
+   "tomatoes",
+   "raisins",
+   "pine nuts",
+   "olives",
+   "cilantro"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "40–55",
+  "total_minutes": "55–70",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "With cooked rice; 15–25 min if onions also ready",
+  "estimated": true
+ },
+ {
+  "title": "Winter Lunch",
+  "category": "Lunches",
+  "key_ingredients": [
+   "bread",
+   "olives",
+   "kale",
+   "arugula",
+   "cheese",
+   "hummus",
+   "smoked trout",
+   "eggs"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "10–15",
+  "total_minutes": "20–30",
+  "mood": [
+   "fresh",
+   "light"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Everyday Beans",
+  "category": "Beans",
+  "key_ingredients": [
+   "dried beans",
+   "onion",
+   "garlic",
+   "bay leaf"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "60–180+",
+  "total_minutes": "70–195+",
+  "mood": [
+   "comforting",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Unsoaked; cook until tender",
+  "estimated": true
+ },
+ {
+  "title": "A Brothy Pot of Beans",
+  "category": "Beans",
+  "key_ingredients": [
+   "dried beans",
+   "garlic",
+   "onion",
+   "lemon",
+   "chile"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "60–180+",
+  "total_minutes": "70–195+",
+  "mood": [
+   "comforting",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Unsoaked; cook until tender",
+  "estimated": true
+ },
+ {
+  "title": "Bean Burrito",
+  "category": "Beans",
+  "key_ingredients": [
+   "tortilla",
+   "beans",
+   "rice",
+   "cheddar",
+   "cabbage",
+   "avocado",
+   "yogurt",
+   "cilantro"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "5–10",
+  "total_minutes": "15–20",
+  "mood": [
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "With cooked rice and beans",
+  "estimated": true
+ },
+ {
+  "title": "White Beans on Toast with Tomatoes and Herbs",
+  "category": "Beans",
+  "key_ingredients": [
+   "white beans",
+   "garlic",
+   "tomatoes",
+   "bread",
+   "fresh herbs"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "10–15",
+  "total_minutes": "15–25",
+  "mood": [
+   "savory",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "With cooked beans",
+  "estimated": true
+ },
+ {
+  "title": "Berlin Style Red Lentil Soup",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "red lentils"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "55–75",
+  "total_minutes": "70–90",
+  "mood": [
+   "warming",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Lentil Stew",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "lentils",
+   "onion",
+   "carrots",
+   "celery",
+   "tomatoes",
+   "garlic"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "40–55",
+  "total_minutes": "55–75",
+  "mood": [
+   "warming",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Tuscan Bean and Kale Soup",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "beans",
+   "kale",
+   "cabbage",
+   "onion",
+   "celery",
+   "carrots",
+   "tomatoes",
+   "parmesan"
+  ],
+  "prep_minutes": "25",
+  "cook_minutes": "45–55",
+  "total_minutes": "70–80",
+  "mood": [
+   "warming",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "With cooked beans",
+  "estimated": true
+ },
+ {
+  "title": "Dilly Bean Stew with Cabbage and Frizzled Onions",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "beans",
+   "cabbage",
+   "onion",
+   "dill"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "35–45",
+  "total_minutes": "50–65",
+  "mood": [
+   "warming",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Tomato-Poached Fish With Chile Oil and Herbs",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "fish",
+   "tomatoes",
+   "garlic",
+   "shallot",
+   "herbs"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "15–25",
+  "total_minutes": "30–40",
+  "mood": [
+   "fresh",
+   "light"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Louise’s Pea Soup",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "peas",
+   "potatoes",
+   "onion",
+   "leek",
+   "tarragon"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "25–40",
+  "total_minutes": "40–60",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Chili",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "beans",
+   "potatoes",
+   "tomatoes",
+   "onion",
+   "garlic",
+   "zaatar"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "75–120",
+  "total_minutes": "85–130",
+  "mood": [
+   "warming",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Some prep overlaps bean cooking; longer if needed",
+  "estimated": true
+ },
+ {
+  "title": "Zucchini Soup",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "zucchini",
+   "onion",
+   "garlic",
+   "basil",
+   "potato"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "35–50",
+  "total_minutes": "50–65",
+  "mood": [
+   "light",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Harira",
+  "category": "Soups & Stews",
+  "key_ingredients": [
+   "chickpeas",
+   "lentils",
+   "tomatoes",
+   "onion",
+   "garlic",
+   "lemon",
+   "sherry",
+   "saffron"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "100–240+",
+  "total_minutes": "120–260+",
+  "mood": [
+   "warming",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Unsoaked dried chickpeas; with cooked chickpeas total 65–80 min",
+  "estimated": true,
+  "alternative_total_minutes": "65–80",
+  "alternative_ingredients": [
+   "canned or cooked chickpeas"
+  ]
+ },
+ {
+  "title": "Daal",
+  "category": "Daal & Curries",
+  "key_ingredients": [
+   "red lentils",
+   "onion",
+   "turmeric"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "25–35",
+  "total_minutes": "35–50",
+  "mood": [
+   "warming",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Quick Cabbage Curry",
+  "category": "Daal & Curries",
+  "key_ingredients": [
+   "cabbage",
+   "onion",
+   "garlic",
+   "curry powder",
+   "serrano"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "20–30",
+  "total_minutes": "30–45",
+  "mood": [
+   "warming"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Quick Chickpea and Tomato Curry",
+  "category": "Daal & Curries",
+  "key_ingredients": [
+   "chickpeas",
+   "tomatoes",
+   "onion",
+   "garlic",
+   "ginger",
+   "curry powder",
+   "serrano"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "25–35",
+  "total_minutes": "35–50",
+  "mood": [
+   "warming",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Tuna & Arugula Pasta",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "pasta",
+   "tuna",
+   "arugula",
+   "lemon",
+   "anchovies",
+   "capers"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "10–15",
+  "total_minutes": "20–25",
+  "mood": [
+   "fresh",
+   "simple"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Brothy Pasta with Chickpeas",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "chickpeas",
+   "pasta",
+   "garlic",
+   "parmesan"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "30–40",
+  "total_minutes": "40–50",
+  "mood": [
+   "comforting",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "With cooked chickpeas",
+  "estimated": true
+ },
+ {
+  "title": "Risotto",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "rice",
+   "onion",
+   "carrots",
+   "celery",
+   "garlic",
+   "wine",
+   "parmesan"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "25–35",
+  "total_minutes": "40–55",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Rice, Tomato and Egg",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "rice",
+   "tomatoes",
+   "eggs",
+   "soy sauce",
+   "oyster sauce"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "30–35",
+  "total_minutes": "40–50",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Miso Salmon Bowl",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "salmon",
+   "rice",
+   "miso",
+   "honey",
+   "ginger",
+   "grapefruit",
+   "scallions"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "30–35",
+  "total_minutes": "40–50",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "easily scaled",
+  "timing_note": "",
+  "estimated": true,
+  "servings": 2
+ },
+ {
+  "title": "Tofu and Broccoli Bowls",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "tofu",
+   "broccoli",
+   "rice",
+   "garlic",
+   "ginger",
+   "liquid aminos"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "25–35",
+  "total_minutes": "40–55",
+  "mood": [
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Roasted Cauliflower and Chickpeas with Rice",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "cauliflower",
+   "chickpeas",
+   "rice",
+   "parsley",
+   "lemon",
+   "mustard"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "25–30",
+  "total_minutes": "35–45",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "Rice can cook alongside",
+  "estimated": true
+ },
+ {
+  "title": "Warm Chickpea Bowls With Lemony Yogurt",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "cauliflower",
+   "chickpeas",
+   "yogurt",
+   "fennel",
+   "lemon",
+   "parsley"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "18–22",
+  "total_minutes": "35–45",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Farro Bowls",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "farro",
+   "cauliflower",
+   "chickpeas",
+   "feta",
+   "olives",
+   "tomatoes",
+   "tuna",
+   "basil"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "25–40",
+  "total_minutes": "35–55",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "10–15 min with prepared components",
+  "estimated": true
+ },
+ {
+  "title": "Roasted Cauliflower and Chickpeas",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "farro",
+   "cauliflower",
+   "chickpeas",
+   "feta",
+   "olives",
+   "parsley",
+   "lemon"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "25–40",
+  "total_minutes": "35–50",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "10 min with prepared components",
+  "estimated": true
+ },
+ {
+  "title": "Summer Tomatoes and Tuna",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "farro",
+   "tomatoes",
+   "olives",
+   "basil",
+   "tuna",
+   "chickpeas"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "25–35",
+  "total_minutes": "35–45",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "10 min with cooked farro",
+  "estimated": true
+ },
+ {
+  "title": "Farro with Fennel and Lemon",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "farro",
+   "fennel",
+   "garlic",
+   "lemon",
+   "basil"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "25–40",
+  "total_minutes": "35–50",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Grains cook alongside vegetables",
+  "estimated": true
+ },
+ {
+  "title": "Charlie Bird Farro Salad",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "farro",
+   "apple cider",
+   "parmesan",
+   "pistachios",
+   "arugula",
+   "herbs",
+   "tomatoes",
+   "radishes"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "30",
+  "total_minutes": "40–50",
+  "mood": [
+   "fresh",
+   "hearty"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Roasted Mushrooms",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "mushrooms"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "15–25",
+  "total_minutes": "25–40",
+  "mood": [
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Roasted Mushrooms & Pasta",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "mushrooms",
+   "pasta",
+   "cream",
+   "garlic",
+   "lemon",
+   "arugula"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "20–30",
+  "total_minutes": "30–45",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Roasted Delicata Squash",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "delicata squash",
+   "maple syrup"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "20–30",
+  "total_minutes": "30–40",
+  "mood": [
+   "warming"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Kale and Roasted Delicata Squash Salad",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "delicata squash",
+   "kale",
+   "lemon"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "20–30",
+  "total_minutes": "35–45",
+  "mood": [
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Alternative: Kale and Roasted Delicata Squash Salad with Sage",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "delicata squash",
+   "kale",
+   "butter",
+   "maple syrup",
+   "garlic",
+   "sage",
+   "panko",
+   "lemon"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "25–35",
+  "total_minutes": "45–55",
+  "mood": [
+   "warming",
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Potato & Kale Salad",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "potatoes",
+   "kale",
+   "red onion",
+   "capers",
+   "olives"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "20–65",
+  "total_minutes": "35–85",
+  "mood": [
+   "hearty",
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Boiled potatoes are quicker",
+  "estimated": true
+ },
+ {
+  "title": "Salty Briny Pasta (Puttanesca)",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "pasta",
+   "anchovies",
+   "garlic",
+   "capers",
+   "olives",
+   "tomatoes",
+   "parsley",
+   "parmesan"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "20",
+  "total_minutes": "25–30",
+  "mood": [
+   "savory",
+   "briny"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Pantry Pasta",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "pasta",
+   "garlic",
+   "olive oil",
+   "chile flakes",
+   "parsley"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "15",
+  "total_minutes": "20",
+  "mood": [
+   "simple",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Arrabbiata (Spicy Tomato Sauce)",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "pasta",
+   "garlic",
+   "chile flakes",
+   "tomatoes"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "20",
+  "total_minutes": "25",
+  "mood": [
+   "spicy",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Poor Man's Potatoes",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "potatoes",
+   "onion",
+   "garlic",
+   "green bell pepper"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "40–55",
+  "total_minutes": "45–60",
+  "mood": [
+   "comforting",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "easily scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Simple Savory Tarts: Beet and Whipped Feta",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "puff pastry",
+   "beets",
+   "Greek yogurt",
+   "feta",
+   "garlic",
+   "fresh herbs"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "35–45",
+  "total_minutes": "45–60",
+  "mood": [
+   "savory",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "With thawed pastry",
+  "estimated": true
+ },
+ {
+  "title": "Simple Savory Tarts: Roasted Carrots",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "puff pastry",
+   "carrots",
+   "Greek yogurt",
+   "feta",
+   "garlic",
+   "fresh herbs"
+  ],
+  "prep_minutes": "15–20",
+  "cook_minutes": "35–45",
+  "total_minutes": "50–65",
+  "mood": [
+   "savory",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Roast carrots while pastry bakes; with thawed pastry",
+  "estimated": true
+ },
+ {
+  "title": "A Very Simple White Fish",
+  "category": "Fish",
+  "key_ingredients": [
+   "white fish",
+   "garlic",
+   "capers",
+   "parsley",
+   "lemon",
+   "flour"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "5–10",
+  "total_minutes": "10–20",
+  "mood": [
+   "light",
+   "fresh"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "easily scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Green Beans with Almonds",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "green beans",
+   "garlic",
+   "almonds"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "10–15",
+  "total_minutes": "15–25",
+  "mood": [
+   "fresh",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner",
+   "side"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Blistered Green Beans with Tahini",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "green beans",
+   "tahini",
+   "rice wine vinegar",
+   "honey"
+  ],
+  "prep_minutes": "5–10",
+  "cook_minutes": "10–15",
+  "total_minutes": "15–25",
+  "mood": [
+   "fresh",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner",
+   "side"
+  ],
+  "portion": "single",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Simple Arugula Salad",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "arugula",
+   "lemon",
+   "olive oil"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "0",
+  "total_minutes": "5",
+  "mood": [
+   "fresh",
+   "light",
+   "simple"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner",
+   "side"
+  ],
+  "portion": "single",
+  "timing_note": "Dress just before serving",
+  "estimated": true
+ },
+ {
+  "title": "Beets with Garlicky Yogurt and Dill",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "beets",
+   "yogurt",
+   "garlic",
+   "dill"
+  ],
+  "prep_minutes": "10–15",
+  "cook_minutes": "30–45",
+  "total_minutes": "40–60",
+  "mood": [
+   "fresh",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner",
+   "side"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true
+ },
+ {
+  "title": "Tofu Katsu Bowl",
+  "category": "Rice & Bowls",
+  "key_ingredients": [
+   "tofu",
+   "mushrooms",
+   "quinoa",
+   "cauliflower",
+   "tahini",
+   "panko",
+   "eggs"
+  ],
+  "prep_minutes": "20–25",
+  "cook_minutes": "20–25",
+  "total_minutes": "40–50",
+  "mood": [
+   "hearty",
+   "savory"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "scaled",
+  "timing_note": "",
+  "estimated": true,
+  "servings": 2
+ },
+ {
+  "title": "Beans and Rice",
+  "category": "Beans",
+  "key_ingredients": [
+   "beans",
+   "rice"
+  ],
+  "prep_minutes": "2",
+  "cook_minutes": "5",
+  "total_minutes": "5–10",
+  "mood": [
+   "simple",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "With cooked rice and beans",
+  "estimated": true
+ },
+ {
+  "title": "Beans on Toast, Several Ways",
+  "category": "Beans",
+  "key_ingredients": [
+   "beans",
+   "bread",
+   "garlic"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "5–10",
+  "total_minutes": "10–15",
+  "mood": [
+   "simple",
+   "comforting"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "single",
+  "timing_note": "With cooked beans",
+  "estimated": true
+ }
+]
