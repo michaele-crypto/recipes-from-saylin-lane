@@ -116,6 +116,8 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .chips .quiet{color:#6b6b68;text-decoration:none}
 .toc{margin-top:24px;border-top:1px solid var(--ink)}
 .bar.anchor{scroll-margin-top:72px}
+#basics-list .m+.ing{margin-top:6px}
+#basics-list .ing+.st{margin-top:14px}
 .lk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--ink);transition:background .12s,color .12s}
 .lk .d{font-size:12px}
 .lk:hover,.lk:active{background:var(--blue);color:#fff}
@@ -508,7 +510,11 @@ R.filter(r=>r.chapter==='Basics').forEach(r=>{
     const h=document.createElement('div'); h.className='bar anchor'; h.id='b-'+slug(b.h); h.textContent=b.h; lg.appendChild(h);
     const tc=document.createElement('a'); tc.className='lk'; tc.href='#basics/'+slug(b.h); tc.innerHTML=`<span>${b.h}</span>`; document.getElementById('basics-toc').appendChild(tc);
     if(BASIC_PHOTOS[b.h]) lg.appendChild(fig(BASIC_PHOTOS[b.h], b.h));
-    b.items.forEach(it=>{ const p=document.createElement('p'); const isMeta=/^Prep:/.test(it.t); p.className=isMeta?'m':'p'; p.style.marginTop=isMeta?'8px':'10px'; p.innerHTML=linkify(it.t.replace(/Prep: /,'Prep ').replace(/ · Cook: /,' · Cook ').replace(/ · Total: /,' · Total '), null, slug(b.h)); lg.appendChild(p); });
+    let bi=0, bs=0;
+    b.items.forEach(it=>{
+      if(it.k==='li'){ bi++; const dd=document.createElement('div'); dd.className='ing'; dd.innerHTML=`<span class="n">${String(bi).padStart(2,'0')}</span><span>${linkify(it.t,null,slug(b.h))}</span>`; lg.appendChild(dd); return; }
+      if(it.k==='step'){ bs++; const dd=document.createElement('div'); dd.className='st'; dd.innerHTML=`<span class="n">${bs}</span><p>${linkify(it.t,null,slug(b.h))}</p>`; lg.appendChild(dd); return; }
+      const p=document.createElement('p'); const isMeta=/^Prep:/.test(it.t); p.className=isMeta?'m':'p'; p.style.marginTop=isMeta?'8px':'10px'; p.innerHTML=linkify(it.t.replace(/Prep: /,'Prep ').replace(/ · Cook: /,' · Cook ').replace(/ · Total: /,' · Total '), null, slug(b.h)); lg.appendChild(p); });
   });
 });
 

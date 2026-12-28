@@ -222,14 +222,55 @@
    "blocks": [
     {
      "h": "",
+     "items": []
+    },
+    {
+     "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "Red onions, thinly sliced; 3 cups white vinegar; 1½ cups sugar; 1 cinnamon stick; a few cloves, allspice berries and peppercorns; 2 bay leaves; 1 small dried chile."
+       "k": "li",
+       "t": "Red onions, thinly sliced"
       },
       {
-       "k": "p",
-       "t": "Bring vinegar, sugar and spices to a boil. Simmer onions in batches for 20 seconds each, returning the vinegar to a simmer between batches. Let cool, then refrigerate. Alternatively, buy ready-made pickled red onions."
+       "k": "li",
+       "t": "3 cups white vinegar"
+      },
+      {
+       "k": "li",
+       "t": "1½ cups sugar"
+      },
+      {
+       "k": "li",
+       "t": "1 cinnamon stick"
+      },
+      {
+       "k": "li",
+       "t": "A few cloves, allspice berries and peppercorns"
+      },
+      {
+       "k": "li",
+       "t": "2 bay leaves"
+      },
+      {
+       "k": "li",
+       "t": "1 small dried chile"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Bring the vinegar, sugar and spices to a boil."
+      },
+      {
+       "k": "step",
+       "t": "Simmer the onions in batches for 20 seconds each, returning the vinegar to a simmer between batches."
+      },
+      {
+       "k": "step",
+       "t": "Let cool, then refrigerate. Alternatively, buy ready-made pickled red onions."
       }
      ]
     }
@@ -2417,7 +2458,53 @@
      "items": [
       {
        "k": "p",
-       "t": "You can make a version of Salty Briny Pasta with whatever you have on hand. It is delicious even if all you have is garlic, olive oil, chile flakes and parsley. For one portion, use 3–4 cloves of thinly sliced garlic. Cook gently in a generous amount of olive oil with chile flakes until lightly golden. Add any anchovies, capers, olives or tomatoes you have, or leave them out. Finish cooking the pasta in the skillet with a splash of starchy pasta water. Finish with chopped parsley and, if you like, a squeeze of fresh lemon."
+       "t": "You can make a version of Salty Briny Pasta with whatever you have on hand. It is delicious even if all you have is garlic, olive oil, chile flakes and parsley."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "Pasta, for one"
+      },
+      {
+       "k": "li",
+       "t": "3–4 garlic cloves, thinly sliced"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Chile flakes"
+      },
+      {
+       "k": "li",
+       "t": "Anchovies, capers, olives or tomatoes, whatever you have, or none"
+      },
+      {
+       "k": "li",
+       "t": "Parsley, chopped"
+      },
+      {
+       "k": "li",
+       "t": "Fresh lemon, if you like"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Cook the garlic gently in a generous amount of olive oil with the chile flakes until lightly golden. Add any anchovies, capers, olives or tomatoes you have, or leave them out."
+      },
+      {
+       "k": "step",
+       "t": "Finish cooking the pasta in the skillet with a splash of starchy pasta water. Finish with chopped parsley and, if you like, a squeeze of fresh lemon."
       }
      ]
     }
@@ -2438,10 +2525,55 @@
    "blocks": [
     {
      "h": "",
+     "items": []
+    },
+    {
+     "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "For one portion, cook 2–3 thinly sliced garlic cloves in a generous glug of olive oil with a healthy sprinkle of chile flakes until golden. Add ¾–1 cup chopped Pomì or fresh tomatoes, ½ cup water, salt and pepper. Cook down until nicely jammy. Cook the pasta until just shy of al dente and finish cooking it in the sauce with a splash of starchy pasta water as needed."
+       "k": "li",
+       "t": "Pasta, for one"
+      },
+      {
+       "k": "li",
+       "t": "2–3 garlic cloves, thinly sliced"
+      },
+      {
+       "k": "li",
+       "t": "A generous glug of olive oil"
+      },
+      {
+       "k": "li",
+       "t": "A healthy sprinkle of chile flakes"
+      },
+      {
+       "k": "li",
+       "t": "¾–1 cup chopped Pomì or fresh tomatoes"
+      },
+      {
+       "k": "li",
+       "t": "½ cup water"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Cook the garlic in the olive oil with the chile flakes until golden."
+      },
+      {
+       "k": "step",
+       "t": "Add the tomatoes, water, salt and pepper. Cook down until nicely jammy."
+      },
+      {
+       "k": "step",
+       "t": "Cook the pasta until just shy of al dente and finish cooking it in the sauce with a splash of starchy pasta water as needed."
       }
      ]
     }
@@ -2719,10 +2851,59 @@
    "blocks": [
     {
      "h": "",
+     "items": []
+    },
+    {
+     "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "Warm raisins in the caramelized onions towards the end of cooking. Halve cherry or grape tomatoes and arrange cut side down in a skillet with hot olive oil. Leave undisturbed until lightly charred and caramelized. Toss with cooked rice, the onions and raisins, toasted pine nuts, cilantro, sliced Kalamata olives, salt, pepper and olive oil."
+       "k": "li",
+       "t": "Cooked rice"
+      },
+      {
+       "k": "li",
+       "t": "Caramelized onions"
+      },
+      {
+       "k": "li",
+       "t": "Raisins"
+      },
+      {
+       "k": "li",
+       "t": "Cherry or grape tomatoes"
+      },
+      {
+       "k": "li",
+       "t": "Pine nuts, toasted"
+      },
+      {
+       "k": "li",
+       "t": "Cilantro"
+      },
+      {
+       "k": "li",
+       "t": "Kalamata olives, sliced"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil, salt and black pepper"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Warm the raisins in the caramelized onions towards the end of cooking."
+      },
+      {
+       "k": "step",
+       "t": "Halve the tomatoes and arrange cut side down in a skillet with hot olive oil. Leave undisturbed until lightly charred and caramelized."
+      },
+      {
+       "k": "step",
+       "t": "Toss the rice with the onions and raisins, the tomatoes, pine nuts, cilantro and olives. Season with salt, pepper and olive oil."
       }
      ]
     }
@@ -3116,18 +3297,55 @@
    "blocks": [
     {
      "h": "",
+     "items": []
+    },
+    {
+     "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "Use pearled or semi-pearled farro, about ½ cup dry for two people. Cook according to package instructions and drain."
+       "k": "li",
+       "t": "½ cup dry pearled or semi-pearled farro"
       },
       {
-       "k": "p",
-       "t": "Cooked farro, roasted cauliflower and chickpeas, feta, green olives, parsley, lemon zest, olive oil, salt and pepper."
+       "k": "li",
+       "t": "Roasted cauliflower and chickpeas"
       },
       {
-       "k": "p",
-       "t": "Toss the farro with the roasted cauliflower and chickpeas. Crumble the feta over the bowl, then add the olives, chopped parsley and lemon zest. Dress with olive oil and season to taste."
+       "k": "li",
+       "t": "Feta"
+      },
+      {
+       "k": "li",
+       "t": "Green olives"
+      },
+      {
+       "k": "li",
+       "t": "Parsley, chopped"
+      },
+      {
+       "k": "li",
+       "t": "Lemon zest"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil, salt and black pepper"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Cook the farro according to package instructions and drain."
+      },
+      {
+       "k": "step",
+       "t": "Toss the farro with the roasted cauliflower and chickpeas. Crumble the feta over the bowl, then add the olives, parsley and lemon zest."
+      },
+      {
+       "k": "step",
+       "t": "Dress with olive oil and season to taste."
       }
      ]
     }
@@ -3150,18 +3368,51 @@
    "blocks": [
     {
      "h": "",
+     "items": []
+    },
+    {
+     "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "Use pearled or semi-pearled farro, about ½ cup dry for two people. Cook according to package instructions and drain."
+       "k": "li",
+       "t": "½ cup dry pearled or semi-pearled farro"
       },
       {
-       "k": "p",
-       "t": "Cooked farro, sweet summer tomatoes, black olives, torn basil, shredded tuna, olive oil, salt and pepper."
+       "k": "li",
+       "t": "Sweet summer tomatoes"
       },
       {
-       "k": "p",
-       "t": "Cut the tomatoes into bite-sized pieces and toss them and their juices with the farro. Fold in the olives, basil and tuna. Finish with olive oil, salt and pepper. You can use cooked chickpeas in place of the tuna."
+       "k": "li",
+       "t": "Black olives"
+      },
+      {
+       "k": "li",
+       "t": "Basil, torn"
+      },
+      {
+       "k": "li",
+       "t": "Tuna, shredded, or cooked chickpeas"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil, salt and black pepper"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Cook the farro according to package instructions and drain."
+      },
+      {
+       "k": "step",
+       "t": "Cut the tomatoes into bite-sized pieces and toss them and their juices with the farro. Fold in the olives, basil and tuna."
+      },
+      {
+       "k": "step",
+       "t": "Finish with olive oil, salt and pepper. You can use cooked chickpeas in place of the tuna."
       }
      ]
     }
@@ -3508,8 +3759,16 @@
      "h": "Ingredients",
      "items": [
       {
-       "k": "p",
-       "t": "Mushrooms, olive oil, salt and black pepper."
+       "k": "li",
+       "t": "Mushrooms, a generous handful per person, preferably a mix of varieties"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
       }
      ]
     },
