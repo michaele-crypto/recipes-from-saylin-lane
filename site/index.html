@@ -229,7 +229,6 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
   <div class="rule" style="margin-top:72px"><h1>What shall<br> we eat?</h1></div>
   <div class="rule g4 fl" style="margin-top:36px"><span class="m">I have</span><div class="chips" style="grid-column:2 / span 3" id="chips"></div></div>
-  <div class="g4 fl" style="margin-top:14px"><span class="m">Cooked</span><div class="chips" style="grid-column:2 / span 3" id="cooked"><button data-c="rice">rice</button><button data-c="beans">beans</button><button data-c="farro">farro</button></div></div>
   <div class="tabs" style="margin-top:36px" id="time-tabs"><button data-t="30" class="on">Under 30 min</button><button data-t="45">Under 45</button><button data-t="60">Under an hour</button><button data-t="999">Any time</button></div>
   <div class="tabs" style="margin-top:10px" id="who-tabs"><button data-w="any" class="on">Anyone</button><button data-w="single">For one</button><button data-w="batch">For the week</button></div>
   <div class="rule" style="margin-top:8px;padding-top:0" id="tonight-list"></div>
@@ -365,18 +364,24 @@ document.getElementById('index-tabs').onclick=e=>{ const b=e.target.closest('but
 
 // ---------- tonight ----------
 const PANTRY = ['chickpeas','eggs','rice','cabbage','yogurt','tomatoes','garlic','onion','potatoes','beans','pasta','lentils','kale','farro','tuna','cauliflower','green beans','arugula','beets','mushrooms','bread','feta','parmesan','lemon','olives','capers','anchovies','tofu','salmon','fish'];
+const COOKED = ['cooked rice','cooked beans','cooked farro'];
+const STAPLES = new Set(['olive oil','butter','flour','vinegar','apple cider','rice wine vinegar','honey','maple syrup','soy sauce','liquid aminos','oyster sauce','chile flakes','curry powder','turmeric','bay leaf','mustard','panko','sherry','wine','saffron','zaatar','cheese','herbs','fresh herbs','garlic','onion','onions','lemon','potato','greek yogurt','dried beans','white beans','red lentils','white fish','red onions','blue or white corn tortillas','tortilla','pickled onions','hummus']);
+const EXTRA = [...new Set(SEARCH.flatMap(s=>s.key_ingredients.map(k=>k.toLowerCase())))].filter(k=>!PANTRY.includes(k)&&!STAPLES.has(k)).sort();
+const ALL = [...PANTRY, ...EXTRA, ...COOKED];
 let saved={}; try{ saved=JSON.parse(localStorage.getItem('saylin')||'{}'); }catch(e){}
-const have = new Set(saved.have||['chickpeas','eggs','rice','cabbage','yogurt']); const cooked=new Set(saved.cooked||['rice']); let tmax=saved.tmax||30, who=saved.who||'any'; let showAll=false;
-function remember(){ try{ localStorage.setItem('saylin',JSON.stringify({have:[...have],cooked:[...cooked],tmax,who})); }catch(e){} }
+const have = new Set(saved.have||['chickpeas','eggs','rice','cooked rice','cabbage','yogurt']);
+(saved.cooked||[]).forEach(c=>{ have.add(c); have.add('cooked '+c); }); // older saved state
+const cooked = { has: c => have.has('cooked '+c) };
+let tmax=saved.tmax||30, who=saved.who||'any'; let showAll=false;
+function remember(){ try{ localStorage.setItem('saylin',JSON.stringify({have:[...have],tmax,who})); }catch(e){} }
 const chips=document.getElementById('chips');
 function renderChips(){
   chips.innerHTML='';
-  const list = showAll ? PANTRY : PANTRY.filter(p=>have.has(p));
-  list.forEach(p=>{ const b=document.createElement('button'); b.textContent=p; b.classList.toggle('on',have.has(p)); b.onclick=()=>{ have.has(p)?have.delete(p):have.add(p); remember(); renderChips(); renderTonight(); }; chips.appendChild(b); });
+  const list = showAll ? [...ALL].sort((a,b)=>a.localeCompare(b)) : ALL.filter(p=>have.has(p));
+  list.forEach(p=>{ const b=document.createElement('button'); b.textContent=p; b.classList.toggle('on',have.has(p)); b.onclick=()=>{ if(have.has(p)){ have.delete(p); } else { have.add(p); if(p.startsWith('cooked ')) have.add(p.slice(7)); } remember(); renderChips(); renderTonight(); }; chips.appendChild(b); });
   const more=document.createElement('button'); more.textContent = showAll ? 'Done' : '+ Add'; more.style.color='#6b6b68'; more.style.textDecoration='none'; more.onclick=()=>{ showAll=!showAll; renderChips(); }; chips.appendChild(more);
 }
 renderChips();
-document.getElementById('cooked').querySelectorAll('button').forEach(b=>{ b.classList.toggle('on',cooked.has(b.dataset.c)); b.onclick=()=>{ cooked.has(b.dataset.c)?cooked.delete(b.dataset.c):cooked.add(b.dataset.c); b.classList.toggle('on'); remember(); renderTonight(); }; });
 document.getElementById('time-tabs').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; tmax=+b.dataset.t; [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b)); remember(); renderTonight(); };
 document.getElementById('who-tabs').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; who=b.dataset.w; [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b)); remember(); renderTonight(); };
 const tlist=document.getElementById('tonight-list'), tnote=document.getElementById('tonight-note');
@@ -395,7 +400,7 @@ function renderTonight(){
     tlist.innerHTML='';
     list.forEach(({s,min},idx)=>{
       const r=recipeFor(s); const el=document.createElement('button'); el.className='e flip'; el.dataset.k=s.title;
-      const needs = min>(+((s.total_minutes||'').match(/\d+/g)||[0]).pop()) ? ' · needs cooked rice' : '';
+      const n=(s.timing_note||'').toLowerCase(); const needs = min>(+((s.total_minutes||'').match(/\d+/g)||[0]).pop()) ? ' · needs '+(/beans/.test(n)?'cooked beans':/farro/.test(n)?'cooked farro':'cooked rice') : '';
       const th=(r&&PHOTOS[r.title])?`<img class="th" src="photos/${PHOTOS[r.title][0]}.jpg" alt="" loading="lazy">`:'';
       el.innerHTML=`<span><span class="et">${s.title}</span><span class="ec">${s.category}${needs}</span></span><span class="ed">${th}${s.total_minutes} min<br>${r?r.num:''}</span>`;
       el.onclick=()=>{ from='tonight'; location.hash='recipe/'+r.i; };
