@@ -533,9 +533,9 @@ const fig = (name,alt) => { const f=document.createElement('figure'); f.classNam
 
 // ---------- cross-references inside text ----------
 const BASIC_LINKS = [
-  [/[Cc]aramelized onions?|caramelize it as described in (Basic Preparations)/, 'caramelized-onions'],
+  [/[Cc]aramelized [Oo]nions?|caramelize it as described in (Basic Preparations)/, 'caramelized-onions'],
   [/[Ss]ushi [Rr]ice/, 'sushi-rice'], [/[Pp]ickled [Rr]ed [Oo]nions?/, 'pickled-red-onions'], [/[Tt]oasted [Pp]anko/, 'toasted-panko'],
-  [/[Ll]ace [Ee]ggs?/, 'lace-eggs'], [/[Ss]oft-? ?(and|or) [Hh]ard-[Bb]oiled [Ee]ggs?|[Hh]ard-[Bb]oiled [Ee]ggs?|[Ss]oft-[Bb]oiled [Ee]ggs?/, 'soft-and-hard-boiled-eggs'],
+  [/[Ll]ace [Ee]ggs?/, 'lace-eggs'], [/[Ss]oft-? ?(?:and|or) [Hh]ard-[Bb]oiled [Ee]ggs?|[Hh]ard-[Bb]oiled [Ee]ggs?|[Ss]oft-[Bb]oiled [Ee]ggs?/, 'soft-and-hard-boiled-eggs'],
   [/[Aa] [Pp]ot of [Bb]eans/, 'a-pot-of-beans'],
   [/[Bb]oiled eggs/, 'soft-and-hard-boiled-eggs'],
   [/Basic Preparations/, ''] ];

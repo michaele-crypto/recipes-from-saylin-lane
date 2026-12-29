@@ -535,6 +535,10 @@
      "items": [
       {
        "k": "step",
+       "t": "Boil or fry the egg, following the instructions for Soft- and Hard-Boiled Eggs or Lace Eggs. Boiling takes 10–17 minutes and frying takes 5–7."
+      },
+      {
+       "k": "step",
        "t": "Warm the rice and top with the egg, dill, crumbled feta and radishes. Finish with green hot sauce. Finish with salt, freshly ground black pepper and freshly chopped dill or whatever fresh herbs you have on hand."
       }
      ]
@@ -647,6 +651,10 @@
     {
      "h": "Steps",
      "items": [
+      {
+       "k": "step",
+       "t": "Soft-boil the egg, following the instructions for Soft- and Hard-Boiled Eggs. Allow about 10 minutes, including bringing the water to a boil."
+      },
       {
        "k": "step",
        "t": "Toast and butter the bread, then cut it into cubes. Toss with the soft-boiled egg, salt and pepper."
@@ -2912,7 +2920,7 @@
      "items": [
       {
        "k": "li",
-       "t": "Roasted Mushrooms"
+       "t": "2 generous handfuls of mushrooms, for Roasted Mushrooms"
       },
       {
        "k": "li",
@@ -2947,6 +2955,10 @@
     {
      "h": "Steps",
      "items": [
+      {
+       "k": "step",
+       "t": "Roast the mushrooms, following the instructions for Roasted Mushrooms. They take 15–25 minutes at 425°F."
+      },
       {
        "k": "step",
        "t": "While the mushrooms roast, gently simmer the cream with the smashed garlic until the cream thickens slightly. Meanwhile, cook the spaghetti or linguine in salted water and drain."
@@ -3107,6 +3119,10 @@
     {
      "h": "Steps",
      "items": [
+      {
+       "k": "step",
+       "t": "Caramelize the onions, following the instructions for Caramelized Onions. They take 40–55 minutes, including slicing."
+      },
       {
        "k": "step",
        "t": "Warm the raisins in the caramelized onions towards the end of cooking."
@@ -3551,7 +3567,11 @@
      "items": [
       {
        "k": "step",
-       "t": "Cook the farro according to package instructions and drain."
+       "t": "Roast the cauliflower and chickpeas, following steps 1 to 3 of Roasted Cauliflower and Chickpeas with Rice. They take 25–30 minutes at 450°F."
+      },
+      {
+       "k": "step",
+       "t": "While they roast, cook the farro according to package instructions and drain."
       },
       {
        "k": "step",
@@ -4112,6 +4132,10 @@
     {
      "h": "Steps",
      "items": [
+      {
+       "k": "step",
+       "t": "Roast the squash, following the instructions for Roasted Delicata Squash. It takes 20–30 minutes at 425°F."
+      },
       {
        "k": "step",
        "t": "Toss the roasted squash with torn Nero kale. Finish with olive oil, lemon juice, flaky salt and pepper."
