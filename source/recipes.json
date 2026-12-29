@@ -737,42 +737,109 @@
       {
        "k": "p",
        "t": "A few small dishes to put on the table together, depending on what you have on hand."
+      }
+     ]
+    },
+    {
+     "h": "For the table",
+     "items": [
+      {
+       "k": "li",
+       "t": "Good bread: crusty baguette, rye or whatever looks good, sliced or torn into hunks"
       },
       {
-       "k": "p",
-       "t": "**Good Bread**\nCrusty baguette, rye or whatever looks good, sliced or torn into hunks."
+       "k": "li",
+       "t": "A small bowl of good olives"
       },
       {
-       "k": "p",
-       "t": "**Olives**\nA small bowl of good olives."
+       "k": "li",
+       "t": "Good cheeses"
       },
       {
-       "k": "p",
-       "t": "**Summer Tomatoes**\nThinly slice sweet summer tomatoes crosswise. Arrange on a plate, drizzle with olive oil and finish with torn basil, salt and pepper."
+       "k": "li",
+       "t": "Sun-dried tomatoes"
       },
       {
-       "k": "p",
-       "t": "**Chickpeas with Yogurt and Cucumber**\nToss 1 can drained chickpeas with 1 cup plain European-style yogurt, 1 small grated garlic clove, 1 finely chopped or grated Persian cucumber, salt and olive oil."
+       "k": "li",
+       "t": "Hummus"
       },
       {
-       "k": "p",
-       "t": "**Good Cheeses**"
+       "k": "li",
+       "t": "Fresh seasonal fruit: stone fruit, sliced melon or whatever is in season"
+      }
+     ]
+    },
+    {
+     "h": "Summer Tomatoes",
+     "part": true,
+     "total": "5–10 min",
+     "also": "Vegetables & Salads",
+     "photo": "tomato-salad",
+     "items": [
+      {
+       "k": "li",
+       "t": "Sweet summer tomatoes"
       },
       {
-       "k": "p",
-       "t": "**Sun-Dried Tomatoes**"
+       "k": "li",
+       "t": "Olive oil"
       },
       {
-       "k": "p",
-       "t": "**Hummus**"
+       "k": "li",
+       "t": "Fresh basil"
       },
       {
-       "k": "p",
-       "t": "**Fresh Seasonal Fruit**\nStone fruit, sliced melon or whatever is in season."
+       "k": "li",
+       "t": "Salt and black pepper"
       },
       {
+       "k": "step",
+       "t": "Thinly slice the tomatoes crosswise. Arrange on a plate, drizzle with olive oil and finish with torn basil, salt and pepper."
+      }
+     ]
+    },
+    {
+     "h": "Chickpeas with Yogurt and Cucumber",
+     "part": true,
+     "total": "10 min",
+     "also": "Vegetables & Salads",
+     "items": [
+      {
+       "k": "li",
+       "t": "1 can chickpeas, drained"
+      },
+      {
+       "k": "li",
+       "t": "1 cup plain European-style yogurt"
+      },
+      {
+       "k": "li",
+       "t": "1 small garlic clove, grated"
+      },
+      {
+       "k": "li",
+       "t": "1 Persian cucumber, finely chopped or grated"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Salt"
+      },
+      {
+       "k": "step",
+       "t": "Toss the chickpeas with the yogurt, garlic, cucumber, salt and olive oil."
+      }
+     ]
+    },
+    {
+     "h": "For a more substantial lunch",
+     "items": [
+      {
        "k": "p",
-       "t": "**For a more substantial lunch**\nBoiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs, or one of the farro bowls."
+       "t": "Boiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs, or one of the farro bowls."
       },
       {
        "k": "p",
