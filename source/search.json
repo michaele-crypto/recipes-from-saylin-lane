@@ -817,7 +817,8 @@
    "arugula",
    "lemon",
    "anchovies",
-   "capers"
+   "capers",
+   "basil"
   ],
   "prep_minutes": "10",
   "cook_minutes": "10–15",
@@ -832,7 +833,15 @@
   ],
   "portion": "single",
   "timing_note": "",
-  "estimated": true
+  "estimated": true,
+  "needs": [
+   "pasta",
+   "tuna",
+   "arugula",
+   "lemon",
+   "anchovies",
+   "capers"
+  ]
  },
  {
   "title": "Brothy Pasta with Chickpeas",

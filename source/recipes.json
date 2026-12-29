@@ -2572,6 +2572,10 @@
       {
        "k": "li",
        "t": "A little pasta cooking water"
+      },
+      {
+       "k": "li",
+       "t": "Fresh basil, torn"
       }
      ]
     },
@@ -2606,7 +2610,7 @@
       },
       {
        "k": "step",
-       "t": "When the pasta is al dente, reserve some of the starchy cooking water before draining. Add the arugula to the skillet, then the pasta and a splash of cooking water. Toss over the heat, adding a little more water as needed, until the sauce lightly coats the pasta and looks glossy."
+       "t": "When the pasta is al dente, reserve some of the starchy cooking water before draining. Add the arugula to the skillet, then the pasta and a splash of cooking water. Toss over the heat, adding a little more water as needed, until the sauce lightly coats the pasta and looks glossy. Finish with torn basil."
       }
      ],
      "restart": true
