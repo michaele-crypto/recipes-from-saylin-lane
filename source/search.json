@@ -377,9 +377,9 @@
    "smoked trout",
    "eggs"
   ],
-  "prep_minutes": "15–20",
-  "cook_minutes": "10–15",
-  "total_minutes": "20–30",
+  "prep_minutes": "15–25",
+  "cook_minutes": "0",
+  "total_minutes": "15–25",
   "mood": [
    "fresh",
    "light"
