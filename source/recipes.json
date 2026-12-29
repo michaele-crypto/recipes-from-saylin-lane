@@ -568,7 +568,7 @@
       },
       {
        "k": "li",
-       "t": "Cheddar, ricotta, persimmon, cucumber, basil, sweet summer tomatoes, eggs, olive oil and salt, depending on topping"
+       "t": "Cheddar, ricotta, persimmon, cucumber, basil, sweet summer tomatoes, radishes, eggs, butter, olive oil, salt and flaky salt, depending on topping"
       }
      ]
     },
@@ -598,6 +598,10 @@
       {
        "k": "step",
        "t": "Cheddar, a lacy fried egg and salt."
+      },
+      {
+       "k": "step",
+       "t": "Butter, thinly sliced radish and flaky salt."
       }
      ]
     }
