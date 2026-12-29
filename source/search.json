@@ -179,11 +179,9 @@
    "breakfast"
   ],
   "portion": "single",
-  "timing_note": "With cooked rice",
+  "timing_note": "Plus time to cook the rice",
   "estimated": true,
-  "cooked": [
-   "rice"
-  ]
+  "plus": "rice"
  },
  {
   "title": "Breakfast Tartines",
@@ -359,11 +357,8 @@
    "dinner"
   ],
   "portion": "batch",
-  "timing_note": "With cooked rice; 15–25 min if onions also ready",
-  "estimated": true,
-  "cooked": [
-   "rice"
-  ]
+  "timing_note": "15–25 min if the rice and onions are ready",
+  "estimated": true
  },
  {
   "title": "Winter Lunch",
@@ -469,12 +464,9 @@
    "dinner"
   ],
   "portion": "single",
-  "timing_note": "With cooked rice and beans",
+  "timing_note": "Plus time to cook the rice and beans",
   "estimated": true,
-  "cooked": [
-   "rice",
-   "beans"
-  ]
+  "plus": "rice and beans"
  },
  {
   "title": "White Beans on Toast with Tomatoes and Herbs",
@@ -498,11 +490,9 @@
    "dinner"
   ],
   "portion": "single",
-  "timing_note": "With cooked beans",
+  "timing_note": "Plus time to cook the beans",
   "estimated": true,
-  "cooked": [
-   "beans"
-  ]
+  "plus": "beans"
  },
  {
   "title": "Berlin Style Red Lentil Soup",
@@ -576,11 +566,9 @@
    "dinner"
   ],
   "portion": "batch",
-  "timing_note": "With cooked beans",
+  "timing_note": "Plus time to cook the beans",
   "estimated": true,
-  "cooked": [
-   "beans"
-  ]
+  "plus": "beans"
  },
  {
   "title": "Dilly Bean Stew with Cabbage and Frizzled Onions",
@@ -1096,10 +1084,6 @@
   "portion": "single",
   "timing_note": "10 min with cooked farro",
   "estimated": true,
-  "quick": {
-   "cooked": "farro",
-   "minutes": 10
-  },
   "needs": [
    "farro",
    "tomatoes",
@@ -1626,12 +1610,9 @@
    "dinner"
   ],
   "portion": "single",
-  "timing_note": "With cooked rice and beans",
+  "timing_note": "Plus time to cook the rice and beans",
   "estimated": true,
-  "cooked": [
-   "rice",
-   "beans"
-  ]
+  "plus": "rice and beans"
  },
  {
   "title": "Beans on Toast, Several Ways",
@@ -1653,10 +1634,8 @@
    "dinner"
   ],
   "portion": "single",
-  "timing_note": "With cooked beans",
+  "timing_note": "Plus time to cook the beans",
   "estimated": true,
-  "cooked": [
-   "beans"
-  ]
+  "plus": "beans"
  }
 ]
