@@ -540,7 +540,7 @@ const BASIC_LINKS = [
   [/[Bb]oiled eggs/, 'soft-and-hard-boiled-eggs'],
   [/Basic Preparations/, ''] ];
 // phrases that point at a particular recipe only on a particular page
-const PHRASES = {'Summer Lunch': [['the farro bowls','Farro Bowl with Summer Tomatoes and Tuna']], 'Winter Lunch': [['the farro bowls','Farro Bowl with Roasted Cauliflower and Chickpeas']]};
+const PHRASES = {'Summer Lunch': [['the farro bowls','Farro Bowl with Summer Tomatoes and Tuna']], 'Winter Lunch': [['simple arugula salad','Simple Arugula Salad'],['the farro bowls','Farro Bowl with Roasted Cauliflower and Chickpeas']]};
 function linkify(text, self, selfAnchor){
   let s=text; const out=[]; const tok=(html)=>{ out.push(html); return `\u0000${out.length-1}\u0000`; };
   BOOK.filter(r=>r!==self && r.title.length>6).forEach(r=>{ if(s.includes(r.title)) s=s.split(r.title).join(tok(`<a class="xl" href="#recipe/${r.i}">${r.title}</a>`)); });
