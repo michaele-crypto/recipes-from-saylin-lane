@@ -2514,20 +2514,70 @@
     },
     {
      "h": "Ingredients",
+     "items": []
+    },
+    {
+     "h": "For either version",
      "items": [
       {
        "k": "li",
-       "t": "For either version. ½ lb pasta, 1 can of tuna, arugula, olive oil, salt and black pepper."
+       "t": "½ lb pasta"
       },
       {
        "k": "li",
-       "t": "For the simple version. Juice of 1 whole lemon."
+       "t": "1 can of tuna"
       },
       {
        "k": "li",
-       "t": "For the anchovy version. 2–5 anchovy fillets, 2–3 thinly sliced garlic cloves, chile flakes to taste, 1–2 tbsp capers and a little pasta cooking water."
+       "t": "Arugula"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
       }
      ]
+    },
+    {
+     "h": "For the simple version",
+     "items": [
+      {
+       "k": "li",
+       "t": "Juice of 1 whole lemon"
+      }
+     ]
+    },
+    {
+     "h": "For the anchovy version",
+     "items": [
+      {
+       "k": "li",
+       "t": "2–5 anchovy fillets"
+      },
+      {
+       "k": "li",
+       "t": "2–3 garlic cloves, thinly sliced"
+      },
+      {
+       "k": "li",
+       "t": "Chile flakes, to taste"
+      },
+      {
+       "k": "li",
+       "t": "1–2 tbsp capers"
+      },
+      {
+       "k": "li",
+       "t": "A little pasta cooking water"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": []
     },
     {
      "h": "Simple version with lemon",
@@ -2540,7 +2590,8 @@
        "k": "step",
        "t": "Toss the hot pasta with the tuna, olive oil, lemon juice and arugula. Season with salt and black pepper."
       }
-     ]
+     ],
+     "restart": true
     },
     {
      "h": "With anchovies, garlic and capers",
@@ -2557,7 +2608,8 @@
        "k": "step",
        "t": "When the pasta is al dente, reserve some of the starchy cooking water before draining. Add the arugula to the skillet, then the pasta and a splash of cooking water. Toss over the heat, adding a little more water as needed, until the sauce lightly coats the pasta and looks glossy."
       }
-     ]
+     ],
+     "restart": true
     }
    ],
    "see": []
@@ -4231,8 +4283,44 @@
        "t": "Prep 20 min · Cook 25–35 min · Total 45–55 min"
       },
       {
-       "k": "p",
-       "t": "Ingredients. Delicata squash, butter, maple syrup, garlic, sage, salt, black pepper, kale, olive oil, fresh lemon juice and panko breadcrumbs."
+       "k": "li",
+       "t": "Delicata squash"
+      },
+      {
+       "k": "li",
+       "t": "Butter"
+      },
+      {
+       "k": "li",
+       "t": "Maple syrup"
+      },
+      {
+       "k": "li",
+       "t": "Garlic"
+      },
+      {
+       "k": "li",
+       "t": "Sage"
+      },
+      {
+       "k": "li",
+       "t": "Kale"
+      },
+      {
+       "k": "li",
+       "t": "Olive oil"
+      },
+      {
+       "k": "li",
+       "t": "Fresh lemon juice"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
+      },
+      {
+       "k": "li",
+       "t": "Panko breadcrumbs"
       },
       {
        "k": "step",
@@ -4246,7 +4334,8 @@
        "k": "step",
        "t": "Scatter the roasted squash over the dressed kale and finish with the toasted panko just before serving."
       }
-     ]
+     ],
+     "restart": true
     }
    ],
    "see": [
