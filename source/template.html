@@ -570,7 +570,7 @@ function openRecipe(i){
       put('sub','Steps'); b.items.filter(x=>x.k==='step').forEach((x,n)=>put('st',`<span class="n">${n+1}</span><p>${linkify(x.t,r)}</p>`));
       return;
     }
-    if(b.h){ curH=b.h; inIng = b.h==='Ingredients' || (inIng && /^For /.test(b.h)); const isBar=/^(Ingredients|Steps)$/.test(b.h); const h=document.createElement('div'); h.className=isBar?'bar':'sub'; h.textContent=b.h; body.appendChild(h); if(b.h==='Ingredients') ingN=0; if(b.h==='Steps') stepN=0; }
+    if(b.h){ curH=b.h; inIng = b.h==='Ingredients' || (inIng && /^For /.test(b.h)); const isBar=/^(Ingredients|Steps)$/.test(b.h); const h=document.createElement('div'); h.className=isBar?'bar':'sub'; h.textContent=b.h; body.appendChild(h); if(b.h==='Ingredients') ingN=0; if(b.h==='Steps'||b.restart) stepN=0; }
     if(b.links){ b.links.map(byTitle).filter(Boolean).forEach(x=>{ const a=document.createElement('a'); a.className='lk'; a.href='#recipe/'+x.i; a.innerHTML=`<span>${x.title}</span><span class="d">${x.num}</span>`; a.onclick=()=>{ from='index'; leaveByLink(); }; body.appendChild(a); }); }
     (b.items||[]).forEach(it=>{
       if(it.k==='li'){ ingN++; const d=document.createElement('div'); d.className='ing'; d.innerHTML=`<span class="n">${inIng?String(ingN).padStart(2,'0'):'·'}</span><span>${linkify(it.t,r)}</span>`; body.appendChild(d); }

@@ -144,7 +144,8 @@
    "blue or white corn tortillas",
    "persimmon",
    "pickled onions",
-   "cilantro"
+   "cilantro",
+   "cheddar"
   ],
   "prep_minutes": "10",
   "cook_minutes": "5–10",
@@ -157,7 +158,14 @@
   ],
   "portion": "single",
   "timing_note": "With pickled onions ready",
-  "estimated": true
+  "estimated": true,
+  "needs": [
+   "eggs",
+   "tortillas",
+   "persimmon",
+   "pickled onions",
+   "cilantro"
+  ]
  },
  {
   "title": "Breakfast Rice Bowl",

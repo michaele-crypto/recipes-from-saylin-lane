@@ -453,6 +453,14 @@
       },
       {
        "k": "li",
+       "t": "Cheddar or jack, grated, for huevos rancheros"
+      },
+      {
+       "k": "li",
+       "t": "Beans from a pot of beans, salsa or both, for huevos rancheros, if you like"
+      },
+      {
+       "k": "li",
        "t": "Pickled onions"
       },
       {
@@ -467,18 +475,51 @@
     },
     {
      "h": "Steps",
+     "items": []
+    },
+    {
+     "h": "Huevos rancheros",
+     "restart": true,
      "items": [
       {
        "k": "step",
-       "t": "Warm the tortillas over a gas flame or in a thin hot skillet until they puff, then flip. Make lace eggs (see Basic Preparations). Thinly slice the persimmon."
+       "t": "Heat the broiler. Lay the tortillas on a baking sheet and cover each one with a layer of cheddar or jack. Add a spoonful of beans, salsa or both, if you like."
       },
       {
        "k": "step",
-       "t": "Serve the eggs and persimmon on the tortillas with pickled onions and torn cilantro."
+       "t": "Broil until the cheese is melted and everything is hot, checking often."
       },
       {
        "k": "step",
-       "t": "Variation: Scramble the eggs instead and serve everything as tacos."
+       "t": "While the tortillas broil, make lace eggs, then set them on top."
+      }
+     ]
+    },
+    {
+     "h": "Breakfast tacos",
+     "restart": true,
+     "items": [
+      {
+       "k": "step",
+       "t": "Warm the tortillas over a gas flame or in a thin hot skillet until they puff, then flip."
+      },
+      {
+       "k": "step",
+       "t": "Make lace eggs, or scramble the eggs, and divide them among the tortillas."
+      }
+     ]
+    },
+    {
+     "h": "To finish both",
+     "restart": true,
+     "items": [
+      {
+       "k": "step",
+       "t": "Thinly slice the persimmon."
+      },
+      {
+       "k": "step",
+       "t": "Top with the persimmon, pickled onions and torn cilantro."
       }
      ]
     }
