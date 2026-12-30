@@ -265,7 +265,7 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
   <div class="nav nav3"><a href="#cover" class="mark" aria-label="Recipes from Saylin Lane"><i></i><span>Saylin Lane</span></a><a class="m" id="crumb" href="#"></a><button class="hb" aria-label="Menu"><i></i><i></i></button></div>
   <div class="rule" style="margin-top:72px"><h1>What shall<br> we eat?</h1></div>
   <div class="rule g4 fl" style="margin-top:36px"><span class="m">I have</span><div class="chips" style="grid-column:2 / span 3" id="chips"></div></div>
-  <div class="tabs" style="margin-top:36px" id="time-tabs"><button data-t="30" class="on">Under 30 min</button><button data-t="45">Under 45</button><button data-t="60">Under an hour</button><button data-t="999">Any time</button></div>
+  <div class="tabs" style="margin-top:36px" id="time-tabs"><button data-t="30">Under 30 min</button><button data-t="45">Under 45</button><button data-t="60">Under an hour</button><button data-t="999" class="on">Any time</button></div>
   <div class="tabs" style="margin-top:10px" id="who-tabs"><button data-w="any" class="on">Anyone</button><button data-w="single">For one</button><button data-w="batch">For the week</button></div>
   <div class="rule" style="margin-top:8px;padding-top:0" id="tonight-list"></div>
   <p class="m" id="tonight-note" style="margin-top:20px;max-width:280px"></p>
@@ -468,8 +468,8 @@ const ALL = [...PANTRY, ...EXTRA];
 let saved={}; try{ saved=JSON.parse(localStorage.getItem('saylin')||'{}'); }catch(e){}
 const have = new Set((saved.have||['chickpeas','eggs','rice','cabbage','yogurt']).map(plain));
 (saved.cooked||[]).forEach(c=>have.add(c)); // older saved state
-let tmax=saved.tmax||30, who=saved.who||'any'; let showAll=false;
-function remember(){ try{ localStorage.setItem('saylin',JSON.stringify({have:[...have],tmax,who})); }catch(e){} }
+let tmax=(saved.v===2&&saved.tmax)||999, who=saved.who||'any'; let showAll=false;
+function remember(){ try{ localStorage.setItem('saylin',JSON.stringify({v:2,have:[...have],tmax,who})); }catch(e){} }
 const chips=document.getElementById('chips');
 let q='';
 function renderChips(){
