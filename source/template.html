@@ -402,7 +402,7 @@ const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[â€
 const stem = w => w.length>3 ? w.replace(/oes$/,'o').replace(/([^s])s$/,'$1') : w;
 const lines = (bs,k) => bs.flatMap(b=>(b.items||[]).filter(i=>k.includes(i.k)).map(i=>i.t)).join(' ; ');
 const SHELF = [
-  ...BOOK.map(r=>{ const own=r.blocks.filter(b=>!b.part), li=lines(own,['li']), split=own.length<r.blocks.length; return {key:'r'+r.i,r,title:r.title,text:[r.chapter,li||lines(own,['p']),split?'':SEARCH.filter(s=>recipeFor(s)===r).flatMap(s=>s.key_ingredients).join(' ; ')].join(' ; ')}; }),
+  ...BOOK.map(r=>{ const own=r.blocks.filter(b=>!b.part), li=lines(own,['li']), split=own.length<r.blocks.length; return {key:'r'+r.i,r,title:r.title,text:[r.chapter,li||lines(own,['p']),split?'':SEARCH.filter(s=>recipeFor(s)===r).flatMap(s=>[...s.key_ingredients,...Object.values(s.swaps||{}).flat()]).join(' ; ')].join(' ; ')}; }),
   ...PARTS.map(x=>({key:'p'+x.hash,part:x,title:x.title,text:lines([x.b],['li'])})),
   ...R.filter(r=>r.chapter==='Basics').flatMap(r=>r.title==='Basic Preparations'?r.blocks.filter(b=>b.h&&!b.links).map(b=>({b,title:b.h})):[{b:r.blocks[0],title:r.title}]).map(x=>({key:'b'+x.title,basic:'basics/'+slug(x.title),title:x.title,text:'basics ; '+lines([x.b],['li'])}))
 ].map(x=>({...x,ft:fold(x.title),fx:fold(x.text)}));
@@ -463,7 +463,7 @@ const plain = k => SAME[k.toLowerCase()]||k.toLowerCase();
 const STAPLES = new Set(['olive oil','butter','flour','vinegar','rice wine vinegar','honey','maple syrup','soy sauce','liquid aminos','chile flakes','curry powder','turmeric','bay leaf','mustard','panko','garlic','onion','lemon']);
 // a general ingredient is covered by any of these
 const COVERS = {'fresh herbs':['parsley','cilantro','basil','dill'],'cheese':['feta','cheddar','parmesan','ricotta']};
-const EXTRA = [...new Set(SEARCH.flatMap(s=>s.key_ingredients.map(plain)))].filter(k=>!PANTRY.includes(k)&&!STAPLES.has(k)).sort();
+const EXTRA = [...new Set(SEARCH.flatMap(s=>[...s.key_ingredients,...Object.values(s.swaps||{}).flat()].map(plain)))].filter(k=>!PANTRY.includes(k)&&!STAPLES.has(k)).sort();
 const ALL = [...PANTRY, ...EXTRA];
 let saved={}; try{ saved=JSON.parse(localStorage.getItem('saylin')||'{}'); }catch(e){}
 const have = new Set((saved.have||['chickpeas','eggs','rice','cabbage','yogurt']).map(plain));
@@ -489,9 +489,10 @@ function minutes(s){ const m=(s.total_minutes||'').match(/\d+/g); return m?+m[m.
 // what a dish uses that you have, and what it still needs
 function fit(s){
   const ki=[...new Set(s.key_ingredients.map(plain))];
+  const swap=k=>(s.swaps||{})[k]||[], ok=k=>has(k)||swap(k).some(has); // a swap counts as the ingredient it replaces
   const onlyStaples=[...have].every(h=>STAPLES.has(h));
-  const got=ki.filter(k=>has(k)&&(onlyStaples||!STAPLES.has(k)));
-  const need=(s.needs||ki).filter(k=>!STAPLES.has(k)&&!has(k));
+  const got=ki.filter(k=>ok(k)&&(onlyStaples||!STAPLES.has(k)));
+  const need=(s.needs||ki).filter(k=>!STAPLES.has(k)&&!ok(k)).map(k=>swap(k).length?k+' or similar':k);
   return {got,need};
 }
 let drawing=0;

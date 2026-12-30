@@ -1020,7 +1020,18 @@
   ],
   "portion": "scaled",
   "timing_note": "",
-  "estimated": true
+  "estimated": true,
+  "swaps": {
+   "cauliflower": [
+    "brussels sprouts",
+    "broccoli",
+    "carrots",
+    "beets",
+    "potatoes",
+    "sweet potatoes",
+    "parsnips"
+   ]
+  }
  },
  {
   "title": "Farro Bowls",
