@@ -132,6 +132,8 @@ h1{margin:0;font-size:44px;line-height:1;letter-spacing:-.04em;font-weight:600}
 .see{opacity:.55;font-size:12px}
 .tg{font-size:14px;font-weight:600;padding:28px 0 6px;border-bottom:1px solid var(--rule)}
 .tg:first-child{padding-top:12px}
+.more{display:block;padding:6px 0;margin-bottom:10px;font-size:14px;text-underline-offset:3px}
+.more:hover{color:var(--blue)}
 .find{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--rule);max-width:460px;margin-bottom:18px}
 .find:focus-within{border-bottom-color:var(--blue)}
 .find input{flex:1;width:0;min-width:0;background:none;border:0;border-radius:0;outline:none;padding:4px 0 7px;font:inherit;font-size:16px;color:var(--ink);-webkit-appearance:none;appearance:none}
@@ -492,17 +494,23 @@ function fit(s){
   const need=(s.needs||ki).filter(k=>!STAPLES.has(k)&&!has(k));
   return {got,need};
 }
+let drawing=0;
 function renderTonight(){
   const old=new Map([...tlist.querySelectorAll('.e')].map(el=>[el.dataset.k, el]));
-  const list=SEARCH.filter(s=>!s.meal_type.includes('component')).map(s=>({s,min:minutes(s),...fit(s)}))
-    .filter(x=>x.min<=tmax && x.got.length && (who==='any' || (who==='single'? x.s.portion!=='batch' : x.s.portion==='batch')))
+  // everything that uses what you have; time and servings then narrow it, but never down to nothing
+  const using=SEARCH.filter(s=>!s.meal_type.includes('component')).map(s=>({s,min:minutes(s),...fit(s)})).filter(x=>x.got.length);
+  const suits=using.filter(x=>who==='any' || (who==='single'? x.s.portion!=='batch' : x.s.portion==='batch'));
+  const quick=suits.filter(x=>x.min<=tmax);
+  const wide=quick.length?'':suits.length?`Takes longer than ${tmax} minutes`:'Other dishes with these ingredients';
+  const longer=quick.length?suits.length-quick.length:0;
+  const list=(quick.length?quick:suits.length?suits:using)
     .sort((a,b)=>a.need.length-b.need.length || b.got.length-a.got.length || a.min-b.min);
-  const tier=x=>x.need.length===0?0:x.need.length<=2?1:2, TIERS=['Ready to make','Missing one or two things','Missing a few more'];
+  const tier=x=>wide?0:x.need.length===0?0:x.need.length<=2?1:2, TIERS=[wide||'Ready to make','Missing one or two things','Missing a few more'];
   const keep=new Set(list.map(x=>x.s.title));
   // fade out removed rows, then rebuild
   let delay=0;
   old.forEach((el,k)=>{ if(!keep.has(k)){ el.classList.add('gone'); delay=220; } });
-  setTimeout(()=>{
+  clearTimeout(drawing); drawing=setTimeout(()=>{
     tlist.innerHTML='';
     list.forEach((x,idx)=>{
       const {s,need}=x;
@@ -517,7 +525,8 @@ function renderTonight(){
       if(!old.has(s.title)){ el.style.animation=`fadeIn .5s ease ${idx*40}ms both`; }
       tlist.appendChild(el); const thumb=el.querySelector('.th'); if(thumb){ const d=()=>thumb.classList.add('in'); if(thumb.complete&&thumb.naturalWidth) d(); else thumb.onload=d; }
     });
-    tnote.textContent = list.length ? 'Closest matches first. Oil, butter, garlic, onions, lemons and the usual seasonings are assumed.' : have.size ? 'Nothing fits yet. Add an ingredient or allow more time.' : 'Add an ingredient to see what you could make.';
+    tnote.textContent = list.length ? 'Closest matches first. Oil, butter, garlic, onions, lemons and the usual seasonings are assumed.' : have.size ? 'Nothing in the book uses only these yet. Add another ingredient.' : 'Add an ingredient to see what you could make.';
+    if(longer){ const b=document.createElement('button'); b.className='btn more'; b.textContent=longer===1?'Show 1 more that takes longer':`Show ${longer} more that take longer`; b.onclick=()=>document.querySelector('#time-tabs [data-t="999"]').click(); tnote.prepend(b); }
   },delay);
 }
 
