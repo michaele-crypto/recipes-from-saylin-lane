@@ -123,7 +123,8 @@
   "Pasta & Risotto",
   "Rice & Bowls",
   "Vegetables & Salads",
-  "Fish"
+  "Fish",
+  "Sweets"
  ],
  "recipes": [
   {
@@ -4957,6 +4958,108 @@
     }
    ],
    "see": []
+  },
+  {
+   "title": "A Simple Almond Cake",
+   "page": 0,
+   "chapter": "Sweets",
+   "meta": {
+    "prep": "20 min",
+    "cook": "60–75 min",
+    "total": "80–95 min",
+    "note": ""
+   },
+   "serves": "Serves 8",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "The Chez Panisse almond torte. One bowl, one pan, and it keeps for days. Have the butter and eggs at room temperature before you start."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "1¼ cups sugar"
+      },
+      {
+       "k": "li",
+       "t": "¾ cup almond paste, softened"
+      },
+      {
+       "k": "li",
+       "t": "1 cup (2 sticks) unsalted butter, at room temperature, plus a little for the pan"
+      },
+      {
+       "k": "li",
+       "t": "1 tsp vanilla extract"
+      },
+      {
+       "k": "li",
+       "t": "⅛ tsp almond extract, if you like"
+      },
+      {
+       "k": "li",
+       "t": "6 eggs, at room temperature"
+      },
+      {
+       "k": "li",
+       "t": "1 cup flour"
+      },
+      {
+       "k": "li",
+       "t": "1 tsp baking powder"
+      },
+      {
+       "k": "li",
+       "t": "¼ tsp salt"
+      },
+      {
+       "k": "li",
+       "t": "Powdered sugar for dusting, if you like"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Heat the oven to 325°F. Butter a 9-inch springform pan."
+      },
+      {
+       "k": "step",
+       "t": "Break the almond paste into the sugar until no lumps remain. A food processor does this in a few pulses; by hand, rub them together with your fingers."
+      },
+      {
+       "k": "step",
+       "t": "Add the butter, vanilla and almond extract and beat until light and fluffy."
+      },
+      {
+       "k": "step",
+       "t": "Beat in the eggs one at a time, mixing well after each."
+      },
+      {
+       "k": "step",
+       "t": "Add the flour, baking powder and salt and stir only until no flour shows."
+      },
+      {
+       "k": "step",
+       "t": "Pour into the pan and smooth the top. Bake 60–75 minutes, until a toothpick comes out clean and the center springs back when pressed."
+      },
+      {
+       "k": "step",
+       "t": "Cool in the pan for about 20 minutes, then run a knife around the edge and release the sides. Dust with powdered sugar if you like."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

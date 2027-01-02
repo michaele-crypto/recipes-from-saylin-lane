@@ -1665,5 +1665,29 @@
   "timing_note": "Plus time to cook the beans",
   "estimated": true,
   "plus": "beans"
+ },
+ {
+  "title": "A Simple Almond Cake",
+  "category": "Sweets",
+  "key_ingredients": [
+   "almond paste",
+   "butter",
+   "eggs",
+   "sugar",
+   "flour"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "60–75",
+  "total_minutes": "80–95",
+  "mood": [
+   "comforting",
+   "celebratory"
+  ],
+  "meal_type": [
+   "dessert"
+  ],
+  "portion": "batch",
+  "timing_note": "Butter and eggs at room temperature",
+  "estimated": true
  }
 ]
