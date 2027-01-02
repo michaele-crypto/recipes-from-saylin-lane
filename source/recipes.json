@@ -5410,9 +5410,9 @@
    "page": 0,
    "chapter": "Sweets",
    "meta": {
-    "prep": "15 min",
+    "prep": "25 min",
     "cook": "35 min",
-    "total": "50 min",
+    "total": "60 min plus cooling",
     "note": ""
    },
    "serves": "One 8-inch layer",
@@ -5423,40 +5423,44 @@
      "items": [
       {
        "k": "p",
-       "t": "This makes one 8-inch layer. Double it for a two-layer cake. Frost with whipped cream and crème fraîche sweetened with brown sugar, and a seasonal jam between the layers; guava is good. Whatever jam you use should be fresh and light, not overly sweet."
+       "t": "This makes one 8-inch layer; double it for a two-layer cake. The frosting is whipped cream made lighter and tangier with crème fraîche and sweetened with brown sugar, with a seasonal jam between the layers. Guava is good. Whatever jam you use should be fresh and light, not overly sweet."
       }
      ]
     },
     {
      "h": "Ingredients",
+     "items": []
+    },
+    {
+     "h": "For the cake",
      "items": [
       {
        "k": "li",
-       "t": "1 cup plus 2 tbsp flour (140 g)"
+       "t": "1 cup plus 2 tbsp flour"
       },
       {
        "k": "li",
-       "t": "⅞ cup sugar (175 g)"
+       "t": "⅞ cup sugar"
       },
       {
        "k": "li",
-       "t": "1 scant tsp fine salt (5 g)"
+       "t": "1 scant tsp fine salt"
       },
       {
        "k": "li",
-       "t": "1 tsp baking soda (5 g)"
+       "t": "1 tsp baking soda"
       },
       {
        "k": "li",
-       "t": "1¼ tsp baking powder (5 g)"
+       "t": "1¼ tsp baking powder"
       },
       {
        "k": "li",
-       "t": "½ cup plus 1½ tbsp good olive oil (140 ml)"
+       "t": "½ cup plus 1½ tbsp good olive oil"
       },
       {
        "k": "li",
-       "t": "⅔ cup plus 1 tbsp whole milk (170 ml)"
+       "t": "⅔ cup plus 1 tbsp whole milk"
       },
       {
        "k": "li",
@@ -5465,6 +5469,27 @@
       {
        "k": "li",
        "t": "2 large eggs"
+      }
+     ]
+    },
+    {
+     "h": "For the frosting, enough for two layers",
+     "items": [
+      {
+       "k": "li",
+       "t": "1½ cups cold heavy cream"
+      },
+      {
+       "k": "li",
+       "t": "¾ cup crème fraîche"
+      },
+      {
+       "k": "li",
+       "t": "3 tbsp brown sugar"
+      },
+      {
+       "k": "li",
+       "t": "About ½ cup jam, fresh and not too sweet"
       }
      ]
     },
@@ -5489,7 +5514,15 @@
       },
       {
        "k": "step",
-       "t": "Pour into the pan and bake in the center of the oven about 35 minutes, until the center springs back and the top is lightly caramelized."
+       "t": "Pour into the pan and bake in the center of the oven about 35 minutes, until the center springs back and the top is lightly caramelized. Cool completely before frosting."
+      },
+      {
+       "k": "step",
+       "t": "For the frosting, stir the brown sugar into the crème fraîche and let it sit a few minutes to dissolve. Whip the cream to soft peaks, then fold the sweetened crème fraîche in with a spatula until smooth and billowy. Stop there; it goes from soft to grainy quickly."
+      },
+      {
+       "k": "step",
+       "t": "Spread a thin layer of jam on the first layer, then a layer of the cream. Set the second layer on top and cover the cake with the rest of the cream. Keep it refrigerated; the frosting holds for a day or two."
       }
      ]
     }
