@@ -4965,11 +4965,11 @@
    "chapter": "Sweets",
    "meta": {
     "prep": "20 min",
-    "cook": "60–75 min",
-    "total": "80–95 min",
+    "cook": "75 min",
+    "total": "95 min",
     "note": ""
    },
-   "serves": "Serves 8",
+   "serves": "One 9-inch cake",
    "see": [],
    "blocks": [
     {
@@ -4977,7 +4977,7 @@
      "items": [
       {
        "k": "p",
-       "t": "Lindsey Shere's almond torte from Chez Panisse Desserts. One bowl, one pan, and it keeps for days. Have the butter and eggs at room temperature before you start."
+       "t": "Alice Waters' almond cake from The Art of Simple Food. It keeps for days and is good plain, with sliced fruit and whipped cream, or dressed up with jam and toasted almonds."
       }
      ]
     },
@@ -4986,31 +4986,7 @@
      "items": [
       {
        "k": "li",
-       "t": "1¼ cups sugar"
-      },
-      {
-       "k": "li",
-       "t": "⅞ cup (7 oz) soft almond paste"
-      },
-      {
-       "k": "li",
-       "t": "1 cup (2 sticks) unsalted butter, softened, plus a little for the pan"
-      },
-      {
-       "k": "li",
-       "t": "1 tsp vanilla extract"
-      },
-      {
-       "k": "li",
-       "t": "⅛ tsp almond extract, if you like"
-      },
-      {
-       "k": "li",
-       "t": "6 eggs, at room temperature"
-      },
-      {
-       "k": "li",
-       "t": "1 cup flour"
+       "t": "1 cup cake flour"
       },
       {
        "k": "li",
@@ -5022,11 +4998,23 @@
       },
       {
        "k": "li",
-       "t": "Powdered sugar for dusting, if you like"
+       "t": "7 oz almond paste"
       },
       {
        "k": "li",
-       "t": "Amarena cherries, if you like"
+       "t": "1¼ cups sugar"
+      },
+      {
+       "k": "li",
+       "t": "½ lb plus 4 tbsp (2½ sticks) unsalted butter, softened, plus a little for the pan"
+      },
+      {
+       "k": "li",
+       "t": "1 tsp vanilla extract"
+      },
+      {
+       "k": "li",
+       "t": "6 eggs, at room temperature"
       }
      ]
     },
@@ -5035,31 +5023,35 @@
      "items": [
       {
        "k": "step",
-       "t": "Heat the oven to 325°F. Butter a 9-inch springform pan generously and line the bottom with parchment."
+       "t": "Heat the oven to 325°F. Butter a 9-inch cake pan, 3 inches deep, and line the bottom with parchment. Butter the paper and dust the pan with flour, tapping out the excess."
       },
       {
        "k": "step",
-       "t": "Break the almond paste into pieces and blend it with the sugar in a food processor until fine. Move the mixture to the bowl of a stand mixer, or keep going in the processor if it is big enough."
+       "t": "Sift together the cake flour, baking powder and salt."
       },
       {
        "k": "step",
-       "t": "Beat in the butter, vanilla and almond extract, then keep beating until the mixture is creamed, light and airy."
+       "t": "Pulverize the almond paste with the sugar in a food processor or stand mixer until the paste is in very small pieces."
       },
       {
        "k": "step",
-       "t": "Add the eggs one at a time, mixing well after each so they are fully incorporated."
+       "t": "Beat the butter until light, then add the almond paste and sugar and cream together until light and fluffy. Beat in the vanilla."
       },
       {
        "k": "step",
-       "t": "Add the flour, baking powder and salt and mix only until combined."
+       "t": "Beat in the eggs one at a time, scraping down the bowl so everything is fully incorporated."
       },
       {
        "k": "step",
-       "t": "Spoon into the pan and smooth the top. Bake 60–75 minutes, until a toothpick in the middle comes out clean and the center feels firm but springy when pressed."
+       "t": "Add the flour mixture gradually, mixing only until combined."
       },
       {
        "k": "step",
-       "t": "Cool in the pan at least 20 minutes before releasing the sides. Dust with powdered sugar, or serve with amarena cherries."
+       "t": "Pour into the pan and bake about 1 hour 15 minutes, until a toothpick in the center comes out clean. Cool, then turn out of the pan and peel off the parchment."
+      },
+      {
+       "k": "p",
+       "t": "Variations. For a sheet cake, bake in a half-sheet pan prepared the same way, about 40 minutes; or bake in two 9-inch pans for a layer cake. For 24 small cakes, bake in buttered muffin tins lined with parchment circles and floured, filled two-thirds full, about 30 minutes. To dress it up, spread with a thin layer of apricot or raspberry jam, scatter with toasted sliced almonds and dust with powdered sugar."
       }
      ]
     }
@@ -5145,7 +5137,7 @@
      "items": [
       {
        "k": "p",
-       "t": "We bake it most with cherries or blackberries. The batter is made in a blender in a minute."
+       "t": "We bake it most with cherries or blackberries. Leave the cherries unpitted if you like; the pits add a nice flavor, just warn everyone. The batter is made in a blender in a minute."
       }
      ]
     },
@@ -5182,7 +5174,7 @@
       },
       {
        "k": "li",
-       "t": "1 pint (2 generous cups) cherries, pitted, or blackberries or blueberries, rinsed and well drained"
+       "t": "1 pint (2 generous cups) cherries, pitted or not, or blackberries or blueberries, rinsed and well drained"
       },
       {
        "k": "li",
@@ -5216,6 +5208,92 @@
       {
        "k": "step",
        "t": "Dust with powdered sugar just before serving. Serve warm rather than hot; it sinks a little as it cools."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tarte Tatin",
+   "page": 0,
+   "chapter": "Sweets",
+   "meta": {
+    "prep": "30 min",
+    "cook": "45–50 min",
+    "total": "75–80 min",
+    "note": ""
+   },
+   "serves": "Serves 8",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "From The Art of Simple Food. The apples caramelize on the bottom of the pan under a lid of pastry, and the whole thing is flipped out upside down. Everything depends on taking the caramel to a deep amber."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "9–10 oz puff pastry, or tart and pie dough"
+      },
+      {
+       "k": "li",
+       "t": "3–4 lb apples that hold their shape (Granny Smith, Golden Delicious)"
+      },
+      {
+       "k": "li",
+       "t": "2 tbsp butter"
+      },
+      {
+       "k": "li",
+       "t": "6 tbsp sugar"
+      },
+      {
+       "k": "li",
+       "t": "Crème fraîche, vanilla ice cream or whipped cream, to serve"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "On a lightly floured surface roll the pastry into an 11-inch circle. Brush off the excess flour, slide it onto a parchment-lined sheet and refrigerate until needed."
+      },
+      {
+       "k": "step",
+       "t": "Quarter, peel and core the apples. They will brown a little; it disappears under the caramel."
+      },
+      {
+       "k": "step",
+       "t": "Heat the oven to 400°F. Put a 9-inch cast-iron skillet over medium-high heat with the butter and sugar. Swirl or stir until the caramel is an even deep amber, dark and bubbling but not burnt. Take it off the heat; it will keep darkening for a moment, so return it to the heat only if it needs more color."
+      },
+      {
+       "k": "step",
+       "t": "While the pan cools, halve the apple quarters lengthwise. Arrange a ring of slices around the edge of the pan, rounded sides down, narrow tips toward the center, then a second ring inside it. Fit two more rings, rounded sides up, between the quarters that form the first rings, and cut smaller pieces to fill the gaps. The apples shrink as they cook, so press them in."
+      },
+      {
+       "k": "step",
+       "t": "Lay the pastry over the apples. Once it softens, tuck the edges down between the fruit and the pan. Cut three or four small slashes in the top."
+      },
+      {
+       "k": "step",
+       "t": "Bake in the middle of the oven 35–40 minutes, until the pastry is well browned and the contents shift a little when the pan is shaken."
+      },
+      {
+       "k": "step",
+       "t": "Cool on a rack a minute or two. Set a plate larger than the pan upside down over it, hold the two tightly together and flip quickly. Twist the pan gently and lift it off. Put back any apple that stuck to the pan."
+      },
+      {
+       "k": "step",
+       "t": "Serve warm with crème fraîche, vanilla ice cream or whipped cream."
       }
      ]
     }

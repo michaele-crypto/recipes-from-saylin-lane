@@ -1677,8 +1677,8 @@
    "flour"
   ],
   "prep_minutes": "20",
-  "cook_minutes": "60–75",
-  "total_minutes": "80–95",
+  "cook_minutes": "75",
+  "total_minutes": "95",
   "mood": [
    "comforting",
    "celebratory"
@@ -1734,6 +1734,29 @@
   ],
   "portion": "batch",
   "timing_note": "Serve warm, not hot",
+  "estimated": true
+ },
+ {
+  "title": "Tarte Tatin",
+  "category": "Sweets",
+  "key_ingredients": [
+   "apples",
+   "puff pastry",
+   "butter",
+   "sugar"
+  ],
+  "prep_minutes": "30",
+  "cook_minutes": "45–50",
+  "total_minutes": "75–80",
+  "mood": [
+   "celebratory",
+   "comforting"
+  ],
+  "meal_type": [
+   "dessert"
+  ],
+  "portion": "batch",
+  "timing_note": "Cast-iron skillet, flipped out warm",
   "estimated": true
  }
 ]
