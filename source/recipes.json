@@ -968,38 +968,71 @@
       {
        "k": "p",
        "t": "A few small dishes to put on the table together, depending on what you have on hand."
+      }
+     ]
+    },
+    {
+     "h": "For the table",
+     "items": [
+      {
+       "k": "li",
+       "t": "Good bread: crusty baguette, rye or whatever looks good"
       },
       {
-       "k": "p",
-       "t": "**Good Bread**\nCrusty baguette, rye or whatever looks good."
+       "k": "li",
+       "t": "A small bowl of good olives"
       },
       {
-       "k": "p",
-       "t": "**Olives**"
+       "k": "li",
+       "t": "Good cheeses"
       },
       {
-       "k": "p",
-       "t": "**A Simple Green Salad**\nTorn or thinly sliced Nero kale, or simple arugula salad, dressed with olive oil, fresh lemon juice, salt and pepper."
+       "k": "li",
+       "t": "Hummus"
       },
       {
-       "k": "p",
-       "t": "**Good Cheeses**"
+       "k": "li",
+       "t": "Smoked trout"
       },
       {
-       "k": "p",
-       "t": "**Hummus**"
+       "k": "li",
+       "t": "Boiled eggs"
+      }
+     ]
+    },
+    {
+     "h": "A Simple Green Salad",
+     "part": true,
+     "total": "5 min",
+     "items": [
+      {
+       "k": "li",
+       "t": "Nero kale, torn or thinly sliced, or make the simple arugula salad"
       },
       {
-       "k": "p",
-       "t": "**Smoked Trout**"
+       "k": "li",
+       "t": "Olive oil"
       },
       {
-       "k": "p",
-       "t": "**Boiled Eggs**"
+       "k": "li",
+       "t": "Fresh lemon juice"
       },
       {
+       "k": "li",
+       "t": "Salt and black pepper"
+      },
+      {
+       "k": "step",
+       "t": "Dress the leaves with olive oil, lemon juice, salt and pepper just before they go on the table."
+      }
+     ]
+    },
+    {
+     "h": "For a more substantial lunch",
+     "items": [
+      {
        "k": "p",
-       "t": "**For a more substantial lunch**\nAdd one of the farro bowls, a bowl of beans, or whatever soup or stew is in the fridge. Or make something quick and warm with Everyday Beans."
+       "t": "Add one of the farro bowls, a bowl of beans, or whatever soup or stew is in the fridge. Or make something quick and warm with Everyday Beans."
       },
       {
        "k": "p",
