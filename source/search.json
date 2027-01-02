@@ -1689,5 +1689,26 @@
   "portion": "batch",
   "timing_note": "Butter and eggs at room temperature",
   "estimated": true
+ },
+ {
+  "title": "Milk Rice",
+  "category": "Sweets",
+  "key_ingredients": [
+   "rice",
+   "milk"
+  ],
+  "prep_minutes": "5",
+  "cook_minutes": "30–40",
+  "total_minutes": "35–45",
+  "mood": [
+   "comforting"
+  ],
+  "meal_type": [
+   "breakfast",
+   "dessert"
+  ],
+  "portion": "batch",
+  "timing_note": "Stir continuously",
+  "estimated": true
  }
 ]

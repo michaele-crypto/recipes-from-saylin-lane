@@ -4977,7 +4977,7 @@
      "items": [
       {
        "k": "p",
-       "t": "The Chez Panisse almond torte. One bowl, one pan, and it keeps for days. Have the butter and eggs at room temperature before you start."
+       "t": "Lindsey Shere's almond torte from Chez Panisse Desserts. One bowl, one pan, and it keeps for days. Have the butter and eggs at room temperature before you start."
       }
      ]
     },
@@ -4990,11 +4990,11 @@
       },
       {
        "k": "li",
-       "t": "¾ cup almond paste, softened"
+       "t": "⅞ cup (7 oz) soft almond paste"
       },
       {
        "k": "li",
-       "t": "1 cup (2 sticks) unsalted butter, at room temperature, plus a little for the pan"
+       "t": "1 cup (2 sticks) unsalted butter, softened, plus a little for the pan"
       },
       {
        "k": "li",
@@ -5014,7 +5014,7 @@
       },
       {
        "k": "li",
-       "t": "1 tsp baking powder"
+       "t": "1½ tsp baking powder"
       },
       {
        "k": "li",
@@ -5023,6 +5023,10 @@
       {
        "k": "li",
        "t": "Powdered sugar for dusting, if you like"
+      },
+      {
+       "k": "li",
+       "t": "Amarena cherries, if you like"
       }
      ]
     },
@@ -5031,31 +5035,93 @@
      "items": [
       {
        "k": "step",
-       "t": "Heat the oven to 325°F. Butter a 9-inch springform pan."
+       "t": "Heat the oven to 325°F. Butter a 9-inch springform pan generously and line the bottom with parchment."
       },
       {
        "k": "step",
-       "t": "Break the almond paste into the sugar until no lumps remain. A food processor does this in a few pulses; by hand, rub them together with your fingers."
+       "t": "Break the almond paste into pieces and blend it with the sugar in a food processor until fine. Move the mixture to the bowl of a stand mixer, or keep going in the processor if it is big enough."
       },
       {
        "k": "step",
-       "t": "Add the butter, vanilla and almond extract and beat until light and fluffy."
+       "t": "Beat in the butter, vanilla and almond extract, then keep beating until the mixture is creamed, light and airy."
       },
       {
        "k": "step",
-       "t": "Beat in the eggs one at a time, mixing well after each."
+       "t": "Add the eggs one at a time, mixing well after each so they are fully incorporated."
       },
       {
        "k": "step",
-       "t": "Add the flour, baking powder and salt and stir only until no flour shows."
+       "t": "Add the flour, baking powder and salt and mix only until combined."
       },
       {
        "k": "step",
-       "t": "Pour into the pan and smooth the top. Bake 60–75 minutes, until a toothpick comes out clean and the center springs back when pressed."
+       "t": "Spoon into the pan and smooth the top. Bake 60–75 minutes, until a toothpick in the middle comes out clean and the center feels firm but springy when pressed."
       },
       {
        "k": "step",
-       "t": "Cool in the pan for about 20 minutes, then run a knife around the edge and release the sides. Dust with powdered sugar if you like."
+       "t": "Cool in the pan at least 20 minutes before releasing the sides. Dust with powdered sugar, or serve with amarena cherries."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milk Rice",
+   "page": 0,
+   "chapter": "Sweets",
+   "meta": {
+    "prep": "5 min",
+    "cook": "30–40 min",
+    "total": "35–45 min",
+    "note": ""
+   },
+   "serves": "Serves 4",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "The ratio is the recipe: one part rice to six parts milk."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "1 cup short-grain white rice"
+      },
+      {
+       "k": "li",
+       "t": "6 cups whole milk"
+      },
+      {
+       "k": "li",
+       "t": "Stewed fruit or apple sauce, to serve"
+      },
+      {
+       "k": "li",
+       "t": "Cinnamon and sugar, to serve"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Put the rice and milk in a heavy pot and bring to a low simmer."
+      },
+      {
+       "k": "step",
+       "t": "Cook at a low simmer, stirring continuously so the bottom does not burn, until the rice is soft, about 30–40 minutes. We like ours a bit milky and wet; the rice keeps swelling and drying out after it comes off the heat, so stop a little early."
+      },
+      {
+       "k": "step",
+       "t": "Serve with stewed fruit or apple sauce and a sprinkle of cinnamon and sugar."
       }
      ]
     }
