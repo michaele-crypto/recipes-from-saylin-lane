@@ -895,7 +895,7 @@
      "items": [
       {
        "k": "p",
-       "t": "Boiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs, or one of the farro bowls."
+       "t": "Boiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs, one of the farro bowls, or Lentil, Tomato and Dill Salad."
       },
       {
        "k": "p",
@@ -904,7 +904,9 @@
      ]
     }
    ],
-   "see": []
+   "see": [
+    "Lentil, Tomato and Dill Salad"
+   ]
   },
   {
    "title": "Winter Lunch",
@@ -5679,7 +5681,9 @@
     "note": ""
    },
    "serves": "Serves 4",
-   "see": [],
+   "see": [
+    "Summer Lunch"
+   ],
    "blocks": [
     {
      "h": "",
