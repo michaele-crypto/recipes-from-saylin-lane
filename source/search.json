@@ -1866,5 +1866,31 @@
   "portion": "batch",
   "timing_note": "Lentils cooked from dry, 15–20 min",
   "estimated": false
+ },
+ {
+  "title": "Limey Tomato Salad",
+  "category": "Vegetables & Salads",
+  "key_ingredients": [
+   "tomatoes",
+   "cucumber",
+   "red onion",
+   "serrano",
+   "cilantro",
+   "lime"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "0",
+  "total_minutes": "10",
+  "mood": [
+   "fresh",
+   "bright"
+  ],
+  "meal_type": [
+   "lunch",
+   "dinner"
+  ],
+  "portion": "any",
+  "timing_note": "",
+  "estimated": true
  }
 ]
