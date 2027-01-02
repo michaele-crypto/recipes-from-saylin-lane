@@ -5667,6 +5667,76 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Lentil, Tomato and Dill Salad",
+   "page": 0,
+   "chapter": "Vegetables & Salads",
+   "meta": {
+    "prep": "10 min",
+    "cook": "15–20 min",
+    "total": "25–30 min",
+    "note": ""
+   },
+   "serves": "Serves 4",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "From Skye Gyngell. Tomatoes and dill are a less usual pairing than tomatoes and basil, and no worse for it. The lentils should stay firm; the warm lentils take the dressing as they sit."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "Scant 1 cup (6 oz) small brown lentils"
+      },
+      {
+       "k": "li",
+       "t": "7 oz ripe cherry tomatoes, halved or quartered"
+      },
+      {
+       "k": "li",
+       "t": "½ small red onion, thinly sliced"
+      },
+      {
+       "k": "li",
+       "t": "A small bunch of dill, coarsely chopped"
+      },
+      {
+       "k": "li",
+       "t": "5 tbsp extra-virgin olive oil"
+      },
+      {
+       "k": "li",
+       "t": "1 tbsp lemon juice, or good red wine vinegar with a pinch of sugar"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Put the lentils in a saucepan, cover generously with water and bring to a boil. Lower to a gentle simmer and cook 15–20 minutes, until just done and still holding their shape. Season with a little salt, then drain, keeping 3–4 tablespoons of the cooking liquid."
+      },
+      {
+       "k": "step",
+       "t": "Put the warm lentils and the reserved liquid in a bowl. Add the tomatoes, red onion and dill and dress with the olive oil, lemon juice or vinegar, salt and pepper."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
