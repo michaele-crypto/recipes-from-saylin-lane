@@ -1758,5 +1758,32 @@
   "portion": "batch",
   "timing_note": "Cast-iron skillet, flipped out warm",
   "estimated": true
+ },
+ {
+  "title": "Creamy Cauliflower Pasta with Pecorino Bread Crumbs",
+  "category": "Pasta & Risotto",
+  "key_ingredients": [
+   "cauliflower",
+   "pasta",
+   "cream",
+   "pecorino",
+   "panko",
+   "shallot",
+   "lemon",
+   "chives"
+  ],
+  "prep_minutes": "10",
+  "cook_minutes": "30",
+  "total_minutes": "40",
+  "mood": [
+   "comforting",
+   "hearty"
+  ],
+  "meal_type": [
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "One skillet plus the pasta pot",
+  "estimated": false
  }
 ]

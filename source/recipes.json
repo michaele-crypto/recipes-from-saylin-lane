@@ -5298,6 +5298,112 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Creamy Cauliflower Pasta with Pecorino Bread Crumbs",
+   "page": 0,
+   "chapter": "Pasta & Risotto",
+   "meta": {
+    "prep": "10 min",
+    "cook": "30 min",
+    "total": "40 min",
+    "note": ""
+   },
+   "serves": "Serves 4",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "Echo's addition, from Alison Roman. One skillet: the cauliflower browns, then collapses into cream and pecorino to make the sauce. Don't skip the bread crumbs."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "8 oz rigatoni, ziti or campanelle"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
+      },
+      {
+       "k": "li",
+       "t": "6 tbsp olive oil, divided"
+      },
+      {
+       "k": "li",
+       "t": "¾ cup panko or coarse fresh bread crumbs"
+      },
+      {
+       "k": "li",
+       "t": "½ cup finely grated pecorino, plus more to serve"
+      },
+      {
+       "k": "li",
+       "t": "1 large shallot, finely chopped"
+      },
+      {
+       "k": "li",
+       "t": "1 medium head cauliflower (about 2 lb), sliced about ½ inch thick"
+      },
+      {
+       "k": "li",
+       "t": "1 cup heavy cream"
+      },
+      {
+       "k": "li",
+       "t": "1 tbsp lemon zest, plus more to serve"
+      },
+      {
+       "k": "li",
+       "t": "½ cup finely chopped chives"
+      },
+      {
+       "k": "li",
+       "t": "Chile flakes, if you like"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Cook the pasta in well-salted water until al dente. Drain, keeping about a cup of the cooking water."
+      },
+      {
+       "k": "step",
+       "t": "Warm 3 tbsp of the oil in a large skillet over medium heat. Add the bread crumbs, season with salt and pepper and toast, stirring, until golden, 4–6 minutes. Stir in ¼ cup of the pecorino so it melts into the crumbs and clumps a little. Tip out and set aside."
+      },
+      {
+       "k": "step",
+       "t": "Wipe the skillet, add the remaining 3 tbsp oil and return to medium heat. Add the shallot and cauliflower, season with salt and plenty of pepper, and cook, stirring now and then, until the cauliflower is very soft and browned in places, 12–15 minutes."
+      },
+      {
+       "k": "step",
+       "t": "Add the cream and the lemon zest and simmer until slightly thickened, 2–4 minutes. Taste for salt. If the pasta is not ready, take the pan off the heat."
+      },
+      {
+       "k": "step",
+       "t": "Over medium heat, add the pasta, the remaining ¼ cup pecorino and ¾ cup of the pasta water. Toss for 4–6 minutes, adding more water a spoonful at a time, until the sauce is thick and glossy and coats the pasta."
+      },
+      {
+       "k": "step",
+       "t": "Serve topped with the bread crumbs, chives, more lemon zest and pecorino, and chile flakes if you like."
+      },
+      {
+       "k": "p",
+       "t": "Chopped bacon can go in with the cauliflower, and a handful of leafy greens can be stirred in at the end to wilt."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
