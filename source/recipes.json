@@ -891,11 +891,52 @@
      ]
     },
     {
+     "h": "Lentil, Tomato and Dill Salad",
+     "items": [
+      {
+       "k": "li",
+       "t": "Scant 1 cup (6 oz) small brown lentils"
+      },
+      {
+       "k": "li",
+       "t": "7 oz ripe cherry tomatoes, halved or quartered"
+      },
+      {
+       "k": "li",
+       "t": "½ small red onion, thinly sliced"
+      },
+      {
+       "k": "li",
+       "t": "A small bunch of dill, coarsely chopped"
+      },
+      {
+       "k": "li",
+       "t": "5 tbsp extra-virgin olive oil"
+      },
+      {
+       "k": "li",
+       "t": "1 tbsp lemon juice, or good red wine vinegar with a pinch of sugar"
+      },
+      {
+       "k": "li",
+       "t": "Salt and black pepper"
+      },
+      {
+       "k": "step",
+       "t": "Put the lentils in a saucepan, cover generously with water and bring to a boil. Lower to a gentle simmer and cook 15–20 minutes, until just done and still holding their shape. Season with a little salt, then drain, keeping 3–4 tablespoons of the cooking liquid."
+      },
+      {
+       "k": "step",
+       "t": "Put the warm lentils and the reserved liquid in a bowl. Add the tomatoes, red onion and dill and dress with the olive oil, lemon juice or vinegar, salt and pepper."
+      }
+     ]
+    },
+    {
      "h": "For a more substantial lunch",
      "items": [
       {
        "k": "p",
-       "t": "Boiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs, one of the farro bowls, or Lentil, Tomato and Dill Salad."
+       "t": "Boiled eggs, smoked trout, a can of good tuna, Rice with Pine Nuts, Olives and Fresh Herbs or one of the farro bowls."
       },
       {
        "k": "p",
