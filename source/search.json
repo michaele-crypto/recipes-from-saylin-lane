@@ -1812,5 +1812,34 @@
   "portion": "batch",
   "timing_note": "One 8-inch layer; double for two",
   "estimated": true
+ },
+ {
+  "title": "Rodrigo-Style Fish, or Simple Fish Tacos",
+  "category": "Fish",
+  "key_ingredients": [
+   "fish",
+   "tilapia",
+   "scallions",
+   "cilantro",
+   "lime",
+   "jalapeño",
+   "tortillas",
+   "tomatoes",
+   "cucumber"
+  ],
+  "prep_minutes": "20",
+  "cook_minutes": "15",
+  "total_minutes": "35–50",
+  "mood": [
+   "fresh",
+   "bright",
+   "celebratory"
+  ],
+  "meal_type": [
+   "dinner"
+  ],
+  "portion": "batch",
+  "timing_note": "Sauce sits 15 minutes; serve with rice and tortillas",
+  "estimated": false
  }
 ]
