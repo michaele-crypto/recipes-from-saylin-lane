@@ -1710,5 +1710,30 @@
   "portion": "batch",
   "timing_note": "Stir continuously",
   "estimated": true
+ },
+ {
+  "title": "Cherry or Berry Clafoutis",
+  "category": "Sweets",
+  "key_ingredients": [
+   "cherries",
+   "blackberries",
+   "blueberries",
+   "eggs",
+   "milk",
+   "flour"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "50",
+  "total_minutes": "65",
+  "mood": [
+   "comforting",
+   "celebratory"
+  ],
+  "meal_type": [
+   "dessert"
+  ],
+  "portion": "batch",
+  "timing_note": "Serve warm, not hot",
+  "estimated": true
  }
 ]

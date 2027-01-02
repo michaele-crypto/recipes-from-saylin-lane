@@ -5126,6 +5126,100 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Cherry or Berry Clafoutis",
+   "page": 0,
+   "chapter": "Sweets",
+   "meta": {
+    "prep": "15 min",
+    "cook": "50 min",
+    "total": "65 min",
+    "note": ""
+   },
+   "serves": "Serves 6",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "We bake it most with cherries or blackberries. The batter is made in a blender in a minute."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "Butter for the dish"
+      },
+      {
+       "k": "li",
+       "t": "1¼ cups whole or 2% milk"
+      },
+      {
+       "k": "li",
+       "t": "⅔ cup sugar, divided"
+      },
+      {
+       "k": "li",
+       "t": "3 eggs"
+      },
+      {
+       "k": "li",
+       "t": "1 tbsp vanilla extract"
+      },
+      {
+       "k": "li",
+       "t": "⅛ tsp salt"
+      },
+      {
+       "k": "li",
+       "t": "1 cup flour"
+      },
+      {
+       "k": "li",
+       "t": "1 pint (2 generous cups) cherries, pitted, or blackberries or blueberries, rinsed and well drained"
+      },
+      {
+       "k": "li",
+       "t": "Powdered sugar, to finish"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Heat the oven to 350°F. Lightly butter a medium baking dish at least 1½ inches deep; it needs to be one that can sit on a burner."
+      },
+      {
+       "k": "step",
+       "t": "Put the milk, ⅓ cup of the sugar, the eggs, vanilla, salt and flour in a blender and blend on high until smooth and frothy, about a minute."
+      },
+      {
+       "k": "step",
+       "t": "Pour a ¼-inch layer of batter into the dish. Set the dish over a low burner for a minute or two, just until a film of batter has set on the bottom, then take it off the heat."
+      },
+      {
+       "k": "step",
+       "t": "Spread the fruit over the set layer and sprinkle with the remaining ⅓ cup sugar. Pour in the rest of the batter and smooth the top."
+      },
+      {
+       "k": "step",
+       "t": "Bake in the center of the oven about 50 minutes, until puffed and browned and a tester in the middle comes out clean."
+      },
+      {
+       "k": "step",
+       "t": "Dust with powdered sugar just before serving. Serve warm rather than hot; it sinks a little as it cools."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
