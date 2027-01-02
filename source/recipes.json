@@ -5404,6 +5404,96 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Olive Oil Cake",
+   "page": 0,
+   "chapter": "Sweets",
+   "meta": {
+    "prep": "15 min",
+    "cook": "35 min",
+    "total": "50 min",
+    "note": ""
+   },
+   "serves": "One 8-inch layer",
+   "see": [],
+   "blocks": [
+    {
+     "h": "",
+     "items": [
+      {
+       "k": "p",
+       "t": "This makes one 8-inch layer. Double it for a two-layer cake. Frost with whipped cream and crème fraîche sweetened with brown sugar, and a seasonal jam between the layers; guava is good. Whatever jam you use should be fresh and light, not overly sweet."
+      }
+     ]
+    },
+    {
+     "h": "Ingredients",
+     "items": [
+      {
+       "k": "li",
+       "t": "140 g flour"
+      },
+      {
+       "k": "li",
+       "t": "175 g sugar"
+      },
+      {
+       "k": "li",
+       "t": "5 g salt"
+      },
+      {
+       "k": "li",
+       "t": "5 g baking soda"
+      },
+      {
+       "k": "li",
+       "t": "5 g baking powder"
+      },
+      {
+       "k": "li",
+       "t": "140 ml good olive oil"
+      },
+      {
+       "k": "li",
+       "t": "170 ml whole milk"
+      },
+      {
+       "k": "li",
+       "t": "1 tbsp vanilla extract"
+      },
+      {
+       "k": "li",
+       "t": "2 large eggs"
+      }
+     ]
+    },
+    {
+     "h": "Steps",
+     "items": [
+      {
+       "k": "step",
+       "t": "Heat the oven to 180°C (350°F). Line an 8-inch cake pan with parchment."
+      },
+      {
+       "k": "step",
+       "t": "Sift the flour, sugar, salt, baking powder and baking soda into a large bowl."
+      },
+      {
+       "k": "step",
+       "t": "In another bowl whisk the olive oil, milk and vanilla. Beat the eggs well and whisk them in."
+      },
+      {
+       "k": "step",
+       "t": "Make a well in the dry ingredients and gently stir in the wet, just until combined."
+      },
+      {
+       "k": "step",
+       "t": "Pour into the pan and bake in the center of the oven about 35 minutes, until the center springs back and the top is lightly caramelized."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

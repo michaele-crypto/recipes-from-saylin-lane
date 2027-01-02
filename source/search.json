@@ -1785,5 +1785,29 @@
   "portion": "batch",
   "timing_note": "One skillet plus the pasta pot",
   "estimated": false
+ },
+ {
+  "title": "Olive Oil Cake",
+  "category": "Sweets",
+  "key_ingredients": [
+   "olive oil",
+   "flour",
+   "sugar",
+   "eggs",
+   "milk"
+  ],
+  "prep_minutes": "15",
+  "cook_minutes": "35",
+  "total_minutes": "50",
+  "mood": [
+   "comforting",
+   "celebratory"
+  ],
+  "meal_type": [
+   "dessert"
+  ],
+  "portion": "batch",
+  "timing_note": "One 8-inch layer; double for two",
+  "estimated": true
  }
 ]
